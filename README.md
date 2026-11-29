@@ -1,10 +1,10 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-11-29 11:37:13
+**Last Update:** 2026-11-29 12:33:08
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, NASA, BBC, Hacker News
+**Sources:** Hacker News, BBC, Al Jazeera, NASA
 
 ---
 
@@ -19,8 +19,8 @@
 **Description:**
 <p>Article URL: <a href="https://arxiv.org/abs/2609.37693">https://arxiv.org/abs/2609.37693</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50685643">https://news.ycombinator.com/item?id=50685643</a></p>
-<p>Points: 17</p>
-<p># Comments: 3</p>
+<p>Points: 39</p>
+<p># Comments: 5</p>
 
 🔗 **Read more:** [https://arxiv.org/abs/2609.37693](https://arxiv.org/abs/2609.37693)
 
@@ -35,8 +35,8 @@
 **Description:**
 <p>Article URL: <a href="http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf">http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50685334">https://news.ycombinator.com/item?id=50685334</a></p>
-<p>Points: 34</p>
-<p># Comments: 6</p>
+<p>Points: 44</p>
+<p># Comments: 9</p>
 
 🔗 **Read more:** [http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf](http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf)
 
@@ -51,8 +51,8 @@
 **Description:**
 <p>Article URL: <a href="https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next">https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50685172">https://news.ycombinator.com/item?id=50685172</a></p>
-<p>Points: 30</p>
-<p># Comments: 0</p>
+<p>Points: 37</p>
+<p># Comments: 1</p>
 
 🔗 **Read more:** [https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next](https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next)
 
@@ -71,33 +71,59 @@ Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a w
 
 ---
 
-### 5. DWP confirms cyber attack forced it to take pension and benefits systems offline
+### 5. Spaniards vote in general election with PM Sanchez in tight race
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Work and Pensions Secretary Pat McFadden says services would be restored as soon as possible but could not confirm when that may be.
+Millions of Spaniards are set to vote in the snap election, which was called eight months early by the country's prime minister.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. 'No present quite like a book,' says Queen Camilla in open letter to nation
+### 6. Huw Edwards says he sometimes regrets pleading guilty to making indecent images of children
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The Queen shares an open letter warning that children are "missing out on the joy and magic" of reading.
+The disgraced former newsreader denies his Observer interview is part of a campaign to rehab his image.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqm25dee40zxo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqm25dee40zxo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/crp3evzxy71lo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/crp3evzxy71lo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Pakistan A vs Sri Lanka A live: Rising Stars Asia Cup final
+### 7. Qatar GP: Russell on pole ahead of frustrated Mercedes teammate Antonelli
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+McLaren&#039;s 2025 world champion, Lando Norris, is third fastest before Sunday&#039;s race at the Lusail International Circuit.
+
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/11/29/qatar-gp-russell-on-pole-ahead-of-frustrated-mercedes-teammate-antonelli?traffic_source=rss](https://www.aljazeera.com/sports/2026/11/29/qatar-gp-russell-on-pole-ahead-of-frustrated-mercedes-teammate-antonelli?traffic_source=rss)
+
+---
+
+### 8. Spain votes in snap election dominated by housing and immigration issues
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Polls open in high-stakes general election that could bring the far right into the national government.
+
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues?traffic_source=rss](https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues?traffic_source=rss)
+
+---
+
+### 9. Pakistan A vs Sri Lanka A live: Rising Stars Asia Cup final
 
 **Source:** Al Jazeera
 
@@ -107,32 +133,6 @@ The Queen shares an open letter warning that children are "missing out on the jo
 Follow our live build-up, team news, score, photos and text commentary stream from the final in Doha.
 
 🔗 **Read more:** [https://www.aljazeera.com/sports/liveblog/2026/11/29/pakistan-a-vs-sri-lanka-a-live-rising-stars-asia-cup-final?traffic_source=rss](https://www.aljazeera.com/sports/liveblog/2026/11/29/pakistan-a-vs-sri-lanka-a-live-rising-stars-asia-cup-final?traffic_source=rss)
-
----
-
-### 8. Somali American Uber driver attacked in Minneapolis dies from injuries
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-Mohamed Yusuf, 51, had been in a coma since the November 14 attack.
-
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries?traffic_source=rss](https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries?traffic_source=rss)
-
----
-
-### 9. Alaves defeat Real Madrid 2-1 as Jude Bellingham is sent off in La Liga
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-Real Madrid drop to third on 33 points, one behind Atletico Madrid and three adrift of La Liga leaders Barcelona.
-
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/11/29/real-madrid-defeated-by-alaves-2-1-as-jude-bellingham-is-sent-off-in-la?traffic_source=rss](https://www.aljazeera.com/sports/2026/11/29/real-madrid-defeated-by-alaves-2-1-as-jude-bellingham-is-sent-off-in-la?traffic_source=rss)
 
 ---
 
