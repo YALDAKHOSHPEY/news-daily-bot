@@ -1,16 +1,64 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-11-29 04:24:53
+**Last Update:** 2026-11-29 04:57:08
 
-**Total News:** 9
+**Total News:** 12
 
-**Sources:** NASA, BBC, Al Jazeera
+**Sources:** Al Jazeera, BBC, Hacker News, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. DWP confirms cyber attack forced it to take pension and benefits systems offline
+### 1. Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797">https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50683882">https://news.ycombinator.com/item?id=50683882</a></p>
+<p>Points: 15</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797](https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797)
+
+---
+
+### 2. Lua as a Query Language
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://remy.wang/blog/lua-ql.html">https://remy.wang/blog/lua-ql.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50683565">https://news.ycombinator.com/item?id=50683565</a></p>
+<p>Points: 9</p>
+<p># Comments: 4</p>
+
+🔗 **Read more:** [https://remy.wang/blog/lua-ql.html](https://remy.wang/blog/lua-ql.html)
+
+---
+
+### 3. Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://github.com/Zabaca/peat">https://github.com/Zabaca/peat</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50682897">https://news.ycombinator.com/item?id=50682897</a></p>
+<p>Points: 29</p>
+<p># Comments: 5</p>
+
+🔗 **Read more:** [https://github.com/Zabaca/peat](https://github.com/Zabaca/peat)
+
+---
+
+### 4. DWP confirms cyber attack forced it to take pension and benefits systems offline
 
 **Source:** BBC
 
@@ -23,7 +71,7 @@ Work and Pensions Secretary Pat McFadden says services would be restored as soon
 
 ---
 
-### 2. Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first
+### 5. Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first
 
 **Source:** BBC
 
@@ -36,7 +84,7 @@ Eisenkot has responded by inviting Netanyahu to "genuine and accelerated negotia
 
 ---
 
-### 3. 'No present quite like a book,' says Queen Camilla in open letter to nation
+### 6. 'No present quite like a book,' says Queen Camilla in open letter to nation
 
 **Source:** BBC
 
@@ -49,7 +97,20 @@ The Queen shares an open letter warning that children are "missing out on the jo
 
 ---
 
-### 4. Pilot ordered to abort landing as earthquake shakes LAX
+### 7. Can the US regain influence in the Sahel?
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Washington seeks to rebuild ties with military-led governments amid growing Russian and Chinese influence.
+
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/29/can-the-us-regain-influence-in-the-sahel?traffic_source=rss](https://www.aljazeera.com/news/2026/11/29/can-the-us-regain-influence-in-the-sahel?traffic_source=rss)
+
+---
+
+### 8. Pilot ordered to abort landing as earthquake shakes LAX
 
 **Source:** Al Jazeera
 
@@ -62,7 +123,7 @@ Air traffic controllers ordered a Delta Airlines plane to abort its landing at L
 
 ---
 
-### 5. Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues
+### 9. Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues
 
 **Source:** Al Jazeera
 
@@ -75,20 +136,7 @@ Iran&#039;s navy has said an oil tanker caught fire after hitting a naval mine e
 
 ---
 
-### 6. Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-Iraq&#039;s unofficial border crossings are part of a broader campaign to combat oil smuggling.
-
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss](https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss)
-
----
-
-### 7. Wildfire Little Ridge, Highland, Virginia
+### 10. Wildfire Little Ridge, Highland, Virginia
 
 **Source:** NASA
 
@@ -101,7 +149,7 @@ Natural event: Wildfires
 
 ---
 
-### 8. Wildfire White Oak Flat, Alleghany, Virginia
+### 11. Wildfire White Oak Flat, Alleghany, Virginia
 
 **Source:** NASA
 
@@ -114,7 +162,7 @@ Natural event: Wildfires
 
 ---
 
-### 9. Wildfire Greene - Caney Creek Lane, Greene, Tennessee
+### 12. Wildfire Greene - Caney Creek Lane, Greene, Tennessee
 
 **Source:** NASA
 
