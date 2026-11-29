@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-11-30T02:58:53+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Hacker News",
+        "NASA",
+        "Al Jazeera",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Banned from Google?",
+            "description": "<p>Article URL: <a href=\"https://bannedfromgoogle.com/\">https://bannedfromgoogle.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50693315\">https://news.ycombinator.com/item?id=50693315</a></p>\n<p>Points: 27</p>\n<p># Comments: 7</p>",
+            "url": "https://bannedfromgoogle.com/",
+            "published": "Sun, 29 Nov 2026 23:02:27 +0000",
+            "fetched": "2026-11-30T02:58:53+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "ICE Is Spiking Its Use of Flock Cameras to Apprehend Immigrants",
+            "description": "<p>Article URL: <a href=\"https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops\">https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50692780\">https://news.ycombinator.com/item?id=50692780</a></p>\n<p>Points: 62</p>\n<p># Comments: 15</p>",
+            "url": "https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops",
+            "published": "Sun, 29 Nov 2026 22:06:00 +0000",
+            "fetched": "2026-11-30T02:58:53+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "The End of Robot Learning and the Last Research Agenda",
+            "description": "<p>Article URL: <a href=\"https://vedder.io/misc/end_of_robot_learning.html\">https://vedder.io/misc/end_of_robot_learning.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50692592\">https://news.ycombinator.com/item?id=50692592</a></p>\n<p>Points: 18</p>\n<p># Comments: 9</p>",
+            "url": "https://vedder.io/misc/end_of_robot_learning.html",
+            "published": "Sun, 29 Nov 2026 21:48:10 +0000",
+            "fetched": "2026-11-30T02:58:53+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "DWP deploys extra staff with services still offline after cyber attack",
+            "description": "Claimants should call the government helpline if their payments are late or they are concerned about the attack.",
+            "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 29 Nov 2026 22:13:56 GMT",
+            "fetched": "2026-11-30T02:58:53+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Huw Edwards documentary does him few favours - and leaves questions for Channel 4",
+            "description": "The BBC's media editor Katie Razzall questions the public interest in the documentary about the disgraced former presenter.",
+            "url": "https://www.bbc.co.uk/news/articles/cqy7re6378k8o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 29 Nov 2026 20:01:22 GMT",
+            "fetched": "2026-11-30T02:58:53+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Man charged with 16-year-old girl's murder",
+            "description": "Milon Matubber is due before magistrates over the death of the teenager at a house in east London.",
+            "url": "https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 29 Nov 2026 16:20:02 GMT",
+            "fetched": "2026-11-30T02:58:53+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Formula 1 fans say it’s ‘worthwhile spending the money’",
+            "description": "Formula 1 fans told Al Jazeera the cost of attending this year’s Qatar Grand Prix was ‘reasonable.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/formula-1-fans-say-its-worthwhile-spending-the?traffic_source=rss",
+            "published": "Sun, 29 Nov 2026 23:08:20 +0000",
+            "fetched": "2026-11-30T02:58:53+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Trump hails Spanish PM Sanchez’s election defeat as ‘great news’",
+            "description": "US President Donald Trump has welcomed the election loss for Spanish Prime Minister Pedro Sanchez.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/trump-hails-spanish-pm-sanchezs-election-defeat-as-great?traffic_source=rss",
+            "published": "Sun, 29 Nov 2026 22:59:53 +0000",
+            "fetched": "2026-11-30T02:58:53+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Bukele threatens Haitian gang members if they do not surrender",
+            "description": "The Salvadoran president warns gangs to disarm and return missing technicians, or &#039;what comes next won&#039;t be pretty&#039;.",
+            "url": "https://www.aljazeera.com/news/2026/11/29/bukele-threatens-haitian-gang-members-if-they-do-not-surrender?traffic_source=rss",
+            "published": "Sun, 29 Nov 2026 22:18:21 +0000",
+            "fetched": "2026-11-30T02:58:53+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Little Ridge, Highland, Virginia",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26661",
+            "published": "2026-11-21T23:15:00Z",
+            "fetched": "2026-11-30T02:58:53+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire White Oak Flat, Alleghany, Virginia",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26662",
+            "published": "2026-11-20T13:16:00Z",
+            "fetched": "2026-11-30T02:58:53+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Greene - Caney Creek Lane, Greene, Tennessee",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26568",
+            "published": "2026-11-18T14:11:00Z",
+            "fetched": "2026-11-30T02:58:53+03:30"
+        }
+    ]
+}

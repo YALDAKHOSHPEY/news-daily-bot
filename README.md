@@ -1,64 +1,90 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-11-29 21:31:44
+**Last Update:** 2026-11-30 02:58:53
 
 **Total News:** 12
 
-**Sources:** NASA, BBC, Al Jazeera, Hacker News
+**Sources:** Hacker News, NASA, Al Jazeera, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. TrojanMaxxing: One-shotting VLM backdoors with weight-space programming
+### 1. Banned from Google?
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://arxiv.org/abs/2611.27425">https://arxiv.org/abs/2611.27425</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50689903">https://news.ycombinator.com/item?id=50689903</a></p>
-<p>Points: 63</p>
+<p>Article URL: <a href="https://bannedfromgoogle.com/">https://bannedfromgoogle.com/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50693315">https://news.ycombinator.com/item?id=50693315</a></p>
+<p>Points: 27</p>
+<p># Comments: 7</p>
+
+🔗 **Read more:** [https://bannedfromgoogle.com/](https://bannedfromgoogle.com/)
+
+---
+
+### 2. ICE Is Spiking Its Use of Flock Cameras to Apprehend Immigrants
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops">https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50692780">https://news.ycombinator.com/item?id=50692780</a></p>
+<p>Points: 62</p>
+<p># Comments: 15</p>
+
+🔗 **Read more:** [https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops](https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops)
+
+---
+
+### 3. The End of Robot Learning and the Last Research Agenda
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://vedder.io/misc/end_of_robot_learning.html">https://vedder.io/misc/end_of_robot_learning.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50692592">https://news.ycombinator.com/item?id=50692592</a></p>
+<p>Points: 18</p>
 <p># Comments: 9</p>
 
-🔗 **Read more:** [https://arxiv.org/abs/2611.27425](https://arxiv.org/abs/2611.27425)
+🔗 **Read more:** [https://vedder.io/misc/end_of_robot_learning.html](https://vedder.io/misc/end_of_robot_learning.html)
 
 ---
 
-### 2. If you want failover to work well, use it often
+### 4. DWP deploys extra staff with services still offline after cyber attack
 
-**Source:** Hacker News
+**Source:** BBC
 
-**Category:** technology
+**Category:** world
 
 **Description:**
-<p>Article URL: <a href="https://bencane.com/posts/2026-11-25-failover-often/">https://bencane.com/posts/2026-11-25-failover-often/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50689816">https://news.ycombinator.com/item?id=50689816</a></p>
-<p>Points: 24</p>
-<p># Comments: 3</p>
+Claimants should call the government helpline if their payments are late or they are concerned about the attack.
 
-🔗 **Read more:** [https://bencane.com/posts/2026-11-25-failover-often/](https://bencane.com/posts/2026-11-25-failover-often/)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 3. Spectral imaging through time – Elad Orbach
+### 5. Huw Edwards documentary does him few favours - and leaves questions for Channel 4
 
-**Source:** Hacker News
+**Source:** BBC
 
-**Category:** technology
+**Category:** world
 
 **Description:**
-<p>Article URL: <a href="https://eladorbach.com/writing/rolling-shutter-multispectral/">https://eladorbach.com/writing/rolling-shutter-multispectral/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50689523">https://news.ycombinator.com/item?id=50689523</a></p>
-<p>Points: 5</p>
-<p># Comments: 0</p>
+The BBC's media editor Katie Razzall questions the public interest in the documentary about the disgraced former presenter.
 
-🔗 **Read more:** [https://eladorbach.com/writing/rolling-shutter-multispectral/](https://eladorbach.com/writing/rolling-shutter-multispectral/)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqy7re6378k8o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqy7re6378k8o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 4. Man charged with 16-year-old girl's murder
+### 6. Man charged with 16-year-old girl's murder
 
 **Source:** BBC
 
@@ -71,107 +97,81 @@ Milon Matubber is due before magistrates over the death of the teenager at a hou
 
 ---
 
-### 5. Channel 4 hit with fresh criticism ahead of Huw Edwards documentary
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-The decision to broadcast Huw Edwards - Guilty is 'deeply disappointing' the education secretary says.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cw62pqpzz2vzo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cw62pqpzz2vzo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 6. Catherine wipes away tears listening to her children's messages during mountain challenge
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-"Hello, Mummy. I love you so much", Princess Charlotte tells her mother in a motivational voice note featured in a new BBC documentary.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cm205vl77x57o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cm205vl77x57o?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. Sri Lanka A beat Pakistan A by one wicket to clinch Rising Stars Asia Cup
+### 7. Formula 1 fans say it’s ‘worthwhile spending the money’
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Sri Lanka A claim last-wicket win in a low-scoring final against Pakistan A to secure their third Asian title.
+Formula 1 fans told Al Jazeera the cost of attending this year’s Qatar Grand Prix was ‘reasonable.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/11/29/pakistan-a-vs-sri-lanka-a-rising-stars-asia-cup-final-match-result?traffic_source=rss](https://www.aljazeera.com/sports/2026/11/29/pakistan-a-vs-sri-lanka-a-rising-stars-asia-cup-final-match-result?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/11/29/formula-1-fans-say-its-worthwhile-spending-the?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/11/29/formula-1-fans-say-its-worthwhile-spending-the?traffic_source=rss)
 
 ---
 
-### 8. Rescuers save over 1,000 refugees and migrants off Greece’s Crete
+### 8. Trump hails Spanish PM Sanchez’s election defeat as ‘great news’
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Two die in a shipwreck as hundreds shelter outdoors ahead of heavy rain and gale-force winds.
+US President Donald Trump has welcomed the election loss for Spanish Prime Minister Pedro Sanchez.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/29/rescuers-save-over-1000-refugees-and-migrants-off-greeces-crete?traffic_source=rss](https://www.aljazeera.com/news/2026/11/29/rescuers-save-over-1000-refugees-and-migrants-off-greeces-crete?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/11/29/trump-hails-spanish-pm-sanchezs-election-defeat-as-great?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/11/29/trump-hails-spanish-pm-sanchezs-election-defeat-as-great?traffic_source=rss)
 
 ---
 
-### 9. Myanmar air raids kill at least 70 civilians, including children
+### 9. Bukele threatens Haitian gang members if they do not surrender
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The military reportedly struck a wedding venue, residential areas and a school during days of attacks across the country.
+The Salvadoran president warns gangs to disarm and return missing technicians, or &#039;what comes next won&#039;t be pretty&#039;.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children?traffic_source=rss](https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/29/bukele-threatens-haitian-gang-members-if-they-do-not-surrender?traffic_source=rss](https://www.aljazeera.com/news/2026/11/29/bukele-threatens-haitian-gang-members-if-they-do-not-surrender?traffic_source=rss)
 
 ---
 
-### 10. Iceberg A76C
+### 10. Wildfire Little Ridge, Highland, Virginia
 
 **Source:** NASA
 
 **Category:** nature
 
 **Description:**
-Natural event: Sea and Lake Ice
+Natural event: Wildfires
 
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_5359](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_5359)
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26661](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26661)
 
 ---
 
-### 11. Iceberg D32
+### 11. Wildfire White Oak Flat, Alleghany, Virginia
 
 **Source:** NASA
 
 **Category:** nature
 
 **Description:**
-Natural event: Sea and Lake Ice
+Natural event: Wildfires
 
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6288](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6288)
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26662](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26662)
 
 ---
 
-### 12. Iceberg A81
+### 12. Wildfire Greene - Caney Creek Lane, Greene, Tennessee
 
 **Source:** NASA
 
 **Category:** nature
 
 **Description:**
-Natural event: Sea and Lake Ice
+Natural event: Wildfires
 
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6320](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6320)
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26568](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26568)
 
 ---
 
