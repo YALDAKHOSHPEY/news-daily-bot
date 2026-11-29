@@ -1,64 +1,77 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-11-29 04:57:08
+**Last Update:** 2026-11-29 11:37:13
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, BBC, Hacker News, NASA
+**Sources:** Al Jazeera, NASA, BBC, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter
+### 1. FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797">https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50683882">https://news.ycombinator.com/item?id=50683882</a></p>
-<p>Points: 15</p>
+<p>Article URL: <a href="https://arxiv.org/abs/2609.37693">https://arxiv.org/abs/2609.37693</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50685643">https://news.ycombinator.com/item?id=50685643</a></p>
+<p>Points: 17</p>
+<p># Comments: 3</p>
+
+🔗 **Read more:** [https://arxiv.org/abs/2609.37693](https://arxiv.org/abs/2609.37693)
+
+---
+
+### 2. Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf">http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50685334">https://news.ycombinator.com/item?id=50685334</a></p>
+<p>Points: 34</p>
+<p># Comments: 6</p>
+
+🔗 **Read more:** [http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf](http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf)
+
+---
+
+### 3. An Update from Lapham's Quarterly
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next">https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50685172">https://news.ycombinator.com/item?id=50685172</a></p>
+<p>Points: 30</p>
 <p># Comments: 0</p>
 
-🔗 **Read more:** [https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797](https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797)
+🔗 **Read more:** [https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next](https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next)
 
 ---
 
-### 2. Lua as a Query Language
+### 4. Israeli leadership rivals to hold critical talks to break election deadlock
 
-**Source:** Hacker News
+**Source:** BBC
 
-**Category:** technology
+**Category:** world
 
 **Description:**
-<p>Article URL: <a href="https://remy.wang/blog/lua-ql.html">https://remy.wang/blog/lua-ql.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50683565">https://news.ycombinator.com/item?id=50683565</a></p>
-<p>Points: 9</p>
-<p># Comments: 4</p>
+Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.
 
-🔗 **Read more:** [https://remy.wang/blog/lua-ql.html](https://remy.wang/blog/lua-ql.html)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 3. Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://github.com/Zabaca/peat">https://github.com/Zabaca/peat</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50682897">https://news.ycombinator.com/item?id=50682897</a></p>
-<p>Points: 29</p>
-<p># Comments: 5</p>
-
-🔗 **Read more:** [https://github.com/Zabaca/peat](https://github.com/Zabaca/peat)
-
----
-
-### 4. DWP confirms cyber attack forced it to take pension and benefits systems offline
+### 5. DWP confirms cyber attack forced it to take pension and benefits systems offline
 
 **Source:** BBC
 
@@ -68,19 +81,6 @@
 Work and Pensions Secretary Pat McFadden says services would be restored as soon as possible but could not confirm when that may be.
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 5. Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Eisenkot has responded by inviting Netanyahu to "genuine and accelerated negotiations" at his hotel.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss)
 
 ---
 
@@ -97,42 +97,42 @@ The Queen shares an open letter warning that children are "missing out on the jo
 
 ---
 
-### 7. Can the US regain influence in the Sahel?
+### 7. Pakistan A vs Sri Lanka A live: Rising Stars Asia Cup final
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Washington seeks to rebuild ties with military-led governments amid growing Russian and Chinese influence.
+Follow our live build-up, team news, score, photos and text commentary stream from the final in Doha.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/29/can-the-us-regain-influence-in-the-sahel?traffic_source=rss](https://www.aljazeera.com/news/2026/11/29/can-the-us-regain-influence-in-the-sahel?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/liveblog/2026/11/29/pakistan-a-vs-sri-lanka-a-live-rising-stars-asia-cup-final?traffic_source=rss](https://www.aljazeera.com/sports/liveblog/2026/11/29/pakistan-a-vs-sri-lanka-a-live-rising-stars-asia-cup-final?traffic_source=rss)
 
 ---
 
-### 8. Pilot ordered to abort landing as earthquake shakes LAX
+### 8. Somali American Uber driver attacked in Minneapolis dies from injuries
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Air traffic controllers ordered a Delta Airlines plane to abort its landing at Los Angeles International Airport.
+Mohamed Yusuf, 51, had been in a coma since the November 14 attack.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries?traffic_source=rss](https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries?traffic_source=rss)
 
 ---
 
-### 9. Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues
+### 9. Alaves defeat Real Madrid 2-1 as Jude Bellingham is sent off in La Liga
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Iran&#039;s navy has said an oil tanker caught fire after hitting a naval mine east of the Strait of Hormuz.
+Real Madrid drop to third on 33 points, one behind Atletico Madrid and three adrift of La Liga leaders Barcelona.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss](https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/11/29/real-madrid-defeated-by-alaves-2-1-as-jude-bellingham-is-sent-off-in-la?traffic_source=rss](https://www.aljazeera.com/sports/2026/11/29/real-madrid-defeated-by-alaves-2-1-as-jude-bellingham-is-sent-off-in-la?traffic_source=rss)
 
 ---
 
