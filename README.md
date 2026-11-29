@@ -1,64 +1,16 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-11-28 23:54:48
+**Last Update:** 2026-11-29 04:24:53
 
-**Total News:** 12
+**Total News:** 9
 
-**Sources:** NASA, Hacker News, Al Jazeera, BBC
+**Sources:** NASA, BBC, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Gmail "Send as" ends January 2027
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing">https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50681509">https://news.ycombinator.com/item?id=50681509</a></p>
-<p>Points: 6</p>
-<p># Comments: 0</p>
-
-🔗 **Read more:** [https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing)
-
----
-
-### 2. Show HN: I spent $715 on Fable 5.2 tokens to make this painting from code
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://elliotbonneville.com/a-715-painting/">https://elliotbonneville.com/a-715-painting/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50681407">https://news.ycombinator.com/item?id=50681407</a></p>
-<p>Points: 13</p>
-<p># Comments: 2</p>
-
-🔗 **Read more:** [https://elliotbonneville.com/a-715-painting/](https://elliotbonneville.com/a-715-painting/)
-
----
-
-### 3. 5.0 Earthquake West of LA
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive">https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50680175">https://news.ycombinator.com/item?id=50680175</a></p>
-<p>Points: 63</p>
-<p># Comments: 21</p>
-
-🔗 **Read more:** [https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive](https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive)
-
----
-
-### 4. DWP confirms confirms cyber attack forced it to take pension and benefits systems offline
+### 1. DWP confirms cyber attack forced it to take pension and benefits systems offline
 
 **Source:** BBC
 
@@ -71,72 +23,72 @@ Work and Pensions Secretary Pat McFadden says services would be restored as soon
 
 ---
 
-### 5. Argentina's bid to stop Falklands oil drilling rejected
+### 2. Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.
+Eisenkot has responded by inviting Netanyahu to "genuine and accelerated negotiations" at his hotel.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Burnham's No 10 influencer row shows reach matters - but so does scrutiny
+### 3. 'No present quite like a book,' says Queen Camilla in open letter to nation
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Prime ministers have always chased audiences - but does the backlash over Max Balegde’s video show Burnham’s strategy has gone too far?
+The Queen shares an open letter warning that children are "missing out on the joy and magic" of reading.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6074pyreg2eo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6074pyreg2eo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqm25dee40zxo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqm25dee40zxo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Former minister arrested in Paraguay’s latest Ueno Bank failure fallout
+### 4. Pilot ordered to abort landing as earthquake shakes LAX
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A former economy minister has been detained, accused of financial crimes linked to Paraguay&#039;s collapsed Ueno Bank.
+Air traffic controllers ordered a Delta Airlines plane to abort its landing at Los Angeles International Airport.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/28/former-minister-arrested-in-paraguays-latest-ueno-bank-failure?traffic_source=rss](https://www.aljazeera.com/news/2026/11/28/former-minister-arrested-in-paraguays-latest-ueno-bank-failure?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss)
 
 ---
 
-### 8. Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot
+### 5. Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Prime Ministerial hopeful Eisenkot and caretaker leader Netanyahu agree to meet for coalition talks on Sunday.
+Iran&#039;s navy has said an oil tanker caught fire after hitting a naval mine east of the Strait of Hormuz.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss](https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss](https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss)
 
 ---
 
-### 9. US civil rights group challenges ICE subpoenas as attack on speech
+### 6. Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The ACLU lawsuit claims subpoenas violate First Amendment rights by targeting anonymous dissenters of ICE policies.
+Iraq&#039;s unofficial border crossings are part of a broader campaign to combat oil smuggling.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/28/us-civil-rights-group-challenges-ice-subpoenas-as-attack-on-speech?traffic_source=rss](https://www.aljazeera.com/news/2026/11/28/us-civil-rights-group-challenges-ice-subpoenas-as-attack-on-speech?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss](https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss)
 
 ---
 
-### 10. Wildfire Little Ridge, Highland, Virginia
+### 7. Wildfire Little Ridge, Highland, Virginia
 
 **Source:** NASA
 
@@ -149,7 +101,7 @@ Natural event: Wildfires
 
 ---
 
-### 11. Wildfire White Oak Flat, Alleghany, Virginia
+### 8. Wildfire White Oak Flat, Alleghany, Virginia
 
 **Source:** NASA
 
@@ -162,7 +114,7 @@ Natural event: Wildfires
 
 ---
 
-### 12. Wildfire Greene - Caney Creek Lane, Greene, Tennessee
+### 9. Wildfire Greene - Caney Creek Lane, Greene, Tennessee
 
 **Source:** NASA
 
