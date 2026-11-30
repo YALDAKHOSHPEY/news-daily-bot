@@ -1,16 +1,64 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-11-30 08:33:18
+**Last Update:** 2026-11-30 13:35:56
 
-**Total News:** 9
+**Total News:** 12
 
-**Sources:** Al Jazeera, NASA, BBC
+**Sources:** NASA, Hacker News, BBC, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Watch: Spain's far right celebrates as it eyes role in power for first time in 51 years
+### 1. AWS Launches Quick Docs, Sheets and Slides
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work">https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50697450">https://news.ycombinator.com/item?id=50697450</a></p>
+<p>Points: 14</p>
+<p># Comments: 3</p>
+
+🔗 **Read more:** [https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work](https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work)
+
+---
+
+### 2. Emulator for Symbolics XL-1200 Lisp machine
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://unya.github.io/xl1200-emu/">https://unya.github.io/xl1200-emu/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50695689">https://news.ycombinator.com/item?id=50695689</a></p>
+<p>Points: 33</p>
+<p># Comments: 4</p>
+
+🔗 **Read more:** [https://unya.github.io/xl1200-emu/](https://unya.github.io/xl1200-emu/)
+
+---
+
+### 3. Sudoku's Hidden Rule
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://cyrusjavan.com/posts/solving-with-uniqueness/">https://cyrusjavan.com/posts/solving-with-uniqueness/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50695539">https://news.ycombinator.com/item?id=50695539</a></p>
+<p>Points: 228</p>
+<p># Comments: 102</p>
+
+🔗 **Read more:** [https://cyrusjavan.com/posts/solving-with-uniqueness/](https://cyrusjavan.com/posts/solving-with-uniqueness/)
+
+---
+
+### 4. Watch: Spain's far right eyeing role in power for first time in 51 years
 
 **Source:** BBC
 
@@ -23,20 +71,20 @@ Spain's People's Party and the far-right Vox party are on track to hold a majori
 
 ---
 
-### 2. Government to unveil 'once-in-a-generation' curriculum overhaul in England
+### 5. Hospital whistleblowers say babies ‘still at risk’ after 79 potentially preventable deaths
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Prime Minister Andy Burnham says the current education system in England is "built for some but not all".
+One describes seeing unborn babies dying while their mothers waited for care at the hospitals in Leeds.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmq5v8e42j4jo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmq5v8e42j4jo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 3. Chancellor to advise households to fix energy prices ahead of January increase
+### 6. Chancellor to advise households to consider fixing energy prices ahead of January increase
 
 **Source:** BBC
 
@@ -49,46 +97,46 @@ John Healey's rare intervention comes ahead of a substantial increase in the pri
 
 ---
 
-### 4. Spain swings right as Vox comes within reach of power
+### 7. What was the Arsenal vs Man City handball controversy in the Premier League?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The far-right party could enter national government for the first time since Spain returned to democracy in 1975.
+Man City demand an apology and answers after VAR rejected their handball appeal during their draw against Arsenal.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power?traffic_source=rss](https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/11/30/what-was-the-arsenal-vs-man-city-handball-controversy-in-the-premier-league?traffic_source=rss](https://www.aljazeera.com/sports/2026/11/30/what-was-the-arsenal-vs-man-city-handball-controversy-in-the-premier-league?traffic_source=rss)
 
 ---
 
-### 5. Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says
+### 8. Record-breaking dos Santos, Russell named World Athletes of the Year
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Iran&#039;s navy also says three oil tankers hit mines in the Strait of Hormuz, blaming &#039;misleading assurances&#039; from the US.
+American Cooper Lutkenhaus and China’s Yan Ziyi received the men&#039;s and women&#039;s Rising Star awards.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss](https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/11/30/record-breaking-dos-santos-russell-named-world-athletes-of-the-year?traffic_source=rss](https://www.aljazeera.com/sports/2026/11/30/record-breaking-dos-santos-russell-named-world-athletes-of-the-year?traffic_source=rss)
 
 ---
 
-### 6. Indonesians demand justice after teen dies in alleged bullying attack
+### 9. Trump hails Sanchez’s defeat as world reacts to Spain’s shift to the right
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Protests have erupted in Indonesia after a 17-year-old student died following an alleged assault by four teenage girls.
+Spain&#039;s election results are being watched as PM Sanchez was the last remaining left-wing leader of a major EU country.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/11/30/indonesians-demand-justice-after-teen-dies-in-alleged-bullying-attack?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/11/30/indonesians-demand-justice-after-teen-dies-in-alleged-bullying-attack?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/30/trump-hails-sanchezs-defeat-as-world-reacts-to-spains-shift-to-the-right?traffic_source=rss](https://www.aljazeera.com/news/2026/11/30/trump-hails-sanchezs-defeat-as-world-reacts-to-spains-shift-to-the-right?traffic_source=rss)
 
 ---
 
-### 7. Wildfire Little Ridge, Highland, Virginia
+### 10. Wildfire Little Ridge, Highland, Virginia
 
 **Source:** NASA
 
@@ -101,7 +149,7 @@ Natural event: Wildfires
 
 ---
 
-### 8. Wildfire White Oak Flat, Alleghany, Virginia
+### 11. Wildfire White Oak Flat, Alleghany, Virginia
 
 **Source:** NASA
 
@@ -114,7 +162,7 @@ Natural event: Wildfires
 
 ---
 
-### 9. Wildfire Greene - Caney Creek Lane, Greene, Tennessee
+### 12. Wildfire Greene - Caney Creek Lane, Greene, Tennessee
 
 **Source:** NASA
 

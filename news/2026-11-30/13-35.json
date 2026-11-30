@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-11-30T13:35:56+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "Hacker News",
+        "BBC",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "AWS Launches Quick Docs, Sheets and Slides",
+            "description": "<p>Article URL: <a href=\"https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work\">https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50697450\">https://news.ycombinator.com/item?id=50697450</a></p>\n<p>Points: 14</p>\n<p># Comments: 3</p>",
+            "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+            "published": "Mon, 30 Nov 2026 09:02:38 +0000",
+            "fetched": "2026-11-30T13:35:56+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Emulator for Symbolics XL-1200 Lisp machine",
+            "description": "<p>Article URL: <a href=\"https://unya.github.io/xl1200-emu/\">https://unya.github.io/xl1200-emu/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50695689\">https://news.ycombinator.com/item?id=50695689</a></p>\n<p>Points: 33</p>\n<p># Comments: 4</p>",
+            "url": "https://unya.github.io/xl1200-emu/",
+            "published": "Mon, 30 Nov 2026 04:17:15 +0000",
+            "fetched": "2026-11-30T13:35:56+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Sudoku's Hidden Rule",
+            "description": "<p>Article URL: <a href=\"https://cyrusjavan.com/posts/solving-with-uniqueness/\">https://cyrusjavan.com/posts/solving-with-uniqueness/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50695539\">https://news.ycombinator.com/item?id=50695539</a></p>\n<p>Points: 228</p>\n<p># Comments: 102</p>",
+            "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+            "published": "Mon, 30 Nov 2026 03:49:48 +0000",
+            "fetched": "2026-11-30T13:35:56+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Watch: Spain's far right eyeing role in power for first time in 51 years",
+            "description": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
+            "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 30 Nov 2026 06:03:19 GMT",
+            "fetched": "2026-11-30T13:35:56+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Hospital whistleblowers say babies ‘still at risk’ after 79 potentially preventable deaths",
+            "description": "One describes seeing unborn babies dying while their mothers waited for care at the hospitals in Leeds.",
+            "url": "https://www.bbc.co.uk/news/articles/cmq5v8e42j4jo?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 30 Nov 2026 06:02:51 GMT",
+            "fetched": "2026-11-30T13:35:56+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
+            "description": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
+            "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 30 Nov 2026 09:13:09 GMT",
+            "fetched": "2026-11-30T13:35:56+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "What was the Arsenal vs Man City handball controversy in the Premier League?",
+            "description": "Man City demand an apology and answers after VAR rejected their handball appeal during their draw against Arsenal.",
+            "url": "https://www.aljazeera.com/sports/2026/11/30/what-was-the-arsenal-vs-man-city-handball-controversy-in-the-premier-league?traffic_source=rss",
+            "published": "Mon, 30 Nov 2026 09:23:59 +0000",
+            "fetched": "2026-11-30T13:35:56+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Record-breaking dos Santos, Russell named World Athletes of the Year",
+            "description": "American Cooper Lutkenhaus and China’s Yan Ziyi received the men&#039;s and women&#039;s Rising Star awards.",
+            "url": "https://www.aljazeera.com/sports/2026/11/30/record-breaking-dos-santos-russell-named-world-athletes-of-the-year?traffic_source=rss",
+            "published": "Mon, 30 Nov 2026 09:20:14 +0000",
+            "fetched": "2026-11-30T13:35:56+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Trump hails Sanchez’s defeat as world reacts to Spain’s shift to the right",
+            "description": "Spain&#039;s election results are being watched as PM Sanchez was the last remaining left-wing leader of a major EU country.",
+            "url": "https://www.aljazeera.com/news/2026/11/30/trump-hails-sanchezs-defeat-as-world-reacts-to-spains-shift-to-the-right?traffic_source=rss",
+            "published": "Mon, 30 Nov 2026 09:05:50 +0000",
+            "fetched": "2026-11-30T13:35:56+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Little Ridge, Highland, Virginia",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26661",
+            "published": "2026-11-21T23:15:00Z",
+            "fetched": "2026-11-30T13:35:56+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire White Oak Flat, Alleghany, Virginia",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26662",
+            "published": "2026-11-20T13:16:00Z",
+            "fetched": "2026-11-30T13:35:56+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Greene - Caney Creek Lane, Greene, Tennessee",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26568",
+            "published": "2026-11-18T14:11:00Z",
+            "fetched": "2026-11-30T13:35:56+03:30"
+        }
+    ]
+}
