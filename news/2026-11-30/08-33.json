@@ -1,0 +1,93 @@
+{
+    "update_time": "2026-11-30T08:33:18+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 9,
+    "sources_used": [
+        "Al Jazeera",
+        "NASA",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Watch: Spain's far right celebrates as it eyes role in power for first time in 51 years",
+            "description": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
+            "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 30 Nov 2026 02:40:09 GMT",
+            "fetched": "2026-11-30T08:33:18+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Government to unveil 'once-in-a-generation' curriculum overhaul in England",
+            "description": "Prime Minister Andy Burnham says the current education system in England is \"built for some but not all\".",
+            "url": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 30 Nov 2026 04:18:33 GMT",
+            "fetched": "2026-11-30T08:33:18+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Chancellor to advise households to fix energy prices ahead of January increase",
+            "description": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
+            "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 30 Nov 2026 04:09:56 GMT",
+            "fetched": "2026-11-30T08:33:18+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Spain swings right as Vox comes within reach of power",
+            "description": "The far-right party could enter national government for the first time since Spain returned to democracy in 1975.",
+            "url": "https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power?traffic_source=rss",
+            "published": "Mon, 30 Nov 2026 04:34:32 +0000",
+            "fetched": "2026-11-30T08:33:18+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
+            "description": "Iran&#039;s navy also says three oil tankers hit mines in the Strait of Hormuz, blaming &#039;misleading assurances&#039; from the US.",
+            "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
+            "published": "Mon, 30 Nov 2026 03:57:40 +0000",
+            "fetched": "2026-11-30T08:33:18+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Indonesians demand justice after teen dies in alleged bullying attack",
+            "description": "Protests have erupted in Indonesia after a 17-year-old student died following an alleged assault by four teenage girls.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/indonesians-demand-justice-after-teen-dies-in-alleged-bullying-attack?traffic_source=rss",
+            "published": "Mon, 30 Nov 2026 03:56:57 +0000",
+            "fetched": "2026-11-30T08:33:18+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Little Ridge, Highland, Virginia",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26661",
+            "published": "2026-11-21T23:15:00Z",
+            "fetched": "2026-11-30T08:33:18+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire White Oak Flat, Alleghany, Virginia",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26662",
+            "published": "2026-11-20T13:16:00Z",
+            "fetched": "2026-11-30T08:33:18+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Greene - Caney Creek Lane, Greene, Tennessee",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26568",
+            "published": "2026-11-18T14:11:00Z",
+            "fetched": "2026-11-30T08:33:18+03:30"
+        }
+    ]
+}

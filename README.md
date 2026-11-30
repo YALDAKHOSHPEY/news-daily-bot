@@ -1,142 +1,94 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-11-30 04:03:56
+**Last Update:** 2026-11-30 08:33:18
 
-**Total News:** 12
+**Total News:** 9
 
-**Sources:** Hacker News, Al Jazeera, BBC, NASA
+**Sources:** Al Jazeera, NASA, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Claude and I Found a Dwarf Planet Candidate
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate">https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50693649">https://news.ycombinator.com/item?id=50693649</a></p>
-<p>Points: 26</p>
-<p># Comments: 11</p>
-
-🔗 **Read more:** [https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate)
-
----
-
-### 2. Porting Old Llamasoft Games to iOS
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/">https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50693631">https://news.ycombinator.com/item?id=50693631</a></p>
-<p>Points: 5</p>
-<p># Comments: 0</p>
-
-🔗 **Read more:** [https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/](https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/)
-
----
-
-### 3. Cyanobacterium can adapt to simulated Martian conditions
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/">https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50693623">https://news.ycombinator.com/item?id=50693623</a></p>
-<p>Points: 24</p>
-<p># Comments: 1</p>
-
-🔗 **Read more:** [https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/](https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/)
-
----
-
-### 4. DWP deploys extra staff with services still offline after cyber attack
+### 1. Watch: Spain's far right celebrates as it eyes role in power for first time in 51 years
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Claimants should call the government helpline if their payments are late or they are concerned about the attack.
+Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Huw Edwards documentary does him few favours - and leaves questions for Channel 4
+### 2. Government to unveil 'once-in-a-generation' curriculum overhaul in England
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The BBC's media editor Katie Razzall questions the public interest in the documentary about the disgraced former presenter.
+Prime Minister Andy Burnham says the current education system in England is "built for some but not all".
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqy7re6378k8o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqy7re6378k8o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Man charged with 16-year-old girl's murder
+### 3. Chancellor to advise households to fix energy prices ahead of January increase
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Milon Matubber is due before magistrates over the death of the teenager at a house in east London.
+John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. How Gambian women turn plastic waste into livelihoods
+### 4. Spain swings right as Vox comes within reach of power
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-From discarded bags to handmade goods, women are finding value in what others throw away.
+The far-right party could enter national government for the first time since Spain returned to democracy in 1975.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/30/how-gambian-women-turn-plastic-waste-into-livelihoods?traffic_source=rss](https://www.aljazeera.com/news/2026/11/30/how-gambian-women-turn-plastic-waste-into-livelihoods?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power?traffic_source=rss](https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power?traffic_source=rss)
 
 ---
 
-### 8. Israel approves pilot entry of foreign force in Gaza for ‘disarming Hamas’
+### 5. Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Israeli cabinet clears first contingent of the US-backed International Stabilization Force into Palestinian territory.
+Iran&#039;s navy also says three oil tankers hit mines in the Strait of Hormuz, blaming &#039;misleading assurances&#039; from the US.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss](https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss](https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss)
 
 ---
 
-### 9. Iran war live: Tehran says no progress in US talks; Yemen’s Ras Isa hit
+### 6. Indonesians demand justice after teen dies in alleged bullying attack
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Araghchi says &#039;no new development&#039; in indirect talks with the US, as Saudi-led coalition and Houthis trade attacks.
+Protests have erupted in Indonesia after a 17-year-old student died following an alleged assault by four teenage girls.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss](https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/11/30/indonesians-demand-justice-after-teen-dies-in-alleged-bullying-attack?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/11/30/indonesians-demand-justice-after-teen-dies-in-alleged-bullying-attack?traffic_source=rss)
 
 ---
 
-### 10. Wildfire Little Ridge, Highland, Virginia
+### 7. Wildfire Little Ridge, Highland, Virginia
 
 **Source:** NASA
 
@@ -149,7 +101,7 @@ Natural event: Wildfires
 
 ---
 
-### 11. Wildfire White Oak Flat, Alleghany, Virginia
+### 8. Wildfire White Oak Flat, Alleghany, Virginia
 
 **Source:** NASA
 
@@ -162,7 +114,7 @@ Natural event: Wildfires
 
 ---
 
-### 12. Wildfire Greene - Caney Creek Lane, Greene, Tennessee
+### 9. Wildfire Greene - Caney Creek Lane, Greene, Tennessee
 
 **Source:** NASA
 
