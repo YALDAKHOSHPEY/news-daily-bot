@@ -1,64 +1,77 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-11-30 21:14:47
+**Last Update:** 2026-12-01 02:59:36
 
-**Total News:** 9
+**Total News:** 12
 
-**Sources:** BBC, Al Jazeera, Hacker News
+**Sources:** Hacker News, NASA, Al Jazeera, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Anthropic is pausing the release of advanced AI models to improve safety
+### 1. Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns">https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50702803">https://news.ycombinator.com/item?id=50702803</a></p>
-<p>Points: 4</p>
-<p># Comments: 3</p>
+<p>Article URL: <a href="https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf">https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50707904">https://news.ycombinator.com/item?id=50707904</a></p>
+<p>Points: 22</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns](https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns)
+🔗 **Read more:** [https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf](https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf)
 
 ---
 
-### 2. Tech Lost Its Dream Job Status
+### 2. Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://exaltitude.substack.com/p/why-fun-tech-jobs-went-extinct">https://exaltitude.substack.com/p/why-fun-tech-jobs-went-extinct</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50702056">https://news.ycombinator.com/item?id=50702056</a></p>
-<p>Points: 32</p>
-<p># Comments: 28</p>
+<p>Article URL: <a href="https://cirg.org/statements/1/?dedupe">https://cirg.org/statements/1/?dedupe</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50707834">https://news.ycombinator.com/item?id=50707834</a></p>
+<p>Points: 46</p>
+<p># Comments: 18</p>
 
-🔗 **Read more:** [https://exaltitude.substack.com/p/why-fun-tech-jobs-went-extinct](https://exaltitude.substack.com/p/why-fun-tech-jobs-went-extinct)
+🔗 **Read more:** [https://cirg.org/statements/1/?dedupe](https://cirg.org/statements/1/?dedupe)
 
 ---
 
-### 3. Six questions Jensen Huang will be grilled on by Congress tomorrow
+### 3. ItaliaCiv
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.theverge.com/policy/1045815/jensen-huang-trump-capitol-hill">https://www.theverge.com/policy/1045815/jensen-huang-trump-capitol-hill</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50701732">https://news.ycombinator.com/item?id=50701732</a></p>
-<p>Points: 33</p>
-<p># Comments: 35</p>
+<p>Article URL: <a href="https://italiaciv.it/">https://italiaciv.it/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50707363">https://news.ycombinator.com/item?id=50707363</a></p>
+<p>Points: 9</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://www.theverge.com/policy/1045815/jensen-huang-trump-capitol-hill](https://www.theverge.com/policy/1045815/jensen-huang-trump-capitol-hill)
+🔗 **Read more:** [https://italiaciv.it/](https://italiaciv.it/)
 
 ---
 
-### 4. New GCSEs and reduced exam time - key takeaways from England's curriculum changes
+### 4. Burnham warns AI reaching a 'tipping point' as he calls for new safeguards
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+The prime minister's remarks came as he said AI tools were likely used to carry out a cyber attack on the DWP.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 5. New GCSEs and reduced exam time - key takeaways from England's curriculum changes
 
 **Source:** BBC
 
@@ -71,7 +84,7 @@ The government is overhauling what is taught in England's schools and how it is 
 
 ---
 
-### 5. Spain's right wing seeks coalition as PM resigns as party leader over election loss
+### 6. Spain's right wing seeks coalition as PM resigns as party leader over election loss
 
 **Source:** BBC
 
@@ -84,55 +97,81 @@ Alberto Núñez Feijóo's People's Party can command a majority in Spain if it w
 
 ---
 
-### 6. Who are Spain's People's Party and what do they stand for?
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Spain's conservative People's Party (PP) leader Alberto Núñez Feijóo has won snap elections, opening the door to the far-right taking a share of power for the first time in more than half a century.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c3ewv48g2lj4o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c3ewv48g2lj4o?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. Nvidia touts new export control as Huang readies for US Congress hearings
+### 7. Did Palestine just lose its staunchest supporter in Europe?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Lawmakers set to probe reinstated tech giant CEO&#039;s affair with alleged Chinese spy later this week.
+Spain’s Pedro Sanchez has been defeated in Sunday’s election and the People’s Party and far-right Vox won a majority.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/30/nvidia-touts-new-export-control-as-huang-readies-for-us-congress-hearings?traffic_source=rss](https://www.aljazeera.com/news/2026/11/30/nvidia-touts-new-export-control-as-huang-readies-for-us-congress-hearings?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/11/30/did-palestine-just-lose-its-staunchest-supporter-in-europe?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/11/30/did-palestine-just-lose-its-staunchest-supporter-in-europe?traffic_source=rss)
 
 ---
 
-### 8. MEP Rima Hassan convicted of glorifying ‘terrorism’ in social media post
+### 8. See how World Cup stadium was transformed into a new venue
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-French-Palestinian MEP Rima Hassan has received a six-month suspended sentence
+Doha’s Al Janoub Stadium is set to make sporting history
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/11/30/mep-rima-hassan-convicted-of-glorifying-terrorism-in-social-media-post?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/11/30/mep-rima-hassan-convicted-of-glorifying-terrorism-in-social-media-post?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/11/30/see-how-world-cup-stadium-was-transformed-into-a-new-venue?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/11/30/see-how-world-cup-stadium-was-transformed-into-a-new-venue?traffic_source=rss)
 
 ---
 
-### 9. Estonia prepares to close Russian border crossings, deepening rift
+### 9. US warns of ‘significant deterioration in China’s investment climate’
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Estonia says move deemed crucial for national security after an alleged Moscow-led sabotage attempt.
+US government advisory warns of growing risks for businesses operating in China, citing recent decrees issued by Beijing
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift?traffic_source=rss](https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate?traffic_source=rss](https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate?traffic_source=rss)
+
+---
+
+### 10. Wildfire Dugger, Cleburne, Alabama
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26791](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26791)
+
+---
+
+### 11. Wildfire Bagley, Lafayette, Mississippi
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26792](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26792)
+
+---
+
+### 12. Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26793](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26793)
 
 ---
 
