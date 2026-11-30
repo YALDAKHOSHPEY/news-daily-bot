@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-11-30 02:58:53
+**Last Update:** 2026-11-30 04:03:56
 
 **Total News:** 12
 
-**Sources:** Hacker News, NASA, Al Jazeera, BBC
+**Sources:** Hacker News, Al Jazeera, BBC, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. Banned from Google?
+### 1. Claude and I Found a Dwarf Planet Candidate
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://bannedfromgoogle.com/">https://bannedfromgoogle.com/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50693315">https://news.ycombinator.com/item?id=50693315</a></p>
-<p>Points: 27</p>
-<p># Comments: 7</p>
+<p>Article URL: <a href="https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate">https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50693649">https://news.ycombinator.com/item?id=50693649</a></p>
+<p>Points: 26</p>
+<p># Comments: 11</p>
 
-🔗 **Read more:** [https://bannedfromgoogle.com/](https://bannedfromgoogle.com/)
+🔗 **Read more:** [https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate)
 
 ---
 
-### 2. ICE Is Spiking Its Use of Flock Cameras to Apprehend Immigrants
+### 2. Porting Old Llamasoft Games to iOS
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops">https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50692780">https://news.ycombinator.com/item?id=50692780</a></p>
-<p>Points: 62</p>
-<p># Comments: 15</p>
+<p>Article URL: <a href="https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/">https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50693631">https://news.ycombinator.com/item?id=50693631</a></p>
+<p>Points: 5</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops](https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops)
+🔗 **Read more:** [https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/](https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/)
 
 ---
 
-### 3. The End of Robot Learning and the Last Research Agenda
+### 3. Cyanobacterium can adapt to simulated Martian conditions
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://vedder.io/misc/end_of_robot_learning.html">https://vedder.io/misc/end_of_robot_learning.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50692592">https://news.ycombinator.com/item?id=50692592</a></p>
-<p>Points: 18</p>
-<p># Comments: 9</p>
+<p>Article URL: <a href="https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/">https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50693623">https://news.ycombinator.com/item?id=50693623</a></p>
+<p>Points: 24</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://vedder.io/misc/end_of_robot_learning.html](https://vedder.io/misc/end_of_robot_learning.html)
+🔗 **Read more:** [https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/](https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/)
 
 ---
 
@@ -97,42 +97,42 @@ Milon Matubber is due before magistrates over the death of the teenager at a hou
 
 ---
 
-### 7. Formula 1 fans say it’s ‘worthwhile spending the money’
+### 7. How Gambian women turn plastic waste into livelihoods
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Formula 1 fans told Al Jazeera the cost of attending this year’s Qatar Grand Prix was ‘reasonable.
+From discarded bags to handmade goods, women are finding value in what others throw away.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/11/29/formula-1-fans-say-its-worthwhile-spending-the?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/11/29/formula-1-fans-say-its-worthwhile-spending-the?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/30/how-gambian-women-turn-plastic-waste-into-livelihoods?traffic_source=rss](https://www.aljazeera.com/news/2026/11/30/how-gambian-women-turn-plastic-waste-into-livelihoods?traffic_source=rss)
 
 ---
 
-### 8. Trump hails Spanish PM Sanchez’s election defeat as ‘great news’
+### 8. Israel approves pilot entry of foreign force in Gaza for ‘disarming Hamas’
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-US President Donald Trump has welcomed the election loss for Spanish Prime Minister Pedro Sanchez.
+Israeli cabinet clears first contingent of the US-backed International Stabilization Force into Palestinian territory.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/11/29/trump-hails-spanish-pm-sanchezs-election-defeat-as-great?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/11/29/trump-hails-spanish-pm-sanchezs-election-defeat-as-great?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss](https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss)
 
 ---
 
-### 9. Bukele threatens Haitian gang members if they do not surrender
+### 9. Iran war live: Tehran says no progress in US talks; Yemen’s Ras Isa hit
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The Salvadoran president warns gangs to disarm and return missing technicians, or &#039;what comes next won&#039;t be pretty&#039;.
+Araghchi says &#039;no new development&#039; in indirect talks with the US, as Saudi-led coalition and Houthis trade attacks.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/29/bukele-threatens-haitian-gang-members-if-they-do-not-surrender?traffic_source=rss](https://www.aljazeera.com/news/2026/11/29/bukele-threatens-haitian-gang-members-if-they-do-not-surrender?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss](https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss)
 
 ---
 
