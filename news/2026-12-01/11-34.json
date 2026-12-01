@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-01T11:34:56+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "BBC",
+        "Al Jazeera",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Pegasus spyware maker registers as a Canadian lobby",
+            "description": "<p>Article URL: <a href=\"https://www.thespec.com/news/canada/former-ceo-of-israeli-spyware-company-seeking-ontario-contracts-for-his-new-firm/article_9586fdfa-0475-5008-b02c-4c14fbeec7d2.html\">https://www.thespec.com/news/canada/former-ceo-of-israeli-spyware-company-seeking-ontario-contracts-for-his-new-firm/article_9586fdfa-0475-5008-b02c-4c14fbeec7d2.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50711540\">https://news.ycombinator.com/item?id=50711540</a></p>\n<p>Points: 12</p>\n<p># Comments: 1</p>",
+            "url": "https://www.thespec.com/news/canada/former-ceo-of-israeli-spyware-company-seeking-ontario-contracts-for-his-new-firm/article_9586fdfa-0475-5008-b02c-4c14fbeec7d2.html",
+            "published": "Tue, 01 Dec 2026 06:46:14 +0000",
+            "fetched": "2026-12-01T11:34:56+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+            "description": "<p>Article URL: <a href=\"https://blog.cloudflare.com/open-clairic/\">https://blog.cloudflare.com/open-clairic/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50710269\">https://news.ycombinator.com/item?id=50710269</a></p>\n<p>Points: 112</p>\n<p># Comments: 28</p>",
+            "url": "https://blog.cloudflare.com/open-clairic/",
+            "published": "Tue, 01 Dec 2026 03:08:58 +0000",
+            "fetched": "2026-12-01T11:34:56+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Cause of FAA systems failure that grounded flights nationwide identified",
+            "description": "<p>Article URL: <a href=\"https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html\">https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50710127\">https://news.ycombinator.com/item?id=50710127</a></p>\n<p>Points: 28</p>\n<p># Comments: 13</p>",
+            "url": "https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
+            "published": "Tue, 01 Dec 2026 02:45:29 +0000",
+            "fetched": "2026-12-01T11:34:56+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Power of attorney expert tried to seize control of elderly sisters' money, BBC finds",
+            "description": "Solicitor Craig Ward used forms the women say they never signed to try to control their money.",
+            "url": "https://www.bbc.co.uk/news/articles/cqy7r6nrkzv2o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 01 Dec 2026 06:00:15 GMT",
+            "fetched": "2026-12-01T11:34:56+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Watch: BBC confronts solicitor who tried to take control of elderly sisters' finances",
+            "description": "Craig Ward and his firm received more than £11,000 from the sisters - money not properly accounted for.",
+            "url": "https://www.bbc.co.uk/news/videos/cxj05enzn707o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 01 Dec 2026 06:00:29 GMT",
+            "fetched": "2026-12-01T11:34:56+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Russell Brand accuser speaks out to criticise use of rape myths in court",
+            "description": "Saima Afzal has waived her anonymity to speak about her experience to Channel 4 News.",
+            "url": "https://www.bbc.co.uk/news/articles/crx270jgdpjvo?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 30 Nov 2026 22:09:54 GMT",
+            "fetched": "2026-12-01T11:34:56+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "An Iran-US deal is still possible",
+            "description": "But it needs concerted international effort and persuasion to materialise.",
+            "url": "https://www.aljazeera.com/opinions/2026/12/1/an-iran-us-deal-is-still-possible?traffic_source=rss",
+            "published": "Tue, 01 Dec 2026 06:44:31 +0000",
+            "fetched": "2026-12-01T11:34:56+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Cosmetics a luxury for Palestinians in Gaza as shortages bite",
+            "description": "As prices soar and supplies dwindle, women in Gaza struggle to afford cosmetics once part of their daily routines.",
+            "url": "https://www.aljazeera.com/news/2026/12/1/cosmetics-a-luxury-for-palestinians-in-gaza-as-shortages-bite?traffic_source=rss",
+            "published": "Tue, 01 Dec 2026 06:30:53 +0000",
+            "fetched": "2026-12-01T11:34:56+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "US military says six killed in strike on alleged drug boat in Caribbean Sea",
+            "description": "Attack brings the number of people killed in such boat strikes since September last year to at least 246.",
+            "url": "https://www.aljazeera.com/news/2026/12/1/us-military-says-six-killed-in-strike-on-alleged-drug-boat-in-caribbean-sea?traffic_source=rss",
+            "published": "Tue, 01 Dec 2026 06:29:40 +0000",
+            "fetched": "2026-12-01T11:34:56+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Dugger, Cleburne, Alabama",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26791",
+            "published": "2026-11-25T10:43:00Z",
+            "fetched": "2026-12-01T11:34:56+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Bagley, Lafayette, Mississippi",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26792",
+            "published": "2026-11-24T10:44:00Z",
+            "fetched": "2026-12-01T11:34:56+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26793",
+            "published": "2026-11-24T08:15:00Z",
+            "fetched": "2026-12-01T11:34:56+03:30"
+        }
+    ]
+}
