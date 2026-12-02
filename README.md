@@ -1,6 +1,6 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-02 09:48:18
+**Last Update:** 2026-12-02 14:31:46
 
 **Total News:** 6
 
@@ -10,20 +10,20 @@
 
 ## 📰 Latest News
 
-### 1. Why did Channel 4 pull the Huw Edwards doc at the last minute?
+### 1. Victims' groups welcome Channel 4 dropping Huw Edwards documentary after backlash
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-BBC special correspondent Lucy Manning analyses what led to the broadcaster stopping the airing of Huw Edwards - Guilty documentary.
+The broadcaster dropped its programme at the last minute after "unprecedented levels of concern" from victims' groups.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cr8948g0xe2no?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cr8948g0xe2no?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 2. Katie Razzall: U-turn by Channel 4 leaves fate of Edwards documentary in doubt
+### 2. Katie Razzall: Channel 4's u-turn on Edwards documentary was late and damaging
 
 **Source:** BBC
 
@@ -36,55 +36,55 @@ The last-minute decision to pull the programme will be damaging for the channel,
 
 ---
 
-### 3. England's waste mountains are growing. Why are they so hard to stop?
+### 3. Open second bank account in case of cyber shutdown, Britons told
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Why is fly-tipping so widespread - and will the government’s pledges to tackle it make any difference?
+The AI minister tells the BBC people should consider having two bank accounts as a precaution.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cwrkgljp7gezo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cwrkgljp7gezo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 4. Israeli landfill closure fuels environmental crisis in occupied West Bank
+### 4. US Supreme Court to hear cases against assault weapon bans: What we know
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Waste piled up for three weeks across Palestinian towns near Jerusalem, forcing residents to burn or bury rubbish.
+Judges will decide whether bans on semiautomatic rifles violate the Second Amendment.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/2/israeli-landfill-closure-fuels-environmental-crisis-in-occupied-west-bank?traffic_source=rss](https://www.aljazeera.com/news/2026/12/2/israeli-landfill-closure-fuels-environmental-crisis-in-occupied-west-bank?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/2/us-supreme-court-to-hear-cases-against-assault-weapon-bans-what-we-know?traffic_source=rss](https://www.aljazeera.com/news/2026/12/2/us-supreme-court-to-hear-cases-against-assault-weapon-bans-what-we-know?traffic_source=rss)
 
 ---
 
-### 5. Bulldozer at glacial lake: Kashmiris protest India building Himalayan road
+### 5. Nvidia’s Huang denies sharing secrets: Key takeaways from Congress hearing
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Excavation near Sheshnag Lake sparks fears of ecological destruction as India pushes through infrastructure projects.
+Jensen Huang denies allegations of knowingly leaking Nvidia secrets amid US-China tensions over chip technology access.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/2/bulldozer-at-glacial-lake-kashmiris-protest-india-building-himalayan-road?traffic_source=rss](https://www.aljazeera.com/news/2026/12/2/bulldozer-at-glacial-lake-kashmiris-protest-india-building-himalayan-road?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/2/nvidias-huang-denies-sharing-secrets-key-takeaways-from-congress-hearing?traffic_source=rss](https://www.aljazeera.com/news/2026/12/2/nvidias-huang-denies-sharing-secrets-key-takeaways-from-congress-hearing?traffic_source=rss)
 
 ---
 
-### 6. OpenAI models beat UK’s toughest-ever cybersecurity test
+### 6. Winter storm exposes Gaza’s fragile shelters, risks meningitis outbreak
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-AI Security Institute says GPT-6.2 Astra and GPT-6 Astra can defeat best-practice cybersecurity measures.
+Displaced Palestinians face harsh winter with torn tarpaulins as at least 20,000 tents are flooded.
 
-🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/2/openai-models-beat-uks-toughest-ever-cybersecurity-test?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/2/openai-models-beat-uks-toughest-ever-cybersecurity-test?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak?traffic_source=rss](https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak?traffic_source=rss)
 
 ---
 

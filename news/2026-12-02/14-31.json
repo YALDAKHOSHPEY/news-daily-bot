@@ -1,0 +1,65 @@
+{
+    "update_time": "2026-12-02T14:31:46+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 6,
+    "sources_used": [
+        "BBC",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Victims' groups welcome Channel 4 dropping Huw Edwards documentary after backlash",
+            "description": "The broadcaster dropped its programme at the last minute after \"unprecedented levels of concern\" from victims' groups.",
+            "url": "https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 02 Dec 2026 09:39:51 GMT",
+            "fetched": "2026-12-02T14:31:46+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Katie Razzall: Channel 4's u-turn on Edwards documentary was late and damaging",
+            "description": "The last-minute decision to pull the programme will be damaging for the channel, writes the BBC's media editor.",
+            "url": "https://www.bbc.co.uk/news/articles/ckp80zv72n0lo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 02 Dec 2026 03:24:20 GMT",
+            "fetched": "2026-12-02T14:31:46+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Open second bank account in case of cyber shutdown, Britons told",
+            "description": "The AI minister tells the BBC people should consider having two bank accounts as a precaution.",
+            "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 02 Dec 2026 10:56:34 GMT",
+            "fetched": "2026-12-02T14:31:46+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "US Supreme Court to hear cases against assault weapon bans: What we know",
+            "description": "Judges will decide whether bans on semiautomatic rifles violate the Second Amendment.",
+            "url": "https://www.aljazeera.com/news/2026/12/2/us-supreme-court-to-hear-cases-against-assault-weapon-bans-what-we-know?traffic_source=rss",
+            "published": "Wed, 02 Dec 2026 10:38:46 +0000",
+            "fetched": "2026-12-02T14:31:46+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Nvidia’s Huang denies sharing secrets: Key takeaways from Congress hearing",
+            "description": "Jensen Huang denies allegations of knowingly leaking Nvidia secrets amid US-China tensions over chip technology access.",
+            "url": "https://www.aljazeera.com/news/2026/12/2/nvidias-huang-denies-sharing-secrets-key-takeaways-from-congress-hearing?traffic_source=rss",
+            "published": "Wed, 02 Dec 2026 10:36:24 +0000",
+            "fetched": "2026-12-02T14:31:46+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Winter storm exposes Gaza’s fragile shelters, risks meningitis outbreak",
+            "description": "Displaced Palestinians face harsh winter with torn tarpaulins as at least 20,000 tents are flooded.",
+            "url": "https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak?traffic_source=rss",
+            "published": "Wed, 02 Dec 2026 10:10:35 +0000",
+            "fetched": "2026-12-02T14:31:46+03:30"
+        }
+    ]
+}
