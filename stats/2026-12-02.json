@@ -1,0 +1,14 @@
+{
+    "date": "2026-12-02",
+    "commits": [
+        {
+            "time": "09-48",
+            "news_count": 6,
+            "sources": [
+                "BBC",
+                "Al Jazeera"
+            ]
+        }
+    ],
+    "total_news": 6
+}

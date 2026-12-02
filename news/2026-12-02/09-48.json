@@ -1,0 +1,65 @@
+{
+    "update_time": "2026-12-02T09:48:18+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 6,
+    "sources_used": [
+        "BBC",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Why did Channel 4 pull the Huw Edwards doc at the last minute?",
+            "description": "BBC special correspondent Lucy Manning analyses what led to the broadcaster stopping the airing of Huw Edwards - Guilty documentary.",
+            "url": "https://www.bbc.co.uk/news/videos/cr8948g0xe2no?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 01 Dec 2026 21:40:26 GMT",
+            "fetched": "2026-12-02T09:48:18+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Katie Razzall: U-turn by Channel 4 leaves fate of Edwards documentary in doubt",
+            "description": "The last-minute decision to pull the programme will be damaging for the channel, writes the BBC's media editor.",
+            "url": "https://www.bbc.co.uk/news/articles/ckp80zv72n0lo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 02 Dec 2026 03:24:20 GMT",
+            "fetched": "2026-12-02T09:48:18+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "England's waste mountains are growing. Why are they so hard to stop?",
+            "description": "Why is fly-tipping so widespread - and will the government’s pledges to tackle it make any difference?",
+            "url": "https://www.bbc.co.uk/news/articles/cwrkgljp7gezo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 02 Dec 2026 01:19:35 GMT",
+            "fetched": "2026-12-02T09:48:18+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Israeli landfill closure fuels environmental crisis in occupied West Bank",
+            "description": "Waste piled up for three weeks across Palestinian towns near Jerusalem, forcing residents to burn or bury rubbish.",
+            "url": "https://www.aljazeera.com/news/2026/12/2/israeli-landfill-closure-fuels-environmental-crisis-in-occupied-west-bank?traffic_source=rss",
+            "published": "Wed, 02 Dec 2026 05:52:42 +0000",
+            "fetched": "2026-12-02T09:48:18+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Bulldozer at glacial lake: Kashmiris protest India building Himalayan road",
+            "description": "Excavation near Sheshnag Lake sparks fears of ecological destruction as India pushes through infrastructure projects.",
+            "url": "https://www.aljazeera.com/news/2026/12/2/bulldozer-at-glacial-lake-kashmiris-protest-india-building-himalayan-road?traffic_source=rss",
+            "published": "Wed, 02 Dec 2026 05:37:40 +0000",
+            "fetched": "2026-12-02T09:48:18+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "OpenAI models beat UK’s toughest-ever cybersecurity test",
+            "description": "AI Security Institute says GPT-6.2 Astra and GPT-6 Astra can defeat best-practice cybersecurity measures.",
+            "url": "https://www.aljazeera.com/economy/2026/12/2/openai-models-beat-uks-toughest-ever-cybersecurity-test?traffic_source=rss",
+            "published": "Wed, 02 Dec 2026 05:03:15 +0000",
+            "fetched": "2026-12-02T09:48:18+03:30"
+        }
+    ]
+}
