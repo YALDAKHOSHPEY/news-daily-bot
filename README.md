@@ -1,90 +1,129 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-02 14:31:46
+**Last Update:** 2026-12-03 11:56:33
 
-**Total News:** 6
+**Total News:** 9
 
-**Sources:** BBC, Al Jazeera
+**Sources:** BBC, NASA, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Victims' groups welcome Channel 4 dropping Huw Edwards documentary after backlash
+### 1. Tech companies issue urgent call for advanced security over AI threat
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The broadcaster dropped its programme at the last minute after "unprecedented levels of concern" from victims' groups.
+OpenAI, Anthropic, Microsoft and Google are among a group of tech giants  calling for organisations to strengthen encryption standards.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 2. Katie Razzall: Channel 4's u-turn on Edwards documentary was late and damaging
+### 2. Duke and Duchess of Sussex denied extra police protection
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The last-minute decision to pull the programme will be damaging for the channel, writes the BBC's media editor.
+A government spokesperson said it could not comment on individual security cases, but arrangements were "rigorous and proportionate".
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ckp80zv72n0lo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ckp80zv72n0lo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c63dg0793zyvo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c63dg0793zyvo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 3. Open second bank account in case of cyber shutdown, Britons told
+### 3. Prince Harry's bid for publicly funded security in UK rejected
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The AI minister tells the BBC people should consider having two bank accounts as a precaution.
+A spokesperson for the Sussexes says Prince Harry "wants what every husband and father needs - to know that his wife and children are safe."
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cm1j6947p35lo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cm1j6947p35lo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 4. US Supreme Court to hear cases against assault weapon bans: What we know
+### 4. Jailed Lebanese Sunni cleric may soon walk free
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Judges will decide whether bans on semiautomatic rifles violate the Second Amendment.
+Sunni preacher&#039;s potential release highlights longstanding grievances and Lebanon&#039;s shifting balance of power.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/2/us-supreme-court-to-hear-cases-against-assault-weapon-bans-what-we-know?traffic_source=rss](https://www.aljazeera.com/news/2026/12/2/us-supreme-court-to-hear-cases-against-assault-weapon-bans-what-we-know?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/3/ahmed-al-assir-lebanons-most-notorious-prisoner-to-be-released?traffic_source=rss](https://www.aljazeera.com/news/2026/12/3/ahmed-al-assir-lebanons-most-notorious-prisoner-to-be-released?traffic_source=rss)
 
 ---
 
-### 5. Nvidia’s Huang denies sharing secrets: Key takeaways from Congress hearing
+### 5. Lamine Yamal shines in Barcelona’s 2-1 win over Atletico Madrid
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Jensen Huang denies allegations of knowingly leaking Nvidia secrets amid US-China tensions over chip technology access.
+Barcelona are six points clear at the top of La Liga table, with Real Madrid second after their 4-0 win over Sociedad.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/2/nvidias-huang-denies-sharing-secrets-key-takeaways-from-congress-hearing?traffic_source=rss](https://www.aljazeera.com/news/2026/12/2/nvidias-huang-denies-sharing-secrets-key-takeaways-from-congress-hearing?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/3/lamine-yamal-shines-in-barcelonas-2-1-win-over-atletico-madrid?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/3/lamine-yamal-shines-in-barcelonas-2-1-win-over-atletico-madrid?traffic_source=rss)
 
 ---
 
-### 6. Winter storm exposes Gaza’s fragile shelters, risks meningitis outbreak
+### 6. Inside the Deadly Fight to Save Brazil’s Amazon | Al Jazeera Originals
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Displaced Palestinians face harsh winter with torn tarpaulins as at least 20,000 tents are flooded.
+Indigenous guardians in Brazil&#039;s Amazon risk their lives to protect their forest from illegal loggers and ranchers.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak?traffic_source=rss](https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/al-jazeera-originals/2026/12/3/inside-the-deadly-fight-to-save-brazils-amazon-al-jazeera-originals?traffic_source=rss](https://www.aljazeera.com/video/al-jazeera-originals/2026/12/3/inside-the-deadly-fight-to-save-brazils-amazon-al-jazeera-originals?traffic_source=rss)
+
+---
+
+### 7. Wildfire Dugger, Cleburne, Alabama
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26791](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26791)
+
+---
+
+### 8. Wildfire Bagley, Lafayette, Mississippi
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26792](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26792)
+
+---
+
+### 9. Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26793](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26793)
 
 ---
 

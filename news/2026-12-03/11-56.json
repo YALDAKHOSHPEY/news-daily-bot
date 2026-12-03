@@ -1,0 +1,93 @@
+{
+    "update_time": "2026-12-03T11:56:33+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 9,
+    "sources_used": [
+        "BBC",
+        "NASA",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Tech companies issue urgent call for advanced security over AI threat",
+            "description": "OpenAI, Anthropic, Microsoft and Google are among a group of tech giants  calling for organisations to strengthen encryption standards.",
+            "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 03 Dec 2026 08:15:21 GMT",
+            "fetched": "2026-12-03T11:56:33+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Duke and Duchess of Sussex denied extra police protection",
+            "description": "A government spokesperson said it could not comment on individual security cases, but arrangements were \"rigorous and proportionate\".",
+            "url": "https://www.bbc.co.uk/news/articles/c63dg0793zyvo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 02 Dec 2026 21:58:58 GMT",
+            "fetched": "2026-12-03T11:56:33+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Prince Harry's bid for publicly funded security in UK rejected",
+            "description": "A spokesperson for the Sussexes says Prince Harry \"wants what every husband and father needs - to know that his wife and children are safe.\"",
+            "url": "https://www.bbc.co.uk/news/videos/cm1j6947p35lo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 02 Dec 2026 22:12:36 GMT",
+            "fetched": "2026-12-03T11:56:33+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Jailed Lebanese Sunni cleric may soon walk free",
+            "description": "Sunni preacher&#039;s potential release highlights longstanding grievances and Lebanon&#039;s shifting balance of power.",
+            "url": "https://www.aljazeera.com/news/2026/12/3/ahmed-al-assir-lebanons-most-notorious-prisoner-to-be-released?traffic_source=rss",
+            "published": "Thu, 03 Dec 2026 08:09:44 +0000",
+            "fetched": "2026-12-03T11:56:33+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Lamine Yamal shines in Barcelona’s 2-1 win over Atletico Madrid",
+            "description": "Barcelona are six points clear at the top of La Liga table, with Real Madrid second after their 4-0 win over Sociedad.",
+            "url": "https://www.aljazeera.com/sports/2026/12/3/lamine-yamal-shines-in-barcelonas-2-1-win-over-atletico-madrid?traffic_source=rss",
+            "published": "Thu, 03 Dec 2026 08:06:50 +0000",
+            "fetched": "2026-12-03T11:56:33+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Inside the Deadly Fight to Save Brazil’s Amazon | Al Jazeera Originals",
+            "description": "Indigenous guardians in Brazil&#039;s Amazon risk their lives to protect their forest from illegal loggers and ranchers.",
+            "url": "https://www.aljazeera.com/video/al-jazeera-originals/2026/12/3/inside-the-deadly-fight-to-save-brazils-amazon-al-jazeera-originals?traffic_source=rss",
+            "published": "Thu, 03 Dec 2026 08:01:33 +0000",
+            "fetched": "2026-12-03T11:56:33+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Dugger, Cleburne, Alabama",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26791",
+            "published": "2026-11-25T10:43:00Z",
+            "fetched": "2026-12-03T11:56:33+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Bagley, Lafayette, Mississippi",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26792",
+            "published": "2026-11-24T10:44:00Z",
+            "fetched": "2026-12-03T11:56:33+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26793",
+            "published": "2026-11-24T08:15:00Z",
+            "fetched": "2026-12-03T11:56:33+03:30"
+        }
+    ]
+}
