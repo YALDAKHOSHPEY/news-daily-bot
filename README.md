@@ -1,29 +1,90 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-03 11:56:33
+**Last Update:** 2026-12-03 17:08:33
 
-**Total News:** 9
+**Total News:** 12
 
-**Sources:** BBC, NASA, Al Jazeera
+**Sources:** Hacker News, NASA, Al Jazeera, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Tech companies issue urgent call for advanced security over AI threat
+### 1. Stop It. Just Stop It
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.science.org/content/blog-post/stop-it-just-stop-it">https://www.science.org/content/blog-post/stop-it-just-stop-it</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50744748">https://news.ycombinator.com/item?id=50744748</a></p>
+<p>Points: 172</p>
+<p># Comments: 51</p>
+
+🔗 **Read more:** [https://www.science.org/content/blog-post/stop-it-just-stop-it](https://www.science.org/content/blog-post/stop-it-just-stop-it)
+
+---
+
+### 2. Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://github.com/hyscaler/HyScribe">https://github.com/hyscaler/HyScribe</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50744619">https://news.ycombinator.com/item?id=50744619</a></p>
+<p>Points: 19</p>
+<p># Comments: 13</p>
+
+🔗 **Read more:** [https://github.com/hyscaler/HyScribe](https://github.com/hyscaler/HyScribe)
+
+---
+
+### 3. Cloudflare will be fully post-quantum in 2027
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://blog.cloudflare.com/project-quantum-leap/">https://blog.cloudflare.com/project-quantum-leap/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50744609">https://news.ycombinator.com/item?id=50744609</a></p>
+<p>Points: 153</p>
+<p># Comments: 101</p>
+
+🔗 **Read more:** [https://blog.cloudflare.com/project-quantum-leap/](https://blog.cloudflare.com/project-quantum-leap/)
+
+---
+
+### 4. Tech companies issue urgent call for advanced security over AI threat
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-OpenAI, Anthropic, Microsoft and Google are among a group of tech giants  calling for organisations to strengthen encryption standards.
+Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 2. Duke and Duchess of Sussex denied extra police protection
+### 5. 'It's completely off the charts': El Niño phenomenon is strongest since records began, UN declares
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 6. Duke and Duchess of Sussex denied extra police protection
 
 **Source:** BBC
 
@@ -36,59 +97,46 @@ A government spokesperson said it could not comment on individual security cases
 
 ---
 
-### 3. Prince Harry's bid for publicly funded security in UK rejected
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-A spokesperson for the Sussexes says Prince Harry "wants what every husband and father needs - to know that his wife and children are safe."
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cm1j6947p35lo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cm1j6947p35lo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 4. Jailed Lebanese Sunni cleric may soon walk free
+### 7. Four killed in Russian attack on Kyiv shopping centre
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Sunni preacher&#039;s potential release highlights longstanding grievances and Lebanon&#039;s shifting balance of power.
+Missile hits roof of a shopping centre in Obolon in northern Kyiv after days of deadly Russian attacks on the capital.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/3/ahmed-al-assir-lebanons-most-notorious-prisoner-to-be-released?traffic_source=rss](https://www.aljazeera.com/news/2026/12/3/ahmed-al-assir-lebanons-most-notorious-prisoner-to-be-released?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/3/four-killed-in-russian-attack-on-kyiv-shopping-centre?traffic_source=rss](https://www.aljazeera.com/news/2026/12/3/four-killed-in-russian-attack-on-kyiv-shopping-centre?traffic_source=rss)
 
 ---
 
-### 5. Lamine Yamal shines in Barcelona’s 2-1 win over Atletico Madrid
+### 8. UNRWA chief says agency fired 70 Gaza workers over risk of Israeli attacks
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Barcelona are six points clear at the top of La Liga table, with Real Madrid second after their 4-0 win over Sociedad.
+UNRWA’s acting commissioner-general Christian Saunders says there was strong reason to believe they would be targeted.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/3/lamine-yamal-shines-in-barcelonas-2-1-win-over-atletico-madrid?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/3/lamine-yamal-shines-in-barcelonas-2-1-win-over-atletico-madrid?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/3/unrwa-chief-says-agency-fired-70-gaza-workers-over-risk-of-israeli-attacks?traffic_source=rss](https://www.aljazeera.com/news/2026/12/3/unrwa-chief-says-agency-fired-70-gaza-workers-over-risk-of-israeli-attacks?traffic_source=rss)
 
 ---
 
-### 6. Inside the Deadly Fight to Save Brazil’s Amazon | Al Jazeera Originals
+### 9. Bennett’s party dumps him: What it means for Eisenkot, Israel gov’t talks
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Indigenous guardians in Brazil&#039;s Amazon risk their lives to protect their forest from illegal loggers and ranchers.
+Bennett&#039;s veto leaves Eisenkot with shrinking options to unseat Netanyahu
 
-🔗 **Read more:** [https://www.aljazeera.com/video/al-jazeera-originals/2026/12/3/inside-the-deadly-fight-to-save-brazils-amazon-al-jazeera-originals?traffic_source=rss](https://www.aljazeera.com/video/al-jazeera-originals/2026/12/3/inside-the-deadly-fight-to-save-brazils-amazon-al-jazeera-originals?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/3/bennetts-party-dumps-him-what-it-means-for-eisenkot-israel-govt-talks?traffic_source=rss](https://www.aljazeera.com/news/2026/12/3/bennetts-party-dumps-him-what-it-means-for-eisenkot-israel-govt-talks?traffic_source=rss)
 
 ---
 
-### 7. Wildfire Dugger, Cleburne, Alabama
+### 10. Wildfire Dugger, Cleburne, Alabama
 
 **Source:** NASA
 
@@ -101,7 +149,7 @@ Natural event: Wildfires
 
 ---
 
-### 8. Wildfire Bagley, Lafayette, Mississippi
+### 11. Wildfire Bagley, Lafayette, Mississippi
 
 **Source:** NASA
 
@@ -114,7 +162,7 @@ Natural event: Wildfires
 
 ---
 
-### 9. Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin
+### 12. Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin
 
 **Source:** NASA
 

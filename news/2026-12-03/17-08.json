@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-03T17:08:33+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Hacker News",
+        "NASA",
+        "Al Jazeera",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Stop It. Just Stop It",
+            "description": "<p>Article URL: <a href=\"https://www.science.org/content/blog-post/stop-it-just-stop-it\">https://www.science.org/content/blog-post/stop-it-just-stop-it</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50744748\">https://news.ycombinator.com/item?id=50744748</a></p>\n<p>Points: 172</p>\n<p># Comments: 51</p>",
+            "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
+            "published": "Thu, 03 Dec 2026 12:40:15 +0000",
+            "fetched": "2026-12-03T17:08:33+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust",
+            "description": "<p>Article URL: <a href=\"https://github.com/hyscaler/HyScribe\">https://github.com/hyscaler/HyScribe</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50744619\">https://news.ycombinator.com/item?id=50744619</a></p>\n<p>Points: 19</p>\n<p># Comments: 13</p>",
+            "url": "https://github.com/hyscaler/HyScribe",
+            "published": "Thu, 03 Dec 2026 12:28:00 +0000",
+            "fetched": "2026-12-03T17:08:33+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Cloudflare will be fully post-quantum in 2027",
+            "description": "<p>Article URL: <a href=\"https://blog.cloudflare.com/project-quantum-leap/\">https://blog.cloudflare.com/project-quantum-leap/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50744609\">https://news.ycombinator.com/item?id=50744609</a></p>\n<p>Points: 153</p>\n<p># Comments: 101</p>",
+            "url": "https://blog.cloudflare.com/project-quantum-leap/",
+            "published": "Thu, 03 Dec 2026 12:26:38 +0000",
+            "fetched": "2026-12-03T17:08:33+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Tech companies issue urgent call for advanced security over AI threat",
+            "description": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
+            "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 03 Dec 2026 10:52:23 GMT",
+            "fetched": "2026-12-03T17:08:33+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "'It's completely off the charts': El Niño phenomenon is strongest since records began, UN declares",
+            "description": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
+            "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 03 Dec 2026 09:49:12 GMT",
+            "fetched": "2026-12-03T17:08:33+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Duke and Duchess of Sussex denied extra police protection",
+            "description": "A government spokesperson said it could not comment on individual security cases, but arrangements were \"rigorous and proportionate\".",
+            "url": "https://www.bbc.co.uk/news/articles/c63dg0793zyvo?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 03 Dec 2026 09:38:37 GMT",
+            "fetched": "2026-12-03T17:08:33+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Four killed in Russian attack on Kyiv shopping centre",
+            "description": "Missile hits roof of a shopping centre in Obolon in northern Kyiv after days of deadly Russian attacks on the capital.",
+            "url": "https://www.aljazeera.com/news/2026/12/3/four-killed-in-russian-attack-on-kyiv-shopping-centre?traffic_source=rss",
+            "published": "Thu, 03 Dec 2026 13:15:18 +0000",
+            "fetched": "2026-12-03T17:08:33+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "UNRWA chief says agency fired 70 Gaza workers over risk of Israeli attacks",
+            "description": "UNRWA’s acting commissioner-general Christian Saunders says there was strong reason to believe they would be targeted.",
+            "url": "https://www.aljazeera.com/news/2026/12/3/unrwa-chief-says-agency-fired-70-gaza-workers-over-risk-of-israeli-attacks?traffic_source=rss",
+            "published": "Thu, 03 Dec 2026 12:47:07 +0000",
+            "fetched": "2026-12-03T17:08:33+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Bennett’s party dumps him: What it means for Eisenkot, Israel gov’t talks",
+            "description": "Bennett&#039;s veto leaves Eisenkot with shrinking options to unseat Netanyahu",
+            "url": "https://www.aljazeera.com/news/2026/12/3/bennetts-party-dumps-him-what-it-means-for-eisenkot-israel-govt-talks?traffic_source=rss",
+            "published": "Thu, 03 Dec 2026 12:31:55 +0000",
+            "fetched": "2026-12-03T17:08:33+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Dugger, Cleburne, Alabama",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26791",
+            "published": "2026-11-25T10:43:00Z",
+            "fetched": "2026-12-03T17:08:33+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Bagley, Lafayette, Mississippi",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26792",
+            "published": "2026-11-24T10:44:00Z",
+            "fetched": "2026-12-03T17:08:33+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26793",
+            "published": "2026-11-24T08:15:00Z",
+            "fetched": "2026-12-03T17:08:33+03:30"
+        }
+    ]
+}
