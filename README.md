@@ -1,138 +1,138 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-03 17:08:33
+**Last Update:** 2026-12-04 10:24:15
 
 **Total News:** 12
 
-**Sources:** Hacker News, NASA, Al Jazeera, BBC
+**Sources:** BBC, NASA, Al Jazeera, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. Stop It. Just Stop It
+### 1. Keeping HTTPS Connections Safe in Chrome
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.science.org/content/blog-post/stop-it-just-stop-it">https://www.science.org/content/blog-post/stop-it-just-stop-it</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50744748">https://news.ycombinator.com/item?id=50744748</a></p>
-<p>Points: 172</p>
-<p># Comments: 51</p>
+<p>Article URL: <a href="https://blog.google/security/keeping-https-connections-safe-in-chrome/">https://blog.google/security/keeping-https-connections-safe-in-chrome/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50756729">https://news.ycombinator.com/item?id=50756729</a></p>
+<p>Points: 46</p>
+<p># Comments: 10</p>
 
-🔗 **Read more:** [https://www.science.org/content/blog-post/stop-it-just-stop-it](https://www.science.org/content/blog-post/stop-it-just-stop-it)
+🔗 **Read more:** [https://blog.google/security/keeping-https-connections-safe-in-chrome/](https://blog.google/security/keeping-https-connections-safe-in-chrome/)
 
 ---
 
-### 2. Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust
+### 2. Memtest86 v9.10 adds NUMA support for multi-socket servers
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/hyscaler/HyScribe">https://github.com/hyscaler/HyScribe</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50744619">https://news.ycombinator.com/item?id=50744619</a></p>
-<p>Points: 19</p>
-<p># Comments: 13</p>
+<p>Article URL: <a href="https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10">https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50756380">https://news.ycombinator.com/item?id=50756380</a></p>
+<p>Points: 60</p>
+<p># Comments: 2</p>
 
-🔗 **Read more:** [https://github.com/hyscaler/HyScribe](https://github.com/hyscaler/HyScribe)
+🔗 **Read more:** [https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10](https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10)
 
 ---
 
-### 3. Cloudflare will be fully post-quantum in 2027
+### 3. OpenAI Is Struggling to Raise Capital: "Air has come out of the bubble"
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://blog.cloudflare.com/project-quantum-leap/">https://blog.cloudflare.com/project-quantum-leap/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50744609">https://news.ycombinator.com/item?id=50744609</a></p>
-<p>Points: 153</p>
-<p># Comments: 101</p>
+<p>Article URL: <a href="https://futurism.com/artificial-intelligence/openai-financial-trouble">https://futurism.com/artificial-intelligence/openai-financial-trouble</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50756365">https://news.ycombinator.com/item?id=50756365</a></p>
+<p>Points: 89</p>
+<p># Comments: 72</p>
 
-🔗 **Read more:** [https://blog.cloudflare.com/project-quantum-leap/](https://blog.cloudflare.com/project-quantum-leap/)
+🔗 **Read more:** [https://futurism.com/artificial-intelligence/openai-financial-trouble](https://futurism.com/artificial-intelligence/openai-financial-trouble)
 
 ---
 
-### 4. Tech companies issue urgent call for advanced security over AI threat
+### 4. US 'concerned' by reported plans to extend BBC licence fee to streaming platforms
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.
+The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. 'It's completely off the charts': El Niño phenomenon is strongest since records began, UN declares
+### 5. Russell Brand lodges appeal after rape and sexual assault convictions
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.
+The disgraced comedian was convicted in November and is currently serving his sentence at HMP Littlehey.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c63egd49k3x5o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c63egd49k3x5o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Duke and Duchess of Sussex denied extra police protection
+### 6. Bitcoin hits two-year low over AI encryption fears
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-A government spokesperson said it could not comment on individual security cases, but arrangements were "rigorous and proportionate".
+Some of the world's biggest tech firms have urged organisations to update their encryption systems.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c63dg0793zyvo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c63dg0793zyvo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Four killed in Russian attack on Kyiv shopping centre
+### 7. Quail farming becoming a lifeline for families in Gaza Strip
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Missile hits roof of a shopping centre in Obolon in northern Kyiv after days of deadly Russian attacks on the capital.
+Gaza quail breeders are rebuilding their flocks to feed their families and make a living.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/3/four-killed-in-russian-attack-on-kyiv-shopping-centre?traffic_source=rss](https://www.aljazeera.com/news/2026/12/3/four-killed-in-russian-attack-on-kyiv-shopping-centre?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/4/quail-farming-grows-as-lifeline-for-families-in-gaza-strip?traffic_source=rss](https://www.aljazeera.com/news/2026/12/4/quail-farming-grows-as-lifeline-for-families-in-gaza-strip?traffic_source=rss)
 
 ---
 
-### 8. UNRWA chief says agency fired 70 Gaza workers over risk of Israeli attacks
+### 8. Why is the UK delaying a decision on Rosebank oil until 2027?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-UNRWA’s acting commissioner-general Christian Saunders says there was strong reason to believe they would be targeted.
+UK pushes Rosebank oilfield decision to next year as Labour MPs split over climate, jobs and energy security.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/3/unrwa-chief-says-agency-fired-70-gaza-workers-over-risk-of-israeli-attacks?traffic_source=rss](https://www.aljazeera.com/news/2026/12/3/unrwa-chief-says-agency-fired-70-gaza-workers-over-risk-of-israeli-attacks?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/4/why-is-burnham-pushing-a-call-on-uks-rosebank-oil-field-back-to-2027?traffic_source=rss](https://www.aljazeera.com/news/2026/12/4/why-is-burnham-pushing-a-call-on-uks-rosebank-oil-field-back-to-2027?traffic_source=rss)
 
 ---
 
-### 9. Bennett’s party dumps him: What it means for Eisenkot, Israel gov’t talks
+### 9. Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Bennett&#039;s veto leaves Eisenkot with shrinking options to unseat Netanyahu
+The maritime incidents have been confirmed in and around the Strait of Hormuz, disrupting oil flow.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/3/bennetts-party-dumps-him-what-it-means-for-eisenkot-israel-govt-talks?traffic_source=rss](https://www.aljazeera.com/news/2026/12/3/bennetts-party-dumps-him-what-it-means-for-eisenkot-israel-govt-talks?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war?traffic_source=rss](https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war?traffic_source=rss)
 
 ---
 
