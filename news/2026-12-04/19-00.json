@@ -1,0 +1,93 @@
+{
+    "update_time": "2026-12-04T19:00:26+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 9,
+    "sources_used": [
+        "Hacker News",
+        "BBC",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Richest 0.01% of Americans now hold their largest share of wealth in US history",
+            "description": "<p>Article URL: <a href=\"https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j\">https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50761388\">https://news.ycombinator.com/item?id=50761388</a></p>\n<p>Points: 43</p>\n<p># Comments: 22</p>",
+            "url": "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j",
+            "published": "Fri, 04 Dec 2026 14:37:23 +0000",
+            "fetched": "2026-12-04T19:00:26+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+            "description": "<p>Article URL: <a href=\"https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off\">https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50760716\">https://news.ycombinator.com/item?id=50760716</a></p>\n<p>Points: 39</p>\n<p># Comments: 11</p>",
+            "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+            "published": "Fri, 04 Dec 2026 13:52:04 +0000",
+            "fetched": "2026-12-04T19:00:26+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+            "description": "<p>Article URL: <a href=\"https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/\">https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50760520\">https://news.ycombinator.com/item?id=50760520</a></p>\n<p>Points: 180</p>\n<p># Comments: 80</p>",
+            "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+            "published": "Fri, 04 Dec 2026 13:35:38 +0000",
+            "fetched": "2026-12-04T19:00:26+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "'Dexter' killer binge-watched every episode one summer - months later he murdered a woman",
+            "description": "Benjamin Day was obsessed with the US drama and smirked when police linked his crime to the show.",
+            "url": "https://www.bbc.co.uk/news/articles/cmdx1l9lze0zo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 04 Dec 2026 13:27:20 GMT",
+            "fetched": "2026-12-04T19:00:26+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Five killed in explosives accident at Russian nuclear centre, officials say",
+            "description": "Officials say there is \"no threat to people or the environment\" after the incident at a key research facility in Sarov.",
+            "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 04 Dec 2026 13:27:11 GMT",
+            "fetched": "2026-12-04T19:00:26+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Watch: What we know about deadly accident at Russian nuclear centre",
+            "description": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.",
+            "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 04 Dec 2026 14:19:25 GMT",
+            "fetched": "2026-12-04T19:00:26+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Nationalist protesters in Myanmar rally against UN court’s genocide ruling",
+            "description": "Buddhist monks among nationalist activists leading marches in Yangon and Mandalay against the ICJ&#039;s Rohingya decision.",
+            "url": "https://www.aljazeera.com/news/2026/12/4/nationalist-protesters-in-myanmar-rally-against-un-courts-genocide-ruling?traffic_source=rss",
+            "published": "Fri, 04 Dec 2026 15:11:15 +0000",
+            "fetched": "2026-12-04T19:00:26+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "US-backed ‘peacekeeping force’ to enter Gaza: What are the risks?",
+            "description": "Analyst say the ISF&#039;s mandate is unclear and risks facilitating &#039;the West Bankinisation of Gaza&#039;.",
+            "url": "https://www.aljazeera.com/news/2026/12/4/us-backed-peacekeeping-force-to-enter-gaza-what-are-the-risks?traffic_source=rss",
+            "published": "Fri, 04 Dec 2026 14:06:02 +0000",
+            "fetched": "2026-12-04T19:00:26+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "UK, France ambassadors summoned by Russia after ‘fake’ call",
+            "description": "Russia summons UK and French ambassadors over an alleged plot to seize Russian territory that both countries call fake.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call?traffic_source=rss",
+            "published": "Fri, 04 Dec 2026 13:40:23 +0000",
+            "fetched": "2026-12-04T19:00:26+03:30"
+        }
+    ]
+}
