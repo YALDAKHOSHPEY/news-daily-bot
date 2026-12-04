@@ -1,64 +1,29 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-04 19:00:26
+**Last Update:** 2026-12-04 21:42:14
 
 **Total News:** 9
 
-**Sources:** Hacker News, BBC, Al Jazeera
+**Sources:** NASA, Al Jazeera, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Richest 0.01% of Americans now hold their largest share of wealth in US history
+### 1. Man jailed for murdering woman, 24, in attack copying Dexter TV show
 
-**Source:** Hacker News
+**Source:** BBC
 
-**Category:** technology
+**Category:** world
 
 **Description:**
-<p>Article URL: <a href="https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j">https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50761388">https://news.ycombinator.com/item?id=50761388</a></p>
-<p>Points: 43</p>
-<p># Comments: 22</p>
+Benjamin Day is handed a life sentence for the "horrific, premeditated" murder of Maria Saceanu.
 
-🔗 **Read more:** [https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j](https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 2. Fears over OpenAI missing revenue targets prompt tech sell-off
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off">https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50760716">https://news.ycombinator.com/item?id=50760716</a></p>
-<p>Points: 39</p>
-<p># Comments: 11</p>
-
-🔗 **Read more:** [https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off](https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off)
-
----
-
-### 3. Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/">https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50760520">https://news.ycombinator.com/item?id=50760520</a></p>
-<p>Points: 180</p>
-<p># Comments: 80</p>
-
-🔗 **Read more:** [https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/](https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/)
-
----
-
-### 4. 'Dexter' killer binge-watched every episode one summer - months later he murdered a woman
+### 2. 'Dexter' killer binge-watched every episode one summer - months later he murdered a woman
 
 **Source:** BBC
 
@@ -71,68 +36,94 @@ Benjamin Day was obsessed with the US drama and smirked when police linked his c
 
 ---
 
-### 5. Five killed in explosives accident at Russian nuclear centre, officials say
+### 3. Five killed in explosion at Russian nuclear centre, officials say
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Officials say there is "no threat to people or the environment" after the incident at a key research facility in Sarov.
+Emergency officials say there is "no threat" after the incident at the nuclear weapons development and research facility.
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Watch: What we know about deadly accident at Russian nuclear centre
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. Nationalist protesters in Myanmar rally against UN court’s genocide ruling
+### 4. Ukraine’s Western allies vow tougher clampdown on Russia’s ‘shadow fleet’
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Buddhist monks among nationalist activists leading marches in Yangon and Mandalay against the ICJ&#039;s Rohingya decision.
+Statement after Paris meeting says countries to impose stricter inspections, sanctions, interdictions on oil tankers.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/4/nationalist-protesters-in-myanmar-rally-against-un-courts-genocide-ruling?traffic_source=rss](https://www.aljazeera.com/news/2026/12/4/nationalist-protesters-in-myanmar-rally-against-un-courts-genocide-ruling?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet?traffic_source=rss](https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet?traffic_source=rss)
 
 ---
 
-### 8. US-backed ‘peacekeeping force’ to enter Gaza: What are the risks?
+### 5. Israeli army kills at least four people near southern Syria buffer zone
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Analyst say the ISF&#039;s mandate is unclear and risks facilitating &#039;the West Bankinisation of Gaza&#039;.
+Syrian news agency reports that the government is investigating armed group suspected of trying to enter zone.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/4/us-backed-peacekeeping-force-to-enter-gaza-what-are-the-risks?traffic_source=rss](https://www.aljazeera.com/news/2026/12/4/us-backed-peacekeeping-force-to-enter-gaza-what-are-the-risks?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/4/israeli-army-kills-at-least-four-people-near-southern-syria-buffer-zone?traffic_source=rss](https://www.aljazeera.com/news/2026/12/4/israeli-army-kills-at-least-four-people-near-southern-syria-buffer-zone?traffic_source=rss)
 
 ---
 
-### 9. UK, France ambassadors summoned by Russia after ‘fake’ call
+### 6. Jet drops leaflets over Havana that call for free elections in Cuba
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Russia summons UK and French ambassadors over an alleged plot to seize Russian territory that both countries call fake.
+President Miguel Diaz-Canal decried the incident as &#039;escalating aggression against Cuba&#039;.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/4/jet-drops-leaflets-over-havana-that-call-for-free-elections-in-cuba?traffic_source=rss](https://www.aljazeera.com/news/2026/12/4/jet-drops-leaflets-over-havana-that-call-for-free-elections-in-cuba?traffic_source=rss)
+
+---
+
+### 7. Tropical Cyclone Xavier
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Severe Storms
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868)
+
+---
+
+### 8. Tropical Cyclone Bertrand
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Severe Storms
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869)
+
+---
+
+### 9. Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866)
 
 ---
 

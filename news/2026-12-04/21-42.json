@@ -1,0 +1,93 @@
+{
+    "update_time": "2026-12-04T21:42:14+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 9,
+    "sources_used": [
+        "NASA",
+        "Al Jazeera",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Man jailed for murdering woman, 24, in attack copying Dexter TV show",
+            "description": "Benjamin Day is handed a life sentence for the \"horrific, premeditated\" murder of Maria Saceanu.",
+            "url": "https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 04 Dec 2026 15:32:43 GMT",
+            "fetched": "2026-12-04T21:42:14+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "'Dexter' killer binge-watched every episode one summer - months later he murdered a woman",
+            "description": "Benjamin Day was obsessed with the US drama and smirked when police linked his crime to the show.",
+            "url": "https://www.bbc.co.uk/news/articles/cmdx1l9lze0zo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 04 Dec 2026 13:27:20 GMT",
+            "fetched": "2026-12-04T21:42:14+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Five killed in explosion at Russian nuclear centre, officials say",
+            "description": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+            "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 04 Dec 2026 15:41:38 GMT",
+            "fetched": "2026-12-04T21:42:14+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Ukraine’s Western allies vow tougher clampdown on Russia’s ‘shadow fleet’",
+            "description": "Statement after Paris meeting says countries to impose stricter inspections, sanctions, interdictions on oil tankers.",
+            "url": "https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet?traffic_source=rss",
+            "published": "Fri, 04 Dec 2026 18:00:30 +0000",
+            "fetched": "2026-12-04T21:42:14+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Israeli army kills at least four people near southern Syria buffer zone",
+            "description": "Syrian news agency reports that the government is investigating armed group suspected of trying to enter zone.",
+            "url": "https://www.aljazeera.com/news/2026/12/4/israeli-army-kills-at-least-four-people-near-southern-syria-buffer-zone?traffic_source=rss",
+            "published": "Fri, 04 Dec 2026 17:37:57 +0000",
+            "fetched": "2026-12-04T21:42:14+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Jet drops leaflets over Havana that call for free elections in Cuba",
+            "description": "President Miguel Diaz-Canal decried the incident as &#039;escalating aggression against Cuba&#039;.",
+            "url": "https://www.aljazeera.com/news/2026/12/4/jet-drops-leaflets-over-havana-that-call-for-free-elections-in-cuba?traffic_source=rss",
+            "published": "Fri, 04 Dec 2026 17:14:47 +0000",
+            "fetched": "2026-12-04T21:42:14+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Xavier",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868",
+            "published": "2026-12-03T12:00:00Z",
+            "fetched": "2026-12-04T21:42:14+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Bertrand",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+            "published": "2026-12-03T06:00:00Z",
+            "fetched": "2026-12-04T21:42:14+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866",
+            "published": "2026-12-02T08:15:00Z",
+            "fetched": "2026-12-04T21:42:14+03:30"
+        }
+    ]
+}
