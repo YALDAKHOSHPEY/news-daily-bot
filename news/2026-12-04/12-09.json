@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-04T12:09:27+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "NASA",
+        "Hacker News",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Intellectual Debt After Generative AI",
+            "description": "<p>Article URL: <a href=\"https://www.noemamag.com/intellectual-debt-after-generative-ai/\">https://www.noemamag.com/intellectual-debt-after-generative-ai/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50757517\">https://news.ycombinator.com/item?id=50757517</a></p>\n<p>Points: 41</p>\n<p># Comments: 4</p>",
+            "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+            "published": "Fri, 04 Dec 2026 07:24:44 +0000",
+            "fetched": "2026-12-04T12:09:27+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Future of Software Is Open Source",
+            "description": "<p>Article URL: <a href=\"https://bexx.io/post/future-of-software-is-open-source/\">https://bexx.io/post/future-of-software-is-open-source/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50757204\">https://news.ycombinator.com/item?id=50757204</a></p>\n<p>Points: 24</p>\n<p># Comments: 10</p>",
+            "url": "https://bexx.io/post/future-of-software-is-open-source/",
+            "published": "Fri, 04 Dec 2026 06:34:56 +0000",
+            "fetched": "2026-12-04T12:09:27+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Keeping HTTPS Connections Safe in Chrome",
+            "description": "<p>Article URL: <a href=\"https://blog.google/security/keeping-https-connections-safe-in-chrome/\">https://blog.google/security/keeping-https-connections-safe-in-chrome/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50756729\">https://news.ycombinator.com/item?id=50756729</a></p>\n<p>Points: 165</p>\n<p># Comments: 85</p>",
+            "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+            "published": "Fri, 04 Dec 2026 05:16:56 +0000",
+            "fetched": "2026-12-04T12:09:27+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
+            "description": "The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.",
+            "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 04 Dec 2026 07:12:22 GMT",
+            "fetched": "2026-12-04T12:09:27+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Dog-poo decoys and DIY detectives - parcel-theft victims tackle crimes police can't stop",
+            "description": "Parcel thefts from doorsteps almost never results in an arrest, figures from police forces suggest.",
+            "url": "https://www.bbc.co.uk/news/articles/cm98xj189ly3o?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 04 Dec 2026 05:58:39 GMT",
+            "fetched": "2026-12-04T12:09:27+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Watch: Packages stolen from doorways tracked by BBC",
+            "description": "Most investigations into doorstep crimes are closed without an identified suspect, police figures suggest.",
+            "url": "https://www.bbc.co.uk/news/videos/cm752x3l25eno?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 04 Dec 2026 05:59:48 GMT",
+            "fetched": "2026-12-04T12:09:27+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "David Beckham backs Mauricio Pochettino to revive Manchester United",
+            "description": "Former Man United star David Beckham backs ex-USA coach Mauricio Pochettino to flip the fortunes of Premier League club.",
+            "url": "https://www.aljazeera.com/sports/2026/12/4/david-beckham-backs-mauricio-pochettino-to-revive-manchester-united?traffic_source=rss",
+            "published": "Fri, 04 Dec 2026 08:28:11 +0000",
+            "fetched": "2026-12-04T12:09:27+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Global number of billionaires passes 3,000 for first time, Swiss bank finds",
+            "description": "World&#039;s billionaires command nearly&nbsp;$20 trillion&nbsp;between them,&nbsp;according to annual wealth report by UBS.",
+            "url": "https://www.aljazeera.com/economy/2026/12/4/global-number-of-billionaires-passes-3000-for-first-time-swiss-bank-says?traffic_source=rss",
+            "published": "Fri, 04 Dec 2026 08:22:12 +0000",
+            "fetched": "2026-12-04T12:09:27+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Hong Kong court convicts ex-husband, in-laws of Abby Choi’s gruesome murder",
+            "description": "Prosecutors say the model was embroiled in a financial dispute with the trio before they killed and dismembered her.",
+            "url": "https://www.aljazeera.com/news/2026/12/4/hong-kong-court-convicts-ex-husband-in-laws-of-abby-chois-gruesome-murder?traffic_source=rss",
+            "published": "Fri, 04 Dec 2026 08:20:17 +0000",
+            "fetched": "2026-12-04T12:09:27+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Dugger, Cleburne, Alabama",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26791",
+            "published": "2026-11-25T10:43:00Z",
+            "fetched": "2026-12-04T12:09:27+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Bagley, Lafayette, Mississippi",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26792",
+            "published": "2026-11-24T10:44:00Z",
+            "fetched": "2026-12-04T12:09:27+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26793",
+            "published": "2026-11-24T08:15:00Z",
+            "fetched": "2026-12-04T12:09:27+03:30"
+        }
+    ]
+}
