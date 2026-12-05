@@ -1,78 +1,90 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-05 04:37:56
+**Last Update:** 2026-12-05 07:27:43
 
 **Total News:** 12
 
-**Sources:** NASA, BBC, Hacker News, Al Jazeera
+**Sources:** NASA, Hacker News, BBC, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519
+### 1. OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys">https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50767789">https://news.ycombinator.com/item?id=50767789</a></p>
-<p>Points: 78</p>
-<p># Comments: 34</p>
+<p>Article URL: <a href="https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf">https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50769342">https://news.ycombinator.com/item?id=50769342</a></p>
+<p>Points: 96</p>
+<p># Comments: 29</p>
 
-🔗 **Read more:** [https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys](https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys)
+🔗 **Read more:** [https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf)
 
 ---
 
-### 2. Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls
+### 2. Tinybrowser: A browser running directly in the browser
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645">https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50767641">https://news.ycombinator.com/item?id=50767641</a></p>
-<p>Points: 75</p>
+<p>Article URL: <a href="https://tinybrowser.ericc.ch/">https://tinybrowser.ericc.ch/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50769304">https://news.ycombinator.com/item?id=50769304</a></p>
+<p>Points: 42</p>
 <p># Comments: 30</p>
 
-🔗 **Read more:** [https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645](https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645)
+🔗 **Read more:** [https://tinybrowser.ericc.ch/](https://tinybrowser.ericc.ch/)
 
 ---
 
-### 3. OpenAI's matrix multiplication paper solved a harder problem in computer science
+### 3. OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p><a href="https://archive.ph/vNsW4" rel="nofollow">https://archive.ph/vNsW4</a></p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50767519">https://news.ycombinator.com/item?id=50767519</a></p>
-<p>Points: 16</p>
-<p># Comments: 4</p>
+<p>Article URL: <a href="https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026">https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50769076">https://news.ycombinator.com/item?id=50769076</a></p>
+<p>Points: 94</p>
+<p># Comments: 19</p>
 
-🔗 **Read more:** [https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/](https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/)
+🔗 **Read more:** [https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026](https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026)
 
 ---
 
-### 4. Man jailed for murdering woman, 24, in attack copying Dexter TV show
+### 4. Huang said 'I do not recall' and 'I don't know' more than 200 times in closed-door testimony
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Benjamin Day is handed a life sentence for the "horrific, premeditated" murder of Maria Saceanu.
+Newly released transcripts show that the Nvidia boss said "I don't recall" 138 times and "I do not know" 122 times during nearly 12 hours of testimony.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Five killed in explosion at Russian nuclear centre, officials say
+### 5. Pilot rescued after US fighter jet downed in Strait of Hormuz
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+Trump said the pilot "is in great shape" but that "nobody knows exactly what happened to the plane".
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 6. Five killed in explosion at Russian nuclear centre, officials say
 
 **Source:** BBC
 
@@ -85,55 +97,42 @@ Emergency officials say there is "no threat" after the incident at the nuclear w
 
 ---
 
-### 6. Watch: What we know about deadly accident at nuclear research centre in Sarov
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. Iran war live: US Air Force F-16 crashes near Strait of Hormuz
+### 7. Armed fighters take foreign hostages at Pakistan’s Barrick copper-gold mine
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A US F-16 war jet crashes near the Strait of Hormuz, with the pilot rescued and the cause currently under investigation.
+Operation to release ‌hostages by Pakistani security forces is ongoing, Balochistan province&#039;s chief minister says.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss](https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss](https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss)
 
 ---
 
-### 8. Palestinian dies of medical neglect in Israeli prison, rights groups say
+### 8. Pilot films anti-government leaflet drop stunt over Cuban capital
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Bassem Omeir is one of 93 Palestinians known to have died in Israeli custody since the start of Israel’s war on Gaza.
+Cuba has condemned an airspace violation after a plane dropped leaflets calling for political freedoms over Havana.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say?traffic_source=rss](https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/5/pilot-films-anti-government-leaflet-drop-stunt-over-cuban-capital?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/5/pilot-films-anti-government-leaflet-drop-stunt-over-cuban-capital?traffic_source=rss)
 
 ---
 
-### 9. Afghan Taliban accuses Pakistan of letting ISIL drug fields flourish
+### 9. ICC hears testimony linking ex-Philippines president to death squads
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Afghanistan’s Foreign Minister has accused Pakistan of harbouring ISIL fighters and allowing their lucrative opium crops
+A former UN investigator has told the ICC he didn’t believe Rodrigo Duterte’s denials about a death squad.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/4/afghan-taliban-accuses-pakistan-of-letting-isil-drug-fields-flourish?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/4/afghan-taliban-accuses-pakistan-of-letting-isil-drug-fields-flourish?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/5/icc-hears-testimony-linking-ex-philippines-president-to-death-squads?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/5/icc-hears-testimony-linking-ex-philippines-president-to-death-squads?traffic_source=rss)
 
 ---
 

@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-05T07:27:43+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "Hacker News",
+        "BBC",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+            "description": "<p>Article URL: <a href=\"https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf\">https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50769342\">https://news.ycombinator.com/item?id=50769342</a></p>\n<p>Points: 96</p>\n<p># Comments: 29</p>",
+            "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+            "published": "Sat, 05 Dec 2026 01:56:13 +0000",
+            "fetched": "2026-12-05T07:27:43+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Tinybrowser: A browser running directly in the browser",
+            "description": "<p>Article URL: <a href=\"https://tinybrowser.ericc.ch/\">https://tinybrowser.ericc.ch/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50769304\">https://news.ycombinator.com/item?id=50769304</a></p>\n<p>Points: 42</p>\n<p># Comments: 30</p>",
+            "url": "https://tinybrowser.ericc.ch/",
+            "published": "Sat, 05 Dec 2026 01:48:41 +0000",
+            "fetched": "2026-12-05T07:27:43+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+            "description": "<p>Article URL: <a href=\"https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026\">https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50769076\">https://news.ycombinator.com/item?id=50769076</a></p>\n<p>Points: 94</p>\n<p># Comments: 19</p>",
+            "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+            "published": "Sat, 05 Dec 2026 01:08:51 +0000",
+            "fetched": "2026-12-05T07:27:43+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Huang said 'I do not recall' and 'I don't know' more than 200 times in closed-door testimony",
+            "description": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+            "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 05 Dec 2026 03:44:06 GMT",
+            "fetched": "2026-12-05T07:27:43+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+            "description": "Trump said the pilot \"is in great shape\" but that \"nobody knows exactly what happened to the plane\".",
+            "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 05 Dec 2026 01:10:02 GMT",
+            "fetched": "2026-12-05T07:27:43+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Five killed in explosion at Russian nuclear centre, officials say",
+            "description": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+            "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 04 Dec 2026 18:19:52 GMT",
+            "fetched": "2026-12-05T07:27:43+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Armed fighters take foreign hostages at Pakistan’s Barrick copper-gold mine",
+            "description": "Operation to release ‌hostages by Pakistani security forces is ongoing, Balochistan province&#039;s chief minister says.",
+            "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss",
+            "published": "Sat, 05 Dec 2026 03:10:28 +0000",
+            "fetched": "2026-12-05T07:27:43+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Pilot films anti-government leaflet drop stunt over Cuban capital",
+            "description": "Cuba has condemned an airspace violation after a plane dropped leaflets calling for political freedoms over Havana.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/pilot-films-anti-government-leaflet-drop-stunt-over-cuban-capital?traffic_source=rss",
+            "published": "Sat, 05 Dec 2026 03:04:37 +0000",
+            "fetched": "2026-12-05T07:27:43+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "ICC hears testimony linking ex-Philippines president to death squads",
+            "description": "A former UN investigator has told the ICC he didn’t believe Rodrigo Duterte’s denials about a death squad.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/icc-hears-testimony-linking-ex-philippines-president-to-death-squads?traffic_source=rss",
+            "published": "Sat, 05 Dec 2026 02:27:54 +0000",
+            "fetched": "2026-12-05T07:27:43+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Xavier",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868",
+            "published": "2026-12-03T12:00:00Z",
+            "fetched": "2026-12-05T07:27:43+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Bertrand",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+            "published": "2026-12-03T06:00:00Z",
+            "fetched": "2026-12-05T07:27:43+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866",
+            "published": "2026-12-02T08:15:00Z",
+            "fetched": "2026-12-05T07:27:43+03:30"
+        }
+    ]
+}
