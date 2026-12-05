@@ -1,62 +1,61 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-05 02:22:38
+**Last Update:** 2026-12-05 04:37:56
 
 **Total News:** 12
 
-**Sources:** Hacker News, BBC, NASA, Al Jazeera
+**Sources:** NASA, BBC, Hacker News, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Post-Quantum GitHub SSH
+### 1. How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://bauer.codes/post/2026/12/post-quantum-github-ssh/">https://bauer.codes/post/2026/12/post-quantum-github-ssh/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50767154">https://news.ycombinator.com/item?id=50767154</a></p>
-<p>Points: 10</p>
-<p># Comments: 1</p>
+<p>Article URL: <a href="https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys">https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50767789">https://news.ycombinator.com/item?id=50767789</a></p>
+<p>Points: 78</p>
+<p># Comments: 34</p>
 
-🔗 **Read more:** [https://bauer.codes/post/2026/12/post-quantum-github-ssh/](https://bauer.codes/post/2026/12/post-quantum-github-ssh/)
+🔗 **Read more:** [https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys](https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys)
 
 ---
 
-### 2. Bruce Schneier: I just heard from a reliable source that ECC P-256 was broken
+### 2. Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html">https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50767100">https://news.ycombinator.com/item?id=50767100</a></p>
-<p>Points: 122</p>
-<p># Comments: 38</p>
+<p>Article URL: <a href="https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645">https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50767641">https://news.ycombinator.com/item?id=50767641</a></p>
+<p>Points: 75</p>
+<p># Comments: 30</p>
 
-🔗 **Read more:** [https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html](https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html)
+🔗 **Read more:** [https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645](https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645)
 
 ---
 
-### 3. Show HN: AI tools that run in browser via WebGPU with no uploads
+### 3. OpenAI's matrix multiplication paper solved a harder problem in computer science
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Hi HN. I work at sea on merchant ships and I have been faced with the problem with slow internet on ships, and in that moment the idea came to me, to create a tool which will be possible to use on board and which will help me a lot to do my work much more quickly. For this tools I do not need expensive servers, everything works in my browser. There are fifty free tools for photos, video, audio and PDF. Some examples: background removal, subtitles for video, speech to text, video compression, converter.<p>Files are not uploaded, everything stays on your device, the model downloads once and then it works offline.
-It runs on the GPU/CPU and you dont need account.<p>This 50 tools were created to help me with my own work and to make it faster, but in the end it became a product that can help many other people too.<p>The site works on any operating system and on phones, but there is one minus that on phones not all tools work, because everything runs on the hardware of the device where you open the site: a phone, a laptop or a tablet.<p>The code is not open souce.<p>I am not an IT guy and not a hacker. I built this site for my own needs with the help of AI and I belive this site will help many other people too.</p>
+<p><a href="https://archive.ph/vNsW4" rel="nofollow">https://archive.ph/vNsW4</a></p>
 <hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50766754">https://news.ycombinator.com/item?id=50766754</a></p>
-<p>Points: 12</p>
-<p># Comments: 2</p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50767519">https://news.ycombinator.com/item?id=50767519</a></p>
+<p>Points: 16</p>
+<p># Comments: 4</p>
 
-🔗 **Read more:** [https://offlaneai.com/](https://offlaneai.com/)
+🔗 **Read more:** [https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/](https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/)
 
 ---
 
@@ -73,20 +72,7 @@ Benjamin Day is handed a life sentence for the "horrific, premeditated" murder o
 
 ---
 
-### 5. 'Dexter' killer binge-watched every episode one summer - months later he murdered a woman
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Benjamin Day was obsessed with the US drama and smirked when police linked his crime to the show.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmdx1l9lze0zo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmdx1l9lze0zo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 6. Five killed in explosion at Russian nuclear centre, officials say
+### 5. Five killed in explosion at Russian nuclear centre, officials say
 
 **Source:** BBC
 
@@ -99,42 +85,55 @@ Emergency officials say there is "no threat" after the incident at the nuclear w
 
 ---
 
-### 7. How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’
+### 6. Watch: What we know about deadly accident at nuclear research centre in Sarov
 
-**Source:** Al Jazeera
+**Source:** BBC
 
 **Category:** world
 
 **Description:**
-How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’
+Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/4/how-gukesh-dommaraju-is-inspiring-indias-next-chess?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/4/how-gukesh-dommaraju-is-inspiring-indias-next-chess?traffic_source=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 8. Ex-Trump adviser John Bolton sentenced to six months in prison
+### 7. Iran war live: US Air Force F-16 crashes near Strait of Hormuz
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Former National Security Adviser John Bolton was sentenced to six months in prison after he pleaded guilty.
+A US F-16 war jet crashes near the Strait of Hormuz, with the pilot rescued and the cause currently under investigation.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss](https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss)
 
 ---
 
-### 9. Daughter of Uzbekistan’s president elected governing party leader
+### 8. Palestinian dies of medical neglect in Israeli prison, rights groups say
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Party says Saida Mirziyoyeva &#039;unanimously&#039; elected by delegates but does not mention if there were other candidates.
+Bassem Omeir is one of 93 Palestinians known to have died in Israeli custody since the start of Israel’s war on Gaza.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/4/daughter-of-uzbekistans-president-elected-governing-party-leader?traffic_source=rss](https://www.aljazeera.com/news/2026/12/4/daughter-of-uzbekistans-president-elected-governing-party-leader?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say?traffic_source=rss](https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say?traffic_source=rss)
+
+---
+
+### 9. Afghan Taliban accuses Pakistan of letting ISIL drug fields flourish
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Afghanistan’s Foreign Minister has accused Pakistan of harbouring ISIL fighters and allowing their lucrative opium crops
+
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/4/afghan-taliban-accuses-pakistan-of-letting-isil-drug-fields-flourish?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/4/afghan-taliban-accuses-pakistan-of-letting-isil-drug-fields-flourish?traffic_source=rss)
 
 ---
 

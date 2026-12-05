@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-05T04:37:56+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "BBC",
+        "Hacker News",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+            "description": "<p>Article URL: <a href=\"https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys\">https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50767789\">https://news.ycombinator.com/item?id=50767789</a></p>\n<p>Points: 78</p>\n<p># Comments: 34</p>",
+            "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+            "published": "Fri, 04 Dec 2026 22:28:51 +0000",
+            "fetched": "2026-12-05T04:37:56+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+            "description": "<p>Article URL: <a href=\"https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645\">https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50767641\">https://news.ycombinator.com/item?id=50767641</a></p>\n<p>Points: 75</p>\n<p># Comments: 30</p>",
+            "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+            "published": "Fri, 04 Dec 2026 22:12:40 +0000",
+            "fetched": "2026-12-05T04:37:56+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+            "description": "<p><a href=\"https://archive.ph/vNsW4\" rel=\"nofollow\">https://archive.ph/vNsW4</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50767519\">https://news.ycombinator.com/item?id=50767519</a></p>\n<p>Points: 16</p>\n<p># Comments: 4</p>",
+            "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+            "published": "Fri, 04 Dec 2026 22:01:24 +0000",
+            "fetched": "2026-12-05T04:37:56+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Man jailed for murdering woman, 24, in attack copying Dexter TV show",
+            "description": "Benjamin Day is handed a life sentence for the \"horrific, premeditated\" murder of Maria Saceanu.",
+            "url": "https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 04 Dec 2026 15:32:43 GMT",
+            "fetched": "2026-12-05T04:37:56+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Five killed in explosion at Russian nuclear centre, officials say",
+            "description": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+            "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 04 Dec 2026 18:19:52 GMT",
+            "fetched": "2026-12-05T04:37:56+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Watch: What we know about deadly accident at nuclear research centre in Sarov",
+            "description": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.",
+            "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 04 Dec 2026 14:19:25 GMT",
+            "fetched": "2026-12-05T04:37:56+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
+            "description": "A US F-16 war jet crashes near the Strait of Hormuz, with the pilot rescued and the cause currently under investigation.",
+            "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
+            "published": "Sat, 05 Dec 2026 00:00:00 +0000",
+            "fetched": "2026-12-05T04:37:56+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Palestinian dies of medical neglect in Israeli prison, rights groups say",
+            "description": "Bassem Omeir is one of 93 Palestinians known to have died in Israeli custody since the start of Israel’s war on Gaza.",
+            "url": "https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say?traffic_source=rss",
+            "published": "Fri, 04 Dec 2026 23:47:16 +0000",
+            "fetched": "2026-12-05T04:37:56+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Afghan Taliban accuses Pakistan of letting ISIL drug fields flourish",
+            "description": "Afghanistan’s Foreign Minister has accused Pakistan of harbouring ISIL fighters and allowing their lucrative opium crops",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/afghan-taliban-accuses-pakistan-of-letting-isil-drug-fields-flourish?traffic_source=rss",
+            "published": "Fri, 04 Dec 2026 23:45:38 +0000",
+            "fetched": "2026-12-05T04:37:56+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Xavier",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868",
+            "published": "2026-12-03T12:00:00Z",
+            "fetched": "2026-12-05T04:37:56+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Bertrand",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+            "published": "2026-12-03T06:00:00Z",
+            "fetched": "2026-12-05T04:37:56+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866",
+            "published": "2026-12-02T08:15:00Z",
+            "fetched": "2026-12-05T04:37:56+03:30"
+        }
+    ]
+}
