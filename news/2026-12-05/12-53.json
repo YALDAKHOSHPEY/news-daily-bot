@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-05T12:53:31+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Hacker News",
+        "BBC",
+        "Al Jazeera",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Google Play Integrity locks out alternative operating systems",
+            "description": "<p>Article URL: <a href=\"https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems\">https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50770970\">https://news.ycombinator.com/item?id=50770970</a></p>\n<p>Points: 100</p>\n<p># Comments: 17</p>",
+            "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+            "published": "Sat, 05 Dec 2026 06:44:19 +0000",
+            "fetched": "2026-12-05T12:53:31+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "NSA, NIST, and post-quantum cryptography",
+            "description": "<p>Article URL: <a href=\"https://blog.cr.yp.to/20220805-nsa.html\">https://blog.cr.yp.to/20220805-nsa.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50770896\">https://news.ycombinator.com/item?id=50770896</a></p>\n<p>Points: 42</p>\n<p># Comments: 6</p>",
+            "url": "https://blog.cr.yp.to/20220805-nsa.html",
+            "published": "Sat, 05 Dec 2026 06:29:36 +0000",
+            "fetched": "2026-12-05T12:53:31+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Pipedream Cybersecurity Incident",
+            "description": "<p>Article URL: <a href=\"https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE\">https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50770684\">https://news.ycombinator.com/item?id=50770684</a></p>\n<p>Points: 18</p>\n<p># Comments: 2</p>",
+            "url": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
+            "published": "Sat, 05 Dec 2026 05:43:42 +0000",
+            "fetched": "2026-12-05T12:53:31+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+            "description": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+            "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 05 Dec 2026 06:57:02 GMT",
+            "fetched": "2026-12-05T12:53:31+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
+            "description": "Karen Booth carried out operations she was not skilled enough to perform, an investigation found.",
+            "url": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 05 Dec 2026 08:53:14 GMT",
+            "fetched": "2026-12-05T12:53:31+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+            "description": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+            "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 05 Dec 2026 03:44:06 GMT",
+            "fetched": "2026-12-05T12:53:31+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "In Yemen’s besieged Taiz, war forces children to learn from home",
+            "description": "More than half a million students face disruption to their education as war forces schools in Taiz to close.",
+            "url": "https://www.aljazeera.com/features/2026/12/5/in-yemens-besieged-taiz-war-forces-children-to-learn-from-home?traffic_source=rss",
+            "published": "Sat, 05 Dec 2026 08:57:59 +0000",
+            "fetched": "2026-12-05T12:53:31+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Olise fires Bayern back to Bundesliga summit with 1-0 win against Paderborn",
+            "description": "Bayern Munich shrug off absence of Harry Kane at top of long injury list as Michael Olise nets in 1-0 home win.",
+            "url": "https://www.aljazeera.com/sports/2026/12/5/olise-fires-bayern-back-to-bundesliga-summit-with-1-0-win-against-paderborn?traffic_source=rss",
+            "published": "Sat, 05 Dec 2026 08:31:15 +0000",
+            "fetched": "2026-12-05T12:53:31+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Baloch separatists take hostages from Reko Diq copper mine in Pakistan",
+            "description": ": At least 30 miners have reportedly been taken hostage from the Reko Diq mining project in Pakistan’s Balochistan.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq?traffic_source=rss",
+            "published": "Sat, 05 Dec 2026 08:27:25 +0000",
+            "fetched": "2026-12-05T12:53:31+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Xavier",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868",
+            "published": "2026-12-03T12:00:00Z",
+            "fetched": "2026-12-05T12:53:31+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Bertrand",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+            "published": "2026-12-03T06:00:00Z",
+            "fetched": "2026-12-05T12:53:31+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866",
+            "published": "2026-12-02T08:15:00Z",
+            "fetched": "2026-12-05T12:53:31+03:30"
+        }
+    ]
+}

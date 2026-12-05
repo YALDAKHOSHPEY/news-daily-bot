@@ -1,64 +1,90 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-05 07:27:43
+**Last Update:** 2026-12-05 12:53:31
 
 **Total News:** 12
 
-**Sources:** NASA, Hacker News, BBC, Al Jazeera
+**Sources:** Hacker News, BBC, Al Jazeera, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]
+### 1. Google Play Integrity locks out alternative operating systems
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf">https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50769342">https://news.ycombinator.com/item?id=50769342</a></p>
-<p>Points: 96</p>
-<p># Comments: 29</p>
+<p>Article URL: <a href="https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems">https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50770970">https://news.ycombinator.com/item?id=50770970</a></p>
+<p>Points: 100</p>
+<p># Comments: 17</p>
 
-🔗 **Read more:** [https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf)
+🔗 **Read more:** [https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems](https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems)
 
 ---
 
-### 2. Tinybrowser: A browser running directly in the browser
+### 2. NSA, NIST, and post-quantum cryptography
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://tinybrowser.ericc.ch/">https://tinybrowser.ericc.ch/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50769304">https://news.ycombinator.com/item?id=50769304</a></p>
+<p>Article URL: <a href="https://blog.cr.yp.to/20220805-nsa.html">https://blog.cr.yp.to/20220805-nsa.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50770896">https://news.ycombinator.com/item?id=50770896</a></p>
 <p>Points: 42</p>
-<p># Comments: 30</p>
+<p># Comments: 6</p>
 
-🔗 **Read more:** [https://tinybrowser.ericc.ch/](https://tinybrowser.ericc.ch/)
+🔗 **Read more:** [https://blog.cr.yp.to/20220805-nsa.html](https://blog.cr.yp.to/20220805-nsa.html)
 
 ---
 
-### 3. OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false
+### 3. Pipedream Cybersecurity Incident
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026">https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50769076">https://news.ycombinator.com/item?id=50769076</a></p>
-<p>Points: 94</p>
-<p># Comments: 19</p>
+<p>Article URL: <a href="https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE">https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50770684">https://news.ycombinator.com/item?id=50770684</a></p>
+<p>Points: 18</p>
+<p># Comments: 2</p>
 
-🔗 **Read more:** [https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026](https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026)
+🔗 **Read more:** [https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE](https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE)
 
 ---
 
-### 4. Huang said 'I do not recall' and 'I don't know' more than 200 times in closed-door testimony
+### 4. Keep AI under human control or risk extinction, Anthropic investor warns
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects "human extinction in the next few years".
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 5. Heart surgeon linked to seven patient deaths sacked by NHS
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+Karen Booth carried out operations she was not skilled enough to perform, an investigation found.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 6. Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony
 
 **Source:** BBC
 
@@ -71,68 +97,42 @@ Newly released transcripts show that the Nvidia boss said "I don't recall" 138 t
 
 ---
 
-### 5. Pilot rescued after US fighter jet downed in Strait of Hormuz
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Trump said the pilot "is in great shape" but that "nobody knows exactly what happened to the plane".
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss)
-
----
-
-### 6. Five killed in explosion at Russian nuclear centre, officials say
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Emergency officials say there is "no threat" after the incident at the nuclear weapons development and research facility.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. Armed fighters take foreign hostages at Pakistan’s Barrick copper-gold mine
+### 7. In Yemen’s besieged Taiz, war forces children to learn from home
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Operation to release ‌hostages by Pakistani security forces is ongoing, Balochistan province&#039;s chief minister says.
+More than half a million students face disruption to their education as war forces schools in Taiz to close.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss](https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/features/2026/12/5/in-yemens-besieged-taiz-war-forces-children-to-learn-from-home?traffic_source=rss](https://www.aljazeera.com/features/2026/12/5/in-yemens-besieged-taiz-war-forces-children-to-learn-from-home?traffic_source=rss)
 
 ---
 
-### 8. Pilot films anti-government leaflet drop stunt over Cuban capital
+### 8. Olise fires Bayern back to Bundesliga summit with 1-0 win against Paderborn
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Cuba has condemned an airspace violation after a plane dropped leaflets calling for political freedoms over Havana.
+Bayern Munich shrug off absence of Harry Kane at top of long injury list as Michael Olise nets in 1-0 home win.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/5/pilot-films-anti-government-leaflet-drop-stunt-over-cuban-capital?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/5/pilot-films-anti-government-leaflet-drop-stunt-over-cuban-capital?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/5/olise-fires-bayern-back-to-bundesliga-summit-with-1-0-win-against-paderborn?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/5/olise-fires-bayern-back-to-bundesliga-summit-with-1-0-win-against-paderborn?traffic_source=rss)
 
 ---
 
-### 9. ICC hears testimony linking ex-Philippines president to death squads
+### 9. Baloch separatists take hostages from Reko Diq copper mine in Pakistan
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A former UN investigator has told the ICC he didn’t believe Rodrigo Duterte’s denials about a death squad.
+: At least 30 miners have reportedly been taken hostage from the Reko Diq mining project in Pakistan’s Balochistan.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/5/icc-hears-testimony-linking-ex-philippines-president-to-death-squads?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/5/icc-hears-testimony-linking-ex-philippines-president-to-death-squads?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq?traffic_source=rss)
 
 ---
 
