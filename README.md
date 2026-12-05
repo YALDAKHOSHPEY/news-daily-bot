@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-05 12:53:31
+**Last Update:** 2026-12-05 16:24:18
 
 **Total News:** 12
 
-**Sources:** Hacker News, BBC, Al Jazeera, NASA
+**Sources:** Hacker News, NASA, Al Jazeera, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Google Play Integrity locks out alternative operating systems
+### 1. Modern ThinkPads suck and I feel like a loser for buying new X1
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems">https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50770970">https://news.ycombinator.com/item?id=50770970</a></p>
-<p>Points: 100</p>
-<p># Comments: 17</p>
-
-🔗 **Read more:** [https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems](https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems)
-
----
-
-### 2. NSA, NIST, and post-quantum cryptography
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://blog.cr.yp.to/20220805-nsa.html">https://blog.cr.yp.to/20220805-nsa.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50770896">https://news.ycombinator.com/item?id=50770896</a></p>
-<p>Points: 42</p>
-<p># Comments: 6</p>
-
-🔗 **Read more:** [https://blog.cr.yp.to/20220805-nsa.html](https://blog.cr.yp.to/20220805-nsa.html)
-
----
-
-### 3. Pipedream Cybersecurity Incident
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE">https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50770684">https://news.ycombinator.com/item?id=50770684</a></p>
-<p>Points: 18</p>
+<p>Article URL: <a href="https://www.reddit.com/r/thinkpad/s/NPoyFragud">https://www.reddit.com/r/thinkpad/s/NPoyFragud</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50772629">https://news.ycombinator.com/item?id=50772629</a></p>
+<p>Points: 13</p>
 <p># Comments: 2</p>
 
-🔗 **Read more:** [https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE](https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE)
+🔗 **Read more:** [https://www.reddit.com/r/thinkpad/s/NPoyFragud](https://www.reddit.com/r/thinkpad/s/NPoyFragud)
+
+---
+
+### 2. My second-hand 5G router came with a Tailscale backdoor named after me
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://blog.euhe.eu/posts/second-hand-router-backdoor/">https://blog.euhe.eu/posts/second-hand-router-backdoor/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50772179">https://news.ycombinator.com/item?id=50772179</a></p>
+<p>Points: 82</p>
+<p># Comments: 33</p>
+
+🔗 **Read more:** [https://blog.euhe.eu/posts/second-hand-router-backdoor/](https://blog.euhe.eu/posts/second-hand-router-backdoor/)
+
+---
+
+### 3. Attention Costs $100k
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://tornikeo.com/your-attention-costs-100k/">https://tornikeo.com/your-attention-costs-100k/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50772169">https://news.ycombinator.com/item?id=50772169</a></p>
+<p>Points: 240</p>
+<p># Comments: 105</p>
+
+🔗 **Read more:** [https://tornikeo.com/your-attention-costs-100k/](https://tornikeo.com/your-attention-costs-100k/)
 
 ---
 
@@ -84,55 +84,55 @@ Karen Booth carried out operations she was not skilled enough to perform, an inv
 
 ---
 
-### 6. Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony
+### 6. Five killed and foreign hostages seized in militant attack on Pakistan mine
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Newly released transcripts show that the Nvidia boss said "I don't recall" 138 times and "I do not know" 122 times during nearly 12 hours of testimony.
+Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. In Yemen’s besieged Taiz, war forces children to learn from home
+### 7. Yemen’s Houthis attack Saudi Arabia’s Red Sea port as coalition bombs Sanaa
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-More than half a million students face disruption to their education as war forces schools in Taiz to close.
+The Saudi-led coalition said it intercepted and destroyed several drones launched by the Houthis towards the kingdom.
 
-🔗 **Read more:** [https://www.aljazeera.com/features/2026/12/5/in-yemens-besieged-taiz-war-forces-children-to-learn-from-home?traffic_source=rss](https://www.aljazeera.com/features/2026/12/5/in-yemens-besieged-taiz-war-forces-children-to-learn-from-home?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss](https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss)
 
 ---
 
-### 8. Olise fires Bayern back to Bundesliga summit with 1-0 win against Paderborn
+### 8. ‘The public needs to know which voting records are AI’
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Bayern Munich shrug off absence of Harry Kane at top of long injury list as Michael Olise nets in 1-0 home win.
+‘The public needs to know which voting records are AI’
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/5/olise-fires-bayern-back-to-bundesliga-summit-with-1-0-win-against-paderborn?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/5/olise-fires-bayern-back-to-bundesliga-summit-with-1-0-win-against-paderborn?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/5/the-public-needs-to-know-which-voting-records-are?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/5/the-public-needs-to-know-which-voting-records-are?traffic_source=rss)
 
 ---
 
-### 9. Baloch separatists take hostages from Reko Diq copper mine in Pakistan
+### 9. Reko Diq attack: Can Pakistan protect its biggest mining bet?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-: At least 30 miners have reportedly been taken hostage from the Reko Diq mining project in Pakistan’s Balochistan.
+Pakistan’s security assurances under scrutiny after Baloch separatists stormed a camp at its biggest mining project.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet?traffic_source=rss](https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet?traffic_source=rss)
 
 ---
 
