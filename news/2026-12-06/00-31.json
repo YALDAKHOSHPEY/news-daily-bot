@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-06T00:31:21+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Hacker News",
+        "Al Jazeera",
+        "NASA",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+            "description": "<p>Article URL: <a href=\"https://dreamstation.systems/personal/dkimdebian.html\">https://dreamstation.systems/personal/dkimdebian.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50776787\">https://news.ycombinator.com/item?id=50776787</a></p>\n<p>Points: 78</p>\n<p># Comments: 9</p>",
+            "url": "https://dreamstation.systems/personal/dkimdebian.html",
+            "published": "Sat, 05 Dec 2026 19:12:56 +0000",
+            "fetched": "2026-12-06T00:31:21+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Show HN: Ibex a C++ engine for Polars and standalone DSL",
+            "description": "<p>IbexEngine is an alternative execution engine for Polars, using an approach similar to cuDF's. Write a lazy Polars pipeline, collect() them with the IbexEngine() and get a Polars DataFrame:<p><pre><code>    from ibex_polars import IbexEngine\n\n    df = query.collect(engine=IbexEngine())  # df: pl.DataFrame\n</code></pre>\nThe results below are against Polars 2.2 streaming:<p>- h2o groupby: 2.2x faster on 1 core, 1.6x on 8<p>- PDS-H SF-10: 5–8% faster (total 6.53s vs 6.83s on 8 cores)<p>- h2o joins: 27% faster on 1 core, 13% slower on 8<p>Of 3,519 queries from Polars' test suite, 2,320 match Polars exactly. The remaining 1,199 are rejected. Ibex doesn't support columns containing lists and supports a smaller number of int types, forcing most of the refusals. In practice, this shouldn't matter too much. Unsupported plans raise NotImplementedError before query execution so you don't waste time with late runtime errors. For a quick start:<p><pre><code>    try:\n\n        df = query.collect(engine=IbexEngine())\n\n    except NotImplementedError:\n\n        df = query.collect(engine=\"streaming\")\n</code></pre>\nCaveats: experimental, single person, LLM's, and pinned to exactly Polars 2.2.0 because it uses Polars' internal plan format. Wheels for Linux, Windows and macOS:<p><pre><code>    pip install ibex-polars --find-links https://github.com/bobjansen/Ibex/releases/expanded_assets/v0.6.0\n</code></pre>\nThe Ibex DSL itself is a statically typed DataFrame language (without loops) written in C++, with a REPL and C++23 code generation. I think Ibex itself is amazing but the Polars engine is the quickets way to try it on your existing projects.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50776426\">https://news.ycombinator.com/item?id=50776426</a></p>\n<p>Points: 11</p>\n<p># Comments: 6</p>",
+            "url": "https://ibexlang.org/polars.html",
+            "published": "Sat, 05 Dec 2026 18:37:56 +0000",
+            "fetched": "2026-12-06T00:31:21+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Yes, P-256 is probably cooked",
+            "description": "<p>Article URL: <a href=\"https://www.int08h.com/post/how-cooked-are-your-keys/\">https://www.int08h.com/post/how-cooked-are-your-keys/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50775795\">https://news.ycombinator.com/item?id=50775795</a></p>\n<p>Points: 79</p>\n<p># Comments: 31</p>",
+            "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+            "published": "Sat, 05 Dec 2026 17:37:21 +0000",
+            "fetched": "2026-12-06T00:31:21+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "US military executes Fort Hood attacker by firing squad",
+            "description": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+            "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 05 Dec 2026 20:56:05 GMT",
+            "fetched": "2026-12-06T00:31:21+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+            "description": "In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a \"world of unpeace\" that is \"complex, contested\" and \"on an escalatory path\".",
+            "url": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 05 Dec 2026 12:57:42 GMT",
+            "fetched": "2026-12-06T00:31:21+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+            "description": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+            "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 05 Dec 2026 10:59:40 GMT",
+            "fetched": "2026-12-06T00:31:21+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "US Army executes Nidal Hasan by firing squad at Fort Hood",
+            "description": "US Army executes Nidal Hasan by firing squad at Fort Hood",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood?traffic_source=rss",
+            "published": "Sat, 05 Dec 2026 20:34:40 +0000",
+            "fetched": "2026-12-06T00:31:21+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Protesters carry ‘coffins’ in march against UK immigration reforms",
+            "description": "Protesters marched in London against UK immigration reforms due to take effect in January.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/protesters-carry-coffins-in-march-against-uk-immigration-reforms?traffic_source=rss",
+            "published": "Sat, 05 Dec 2026 20:34:22 +0000",
+            "fetched": "2026-12-06T00:31:21+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Hezbollah supporters block roads in protest over disarmament",
+            "description": "Hezbollah supporters block roads in protest over disarmament",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/hezbollah-supporters-block-roads-in-protest-over-disarmament?traffic_source=rss",
+            "published": "Sat, 05 Dec 2026 20:31:14 +0000",
+            "fetched": "2026-12-06T00:31:21+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Xavier",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868",
+            "published": "2026-12-03T12:00:00Z",
+            "fetched": "2026-12-06T00:31:21+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Bertrand",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+            "published": "2026-12-03T06:00:00Z",
+            "fetched": "2026-12-06T00:31:21+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866",
+            "published": "2026-12-02T08:15:00Z",
+            "fetched": "2026-12-06T00:31:21+03:30"
+        }
+    ]
+}
