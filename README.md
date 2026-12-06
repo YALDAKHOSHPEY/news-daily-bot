@@ -1,64 +1,64 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-06 14:38:28
+**Last Update:** 2026-12-06 20:49:05
 
 **Total News:** 12
 
-**Sources:** NASA, Hacker News, BBC, Al Jazeera
+**Sources:** NASA, Hacker News, Al Jazeera, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Intel confirms Hyper-Threading flaw in several CPUs
+### 1. Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m">https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50781892">https://news.ycombinator.com/item?id=50781892</a></p>
-<p>Points: 78</p>
-<p># Comments: 33</p>
+<p>Article URL: <a href="https://artie.com/careers">https://artie.com/careers</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50785408">https://news.ycombinator.com/item?id=50785408</a></p>
+<p>Points: 0</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m](https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m)
+🔗 **Read more:** [https://artie.com/careers](https://artie.com/careers)
 
 ---
 
-### 2. Minisign 2 Is Here
+### 2. Cracking the cryptogram in a Zürich law firm's window
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://00f.net/2026/12/04/minisign2/">https://00f.net/2026/12/04/minisign2/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50781605">https://news.ycombinator.com/item?id=50781605</a></p>
-<p>Points: 73</p>
-<p># Comments: 8</p>
+<p>Article URL: <a href="https://www.dogatekin.com/blog/zurich-cryptogram/">https://www.dogatekin.com/blog/zurich-cryptogram/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50785014">https://news.ycombinator.com/item?id=50785014</a></p>
+<p>Points: 41</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://00f.net/2026/12/04/minisign2/](https://00f.net/2026/12/04/minisign2/)
+🔗 **Read more:** [https://www.dogatekin.com/blog/zurich-cryptogram/](https://www.dogatekin.com/blog/zurich-cryptogram/)
 
 ---
 
-### 3. WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected
+### 3. Tencent solves 65 unsolved math problems with open-weight models and traces
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812">https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50781441">https://news.ycombinator.com/item?id=50781441</a></p>
-<p>Points: 19</p>
-<p># Comments: 7</p>
+<p>Article URL: <a href="https://hy.tencent.ai/research/hymath?langVersion=en">https://hy.tencent.ai/research/hymath?langVersion=en</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50784883">https://news.ycombinator.com/item?id=50784883</a></p>
+<p>Points: 222</p>
+<p># Comments: 32</p>
 
-🔗 **Read more:** [https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812](https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812)
+🔗 **Read more:** [https://hy.tencent.ai/research/hymath?langVersion=en](https://hy.tencent.ai/research/hymath?langVersion=en)
 
 ---
 
-### 4. Criticism grows of BBC licence fee proposal as decision due within weeks
+### 4. Criticism grows of potential BBC funding proposal as licence fee decision looms
 
 **Source:** BBC
 
@@ -71,68 +71,68 @@ Business Secretary Jonathan Reynolds says the government is committed to finding
 
 ---
 
-### 5. Two British men freed after 18 years in Dubai prison
+### 5. Business secretary warns against laws to slow AI development
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 2018, but UAE authorities extended their detention.
+Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Crowds gather on Bondi Beach to mark anniversary of mass shooting
+### 6. Police probe part of Lucy Letby investigation
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Thousands are gathering in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.
+The Met Police are asked to look at one "specific aspect" of the original Lucy Letby investigation.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqm2l8l8edwno?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqm2l8l8edwno?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Premature births, deformities: The newborn victims of New Delhi’s toxic air
+### 7. US Senator Chuck Schumer announces his retirement in 2029
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Doctors back growing research showing potential links between the city&#039;s air pollution and birth complications.
+The Democrat from New York was elected as majority leader last week despite a challenge from the progressive wing.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/6/premature-births-deformities-the-newborn-victims-of-new-delhis-toxic-air?traffic_source=rss](https://www.aljazeera.com/news/2026/12/6/premature-births-deformities-the-newborn-victims-of-new-delhis-toxic-air?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/6/us-senator-chuck-schumer-announces-his-retirement-in-2029?traffic_source=rss](https://www.aljazeera.com/news/2026/12/6/us-senator-chuck-schumer-announces-his-retirement-in-2029?traffic_source=rss)
 
 ---
 
-### 8. Lebanon’s Aoun urges calm after days of pro-Hezbollah protests
+### 8. Commission says Manchester City officials misled inquiry into club finances
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-President urges protesters to show restraint after Hezbollah calls for &#039;open-ended&#039; demonstrations.
+Premier League releases commission&#039;s full decision weeks after club found guilty of 114 breaches of financial rules.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests?traffic_source=rss](https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/6/commission-says-manchester-city-officials-misled-inquiry-into-club-finances?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/6/commission-says-manchester-city-officials-misled-inquiry-into-club-finances?traffic_source=rss)
 
 ---
 
-### 9. Iran says it seized US sea drone that rescued downed F-16 pilot
+### 9. Iran’s ski resort where you can hit the slopes before work
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Iran released video it says shows the US-made drone boat used to rescue a pilot from a downed F-16 jet over the Strait.
+Just a 40-minute cable car ride from Tehran, skiers are hitting the slopes nearly 4,000 metres above sea level.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/6/irans-ski-resort-where-you-can-hit-the-slopes-before-work?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/6/irans-ski-resort-where-you-can-hit-the-slopes-before-work?traffic_source=rss)
 
 ---
 
