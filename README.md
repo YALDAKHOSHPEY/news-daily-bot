@@ -1,75 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-06 00:31:21
+**Last Update:** 2026-12-06 03:51:53
 
 **Total News:** 12
 
-**Sources:** Hacker News, Al Jazeera, NASA, BBC
+**Sources:** BBC, NASA, Al Jazeera, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166
+### 1. "I Know Better Than You": Evaluating Silent Instruction Overrides – 15 Models
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://dreamstation.systems/personal/dkimdebian.html">https://dreamstation.systems/personal/dkimdebian.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50776787">https://news.ycombinator.com/item?id=50776787</a></p>
-<p>Points: 78</p>
-<p># Comments: 9</p>
+<p>Article URL: <a href="https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612">https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50778581">https://news.ycombinator.com/item?id=50778581</a></p>
+<p>Points: 7</p>
+<p># Comments: 4</p>
 
-🔗 **Read more:** [https://dreamstation.systems/personal/dkimdebian.html](https://dreamstation.systems/personal/dkimdebian.html)
+🔗 **Read more:** [https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612](https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612)
 
 ---
 
-### 2. Show HN: Ibex a C++ engine for Polars and standalone DSL
+### 2. Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>IbexEngine is an alternative execution engine for Polars, using an approach similar to cuDF's. Write a lazy Polars pipeline, collect() them with the IbexEngine() and get a Polars DataFrame:<p><pre><code>    from ibex_polars import IbexEngine
+<p>Article URL: <a href="https://d20bench.com">https://d20bench.com</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50778122">https://news.ycombinator.com/item?id=50778122</a></p>
+<p>Points: 9</p>
+<p># Comments: 1</p>
 
-    df = query.collect(engine=IbexEngine())  # df: pl.DataFrame
-</code></pre>
-The results below are against Polars 2.2 streaming:<p>- h2o groupby: 2.2x faster on 1 core, 1.6x on 8<p>- PDS-H SF-10: 5–8% faster (total 6.53s vs 6.83s on 8 cores)<p>- h2o joins: 27% faster on 1 core, 13% slower on 8<p>Of 3,519 queries from Polars' test suite, 2,320 match Polars exactly. The remaining 1,199 are rejected. Ibex doesn't support columns containing lists and supports a smaller number of int types, forcing most of the refusals. In practice, this shouldn't matter too much. Unsupported plans raise NotImplementedError before query execution so you don't waste time with late runtime errors. For a quick start:<p><pre><code>    try:
-
-        df = query.collect(engine=IbexEngine())
-
-    except NotImplementedError:
-
-        df = query.collect(engine="streaming")
-</code></pre>
-Caveats: experimental, single person, LLM's, and pinned to exactly Polars 2.2.0 because it uses Polars' internal plan format. Wheels for Linux, Windows and macOS:<p><pre><code>    pip install ibex-polars --find-links https://github.com/bobjansen/Ibex/releases/expanded_assets/v0.6.0
-</code></pre>
-The Ibex DSL itself is a statically typed DataFrame language (without loops) written in C++, with a REPL and C++23 code generation. I think Ibex itself is amazing but the Polars engine is the quickets way to try it on your existing projects.</p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50776426">https://news.ycombinator.com/item?id=50776426</a></p>
-<p>Points: 11</p>
-<p># Comments: 6</p>
-
-🔗 **Read more:** [https://ibexlang.org/polars.html](https://ibexlang.org/polars.html)
+🔗 **Read more:** [https://d20bench.com](https://d20bench.com)
 
 ---
 
-### 3. Yes, P-256 is probably cooked
+### 3. RSS Still Works
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.int08h.com/post/how-cooked-are-your-keys/">https://www.int08h.com/post/how-cooked-are-your-keys/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50775795">https://news.ycombinator.com/item?id=50775795</a></p>
-<p>Points: 79</p>
-<p># Comments: 31</p>
+<p>Article URL: <a href="https://toolbox.rss.here.now/">https://toolbox.rss.here.now/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50778105">https://news.ycombinator.com/item?id=50778105</a></p>
+<p>Points: 194</p>
+<p># Comments: 81</p>
 
-🔗 **Read more:** [https://www.int08h.com/post/how-cooked-are-your-keys/](https://www.int08h.com/post/how-cooked-are-your-keys/)
+🔗 **Read more:** [https://toolbox.rss.here.now/](https://toolbox.rss.here.now/)
 
 ---
 
@@ -99,55 +84,55 @@ In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a "wo
 
 ---
 
-### 6. Keep AI under human control or risk extinction, Anthropic investor warns
+### 6. Watch: What we know about attack on Pakistan mine
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects "human extinction in the next few years".
+Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. US Army executes Nidal Hasan by firing squad at Fort Hood
+### 7. Iran war live: IRGC says 5 ships on fire; Hezbollah protests in Beirut
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-US Army executes Nidal Hasan by firing squad at Fort Hood
+Hezbollah says its supporters will continue protests against decision to send a weapons case to security court.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss](https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss)
 
 ---
 
-### 8. Protesters carry ‘coffins’ in march against UK immigration reforms
+### 8. Full stop saves Palestine Action protester from ‘terrorism’ arrest
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Protesters marched in London against UK immigration reforms due to take effect in January.
+A UK police officer has told a protester that adding a full stop to a Palestine Action sign will prevent arrest.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/5/protesters-carry-coffins-in-march-against-uk-immigration-reforms?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/5/protesters-carry-coffins-in-march-against-uk-immigration-reforms?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/5/full-stop-saves-palestine-action-protester-from-terrorism-arrest?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/5/full-stop-saves-palestine-action-protester-from-terrorism-arrest?traffic_source=rss)
 
 ---
 
-### 9. Hezbollah supporters block roads in protest over disarmament
+### 9. Bethlehem Christmas tree lights up during troubled times
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Hezbollah supporters block roads in protest over disarmament
+Bethlehem lit its Christmas tree in Manger Square for a second year since suspending festivities during the Gaza war.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/5/hezbollah-supporters-block-roads-in-protest-over-disarmament?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/5/hezbollah-supporters-block-roads-in-protest-over-disarmament?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/5/bethlehem-christmas-tree-lights-up-during-troubled-times?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/5/bethlehem-christmas-tree-lights-up-during-troubled-times?traffic_source=rss)
 
 ---
 
