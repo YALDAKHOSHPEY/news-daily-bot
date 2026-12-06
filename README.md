@@ -1,61 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-06 06:22:20
+**Last Update:** 2026-12-06 11:25:24
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, BBC, Hacker News, NASA
+**Sources:** NASA, Al Jazeera, BBC, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. NSF – Accelerated Bachelor's to PhD (AccelPhD)
+### 1. Minisign 2 Is Here
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd">https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50780292">https://news.ycombinator.com/item?id=50780292</a></p>
-<p>Points: 3</p>
-<p># Comments: 2</p>
-
-🔗 **Read more:** [https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd](https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd)
-
----
-
-### 2. Show HN: Bebox – back end in a box, inside a single process
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>api router, database, route handlers, and more, all in one process.<p>cache settings, auth checks, rate limiting, etc are configured in a TOML.<p>write your handlers in virtually any language, and even mix and match languages</p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50780266">https://news.ycombinator.com/item?id=50780266</a></p>
-<p>Points: 4</p>
+<p>Article URL: <a href="https://00f.net/2026/12/04/minisign2/">https://00f.net/2026/12/04/minisign2/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50781605">https://news.ycombinator.com/item?id=50781605</a></p>
+<p>Points: 8</p>
 <p># Comments: 0</p>
 
-🔗 **Read more:** [https://bebox.run](https://bebox.run)
+🔗 **Read more:** [https://00f.net/2026/12/04/minisign2/](https://00f.net/2026/12/04/minisign2/)
 
 ---
 
-### 3. Open Music Theory
+### 2. OpenSSH adds support for composite ML-DSA 87 / ECDSA p384
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://viva.pressbooks.pub/openmusictheory/">https://viva.pressbooks.pub/openmusictheory/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50780145">https://news.ycombinator.com/item?id=50780145</a></p>
-<p>Points: 17</p>
+<p>Article URL: <a href="https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94">https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50781297">https://news.ycombinator.com/item?id=50781297</a></p>
+<p>Points: 63</p>
+<p># Comments: 14</p>
+
+🔗 **Read more:** [https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94](https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94)
+
+---
+
+### 3. A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://polyproto.org/blog/2026/12/04/pqc-situation/">https://polyproto.org/blog/2026/12/04/pqc-situation/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50781274">https://news.ycombinator.com/item?id=50781274</a></p>
+<p>Points: 9</p>
 <p># Comments: 3</p>
 
-🔗 **Read more:** [https://viva.pressbooks.pub/openmusictheory/](https://viva.pressbooks.pub/openmusictheory/)
+🔗 **Read more:** [https://polyproto.org/blog/2026/12/04/pqc-situation/](https://polyproto.org/blog/2026/12/04/pqc-situation/)
 
 ---
 
@@ -72,68 +71,68 @@ The execution, the first carried out by the US military since 1961, had been the
 
 ---
 
-### 5. Jensen Huang's Senate grilling may be just a preview for what big tech has coming
+### 5. BBC speaks to journalist who witnessed Fort Hood firing squad execution
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking
+Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Surfer dies in shark attack in eastern Australia
+### 6. Idea to add BBC fee to streaming subscriptions is unfair, says Badenoch
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.
+The Conservative leader is calling for ministers to "go back to the drawing board" about how to fund the corporation.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal
+### 7. Women’s World Cup: England lead European qualifiers as Iceland seal debut
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Talks over military service exemptions continue as Eisenkot faces a deadline to form a new government.
+European champions England beat Ukraine 3-0 while Ireland defeat Poland in front of a packed home crowd to seal a spot.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss](https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/6/womens-world-cup-england-lead-european-qualifiers-as-iceland-seal-debut?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/6/womens-world-cup-england-lead-european-qualifiers-as-iceland-seal-debut?traffic_source=rss)
 
 ---
 
-### 8. Grenade injures Lebanese security forces during Hezbollah protests
+### 8. Israeli settlers are targeting West Bank workers to cripple civilian life
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-More than 80 Lebanese soldiers and security personnel have been injured in clashes in pro-Hezbollah protests.
+Settler pogroms on utility workers are affecting power and water services in the occupied West Bank.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/features/2026/12/6/israeli-settlers-are-targeting-west-bank-workers-to-cripple-civilian-life?traffic_source=rss](https://www.aljazeera.com/features/2026/12/6/israeli-settlers-are-targeting-west-bank-workers-to-cripple-civilian-life?traffic_source=rss)
 
 ---
 
-### 9. Fears of another rebel takeover in DRC grow as fighting nears Uvira
+### 9. Netanyahu’s embrace of the far right may bring his demise
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Renewed clashes force families from their homes with many fleeing to neighbouring Burundi.
+The alliance with far-right parties helped him stay in power. It may now end his political career.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss](https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/opinions/2026/12/6/netanyahus-embrace-of-the-far-right-may-bring-his-demise?traffic_source=rss](https://www.aljazeera.com/opinions/2026/12/6/netanyahus-embrace-of-the-far-right-may-bring-his-demise?traffic_source=rss)
 
 ---
 
