@@ -1,64 +1,29 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-06 20:49:05
+**Last Update:** 2026-12-06 23:09:14
 
-**Total News:** 12
+**Total News:** 9
 
-**Sources:** NASA, Hacker News, Al Jazeera, BBC
+**Sources:** BBC, Al Jazeera, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES
+### 1. 'No doubt' Man City chairman knew of disguised funding, says new 958-page document
 
-**Source:** Hacker News
+**Source:** BBC
 
-**Category:** technology
+**Category:** world
 
 **Description:**
-<p>Article URL: <a href="https://artie.com/careers">https://artie.com/careers</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50785408">https://news.ycombinator.com/item?id=50785408</a></p>
-<p>Points: 0</p>
-<p># Comments: 0</p>
+A document released by the Premier League details how Man City were found guilty of all charges related to serious breaches of financial rules.
 
-🔗 **Read more:** [https://artie.com/careers](https://artie.com/careers)
+🔗 **Read more:** [https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 2. Cracking the cryptogram in a Zürich law firm's window
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.dogatekin.com/blog/zurich-cryptogram/">https://www.dogatekin.com/blog/zurich-cryptogram/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50785014">https://news.ycombinator.com/item?id=50785014</a></p>
-<p>Points: 41</p>
-<p># Comments: 0</p>
-
-🔗 **Read more:** [https://www.dogatekin.com/blog/zurich-cryptogram/](https://www.dogatekin.com/blog/zurich-cryptogram/)
-
----
-
-### 3. Tencent solves 65 unsolved math problems with open-weight models and traces
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://hy.tencent.ai/research/hymath?langVersion=en">https://hy.tencent.ai/research/hymath?langVersion=en</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50784883">https://news.ycombinator.com/item?id=50784883</a></p>
-<p>Points: 222</p>
-<p># Comments: 32</p>
-
-🔗 **Read more:** [https://hy.tencent.ai/research/hymath?langVersion=en](https://hy.tencent.ai/research/hymath?langVersion=en)
-
----
-
-### 4. Criticism grows of potential BBC funding proposal as licence fee decision looms
+### 2. Criticism grows of potential BBC funding proposal as licence fee decision looms
 
 **Source:** BBC
 
@@ -71,7 +36,7 @@ Business Secretary Jonathan Reynolds says the government is committed to finding
 
 ---
 
-### 5. Business secretary warns against laws to slow AI development
+### 3. Business secretary warns against laws to slow AI development
 
 **Source:** BBC
 
@@ -84,59 +49,46 @@ Jonathan Reynolds says blocking progress in the sector would see the UK lose acc
 
 ---
 
-### 6. Police probe part of Lucy Letby investigation
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-The Met Police are asked to look at one "specific aspect" of the original Lucy Letby investigation.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqm2l8l8edwno?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqm2l8l8edwno?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. US Senator Chuck Schumer announces his retirement in 2029
+### 4. Flash floods tear through villages in Indonesia’s Aceh
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The Democrat from New York was elected as majority leader last week despite a challenge from the progressive wing.
+Flash floods and landslides have hit Indonesia’s Aceh province again, a year after devastating floods swept Sumatra.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/6/us-senator-chuck-schumer-announces-his-retirement-in-2029?traffic_source=rss](https://www.aljazeera.com/news/2026/12/6/us-senator-chuck-schumer-announces-his-retirement-in-2029?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/6/flash-floods-tear-through-villages-in-indonesias-aceh?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/6/flash-floods-tear-through-villages-in-indonesias-aceh?traffic_source=rss)
 
 ---
 
-### 8. Commission says Manchester City officials misled inquiry into club finances
+### 5. Gabriel salvages point at Tottenham as Arsenal stumble again in title race
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Premier League releases commission&#039;s full decision weeks after club found guilty of 114 breaches of financial rules.
+Mohammed Kudus&#039;s stunning volley gave Spurs the lead but Gabriel made it 1-1 with a 74th-minute header.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/6/commission-says-manchester-city-officials-misled-inquiry-into-club-finances?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/6/commission-says-manchester-city-officials-misled-inquiry-into-club-finances?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/6/gabriel-salvages-point-at-tottenham-as-arsenal-stumble-again-in-title-race?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/6/gabriel-salvages-point-at-tottenham-as-arsenal-stumble-again-in-title-race?traffic_source=rss)
 
 ---
 
-### 9. Iran’s ski resort where you can hit the slopes before work
+### 6. Why are right-wing parties winning more votes in Europe?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Just a 40-minute cable car ride from Tehran, skiers are hitting the slopes nearly 4,000 metres above sea level.
+Vote share for right-wing parties is on the rise across the European Union.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/6/irans-ski-resort-where-you-can-hit-the-slopes-before-work?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/6/irans-ski-resort-where-you-can-hit-the-slopes-before-work?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/inside-story/2026/12/6/why-are-right-wing-parties-winning-more-votes-in-europe?traffic_source=rss](https://www.aljazeera.com/video/inside-story/2026/12/6/why-are-right-wing-parties-winning-more-votes-in-europe?traffic_source=rss)
 
 ---
 
-### 10. Tropical Cyclone Xavier
+### 7. Tropical Cyclone Xavier
 
 **Source:** NASA
 
@@ -149,7 +101,7 @@ Natural event: Severe Storms
 
 ---
 
-### 11. Tropical Cyclone Bertrand
+### 8. Tropical Cyclone Bertrand
 
 **Source:** NASA
 
@@ -162,7 +114,7 @@ Natural event: Severe Storms
 
 ---
 
-### 12. Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama
+### 9. Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama
 
 **Source:** NASA
 
