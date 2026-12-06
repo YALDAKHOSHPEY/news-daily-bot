@@ -1,16 +1,32 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-06 11:25:24
+**Last Update:** 2026-12-06 14:38:28
 
 **Total News:** 12
 
-**Sources:** NASA, Al Jazeera, BBC, Hacker News
+**Sources:** NASA, Hacker News, BBC, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Minisign 2 Is Here
+### 1. Intel confirms Hyper-Threading flaw in several CPUs
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m">https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50781892">https://news.ycombinator.com/item?id=50781892</a></p>
+<p>Points: 78</p>
+<p># Comments: 33</p>
+
+🔗 **Read more:** [https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m](https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m)
+
+---
+
+### 2. Minisign 2 Is Here
 
 **Source:** Hacker News
 
@@ -19,120 +35,104 @@
 **Description:**
 <p>Article URL: <a href="https://00f.net/2026/12/04/minisign2/">https://00f.net/2026/12/04/minisign2/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50781605">https://news.ycombinator.com/item?id=50781605</a></p>
-<p>Points: 8</p>
-<p># Comments: 0</p>
+<p>Points: 73</p>
+<p># Comments: 8</p>
 
 🔗 **Read more:** [https://00f.net/2026/12/04/minisign2/](https://00f.net/2026/12/04/minisign2/)
 
 ---
 
-### 2. OpenSSH adds support for composite ML-DSA 87 / ECDSA p384
+### 3. WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94">https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50781297">https://news.ycombinator.com/item?id=50781297</a></p>
-<p>Points: 63</p>
-<p># Comments: 14</p>
+<p>Article URL: <a href="https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812">https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50781441">https://news.ycombinator.com/item?id=50781441</a></p>
+<p>Points: 19</p>
+<p># Comments: 7</p>
 
-🔗 **Read more:** [https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94](https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94)
-
----
-
-### 3. A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://polyproto.org/blog/2026/12/04/pqc-situation/">https://polyproto.org/blog/2026/12/04/pqc-situation/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50781274">https://news.ycombinator.com/item?id=50781274</a></p>
-<p>Points: 9</p>
-<p># Comments: 3</p>
-
-🔗 **Read more:** [https://polyproto.org/blog/2026/12/04/pqc-situation/](https://polyproto.org/blog/2026/12/04/pqc-situation/)
+🔗 **Read more:** [https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812](https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812)
 
 ---
 
-### 4. US military executes Fort Hood attacker by firing squad
+### 4. Criticism grows of BBC licence fee proposal as decision due within weeks
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 5. BBC speaks to journalist who witnessed Fort Hood firing squad execution
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 6. Idea to add BBC fee to streaming subscriptions is unfair, says Badenoch
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-The Conservative leader is calling for ministers to "go back to the drawing board" about how to fund the corporation.
+Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster.
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Women’s World Cup: England lead European qualifiers as Iceland seal debut
+### 5. Two British men freed after 18 years in Dubai prison
 
-**Source:** Al Jazeera
+**Source:** BBC
 
 **Category:** world
 
 **Description:**
-European champions England beat Ukraine 3-0 while Ireland defeat Poland in front of a packed home crowd to seal a spot.
+Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 2018, but UAE authorities extended their detention.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/6/womens-world-cup-england-lead-european-qualifiers-as-iceland-seal-debut?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/6/womens-world-cup-england-lead-european-qualifiers-as-iceland-seal-debut?traffic_source=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 8. Israeli settlers are targeting West Bank workers to cripple civilian life
+### 6. Crowds gather on Bondi Beach to mark anniversary of mass shooting
 
-**Source:** Al Jazeera
+**Source:** BBC
 
 **Category:** world
 
 **Description:**
-Settler pogroms on utility workers are affecting power and water services in the occupied West Bank.
+Thousands are gathering in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.
 
-🔗 **Read more:** [https://www.aljazeera.com/features/2026/12/6/israeli-settlers-are-targeting-west-bank-workers-to-cripple-civilian-life?traffic_source=rss](https://www.aljazeera.com/features/2026/12/6/israeli-settlers-are-targeting-west-bank-workers-to-cripple-civilian-life?traffic_source=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 9. Netanyahu’s embrace of the far right may bring his demise
+### 7. Premature births, deformities: The newborn victims of New Delhi’s toxic air
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The alliance with far-right parties helped him stay in power. It may now end his political career.
+Doctors back growing research showing potential links between the city&#039;s air pollution and birth complications.
 
-🔗 **Read more:** [https://www.aljazeera.com/opinions/2026/12/6/netanyahus-embrace-of-the-far-right-may-bring-his-demise?traffic_source=rss](https://www.aljazeera.com/opinions/2026/12/6/netanyahus-embrace-of-the-far-right-may-bring-his-demise?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/6/premature-births-deformities-the-newborn-victims-of-new-delhis-toxic-air?traffic_source=rss](https://www.aljazeera.com/news/2026/12/6/premature-births-deformities-the-newborn-victims-of-new-delhis-toxic-air?traffic_source=rss)
+
+---
+
+### 8. Lebanon’s Aoun urges calm after days of pro-Hezbollah protests
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+President urges protesters to show restraint after Hezbollah calls for &#039;open-ended&#039; demonstrations.
+
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests?traffic_source=rss](https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests?traffic_source=rss)
+
+---
+
+### 9. Iran says it seized US sea drone that rescued downed F-16 pilot
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Iran released video it says shows the US-made drone boat used to rescue a pilot from a downed F-16 jet over the Strait.
+
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot?traffic_source=rss)
 
 ---
 

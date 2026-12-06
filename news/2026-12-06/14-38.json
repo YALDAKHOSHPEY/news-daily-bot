@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-06T14:38:28+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "Hacker News",
+        "BBC",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+            "description": "<p>Article URL: <a href=\"https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m\">https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50781892\">https://news.ycombinator.com/item?id=50781892</a></p>\n<p>Points: 78</p>\n<p># Comments: 33</p>",
+            "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+            "published": "Sun, 06 Dec 2026 07:53:47 +0000",
+            "fetched": "2026-12-06T14:38:28+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Minisign 2 Is Here",
+            "description": "<p>Article URL: <a href=\"https://00f.net/2026/12/04/minisign2/\">https://00f.net/2026/12/04/minisign2/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50781605\">https://news.ycombinator.com/item?id=50781605</a></p>\n<p>Points: 73</p>\n<p># Comments: 8</p>",
+            "url": "https://00f.net/2026/12/04/minisign2/",
+            "published": "Sun, 06 Dec 2026 06:49:14 +0000",
+            "fetched": "2026-12-06T14:38:28+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
+            "description": "<p>Article URL: <a href=\"https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812\">https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50781441\">https://news.ycombinator.com/item?id=50781441</a></p>\n<p>Points: 19</p>\n<p># Comments: 7</p>",
+            "url": "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812",
+            "published": "Sun, 06 Dec 2026 06:12:48 +0000",
+            "fetched": "2026-12-06T14:38:28+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Criticism grows of BBC licence fee proposal as decision due within weeks",
+            "description": "Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster.",
+            "url": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 06 Dec 2026 10:32:52 GMT",
+            "fetched": "2026-12-06T14:38:28+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Two British men freed after 18 years in Dubai prison",
+            "description": "Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 2018, but UAE authorities extended their detention.",
+            "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 06 Dec 2026 11:04:08 GMT",
+            "fetched": "2026-12-06T14:38:28+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+            "description": "Thousands are gathering in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+            "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 06 Dec 2026 10:51:18 GMT",
+            "fetched": "2026-12-06T14:38:28+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Premature births, deformities: The newborn victims of New Delhi’s toxic air",
+            "description": "Doctors back growing research showing potential links between the city&#039;s air pollution and birth complications.",
+            "url": "https://www.aljazeera.com/news/2026/12/6/premature-births-deformities-the-newborn-victims-of-new-delhis-toxic-air?traffic_source=rss",
+            "published": "Sun, 06 Dec 2026 10:30:54 +0000",
+            "fetched": "2026-12-06T14:38:28+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Lebanon’s Aoun urges calm after days of pro-Hezbollah protests",
+            "description": "President urges protesters to show restraint after Hezbollah calls for &#039;open-ended&#039; demonstrations.",
+            "url": "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests?traffic_source=rss",
+            "published": "Sun, 06 Dec 2026 10:25:33 +0000",
+            "fetched": "2026-12-06T14:38:28+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Iran says it seized US sea drone that rescued downed F-16 pilot",
+            "description": "Iran released video it says shows the US-made drone boat used to rescue a pilot from a downed F-16 jet over the Strait.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot?traffic_source=rss",
+            "published": "Sun, 06 Dec 2026 10:23:58 +0000",
+            "fetched": "2026-12-06T14:38:28+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Xavier",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868",
+            "published": "2026-12-03T12:00:00Z",
+            "fetched": "2026-12-06T14:38:28+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Bertrand",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+            "published": "2026-12-03T06:00:00Z",
+            "fetched": "2026-12-06T14:38:28+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866",
+            "published": "2026-12-02T08:15:00Z",
+            "fetched": "2026-12-06T14:38:28+03:30"
+        }
+    ]
+}
