@@ -1,60 +1,61 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-06 03:51:53
+**Last Update:** 2026-12-06 06:22:20
 
 **Total News:** 12
 
-**Sources:** BBC, NASA, Al Jazeera, Hacker News
+**Sources:** Al Jazeera, BBC, Hacker News, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. "I Know Better Than You": Evaluating Silent Instruction Overrides – 15 Models
+### 1. NSF – Accelerated Bachelor's to PhD (AccelPhD)
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612">https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50778581">https://news.ycombinator.com/item?id=50778581</a></p>
-<p>Points: 7</p>
-<p># Comments: 4</p>
+<p>Article URL: <a href="https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd">https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50780292">https://news.ycombinator.com/item?id=50780292</a></p>
+<p>Points: 3</p>
+<p># Comments: 2</p>
 
-🔗 **Read more:** [https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612](https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612)
+🔗 **Read more:** [https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd](https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd)
 
 ---
 
-### 2. Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters
+### 2. Show HN: Bebox – back end in a box, inside a single process
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://d20bench.com">https://d20bench.com</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50778122">https://news.ycombinator.com/item?id=50778122</a></p>
-<p>Points: 9</p>
-<p># Comments: 1</p>
+<p>api router, database, route handlers, and more, all in one process.<p>cache settings, auth checks, rate limiting, etc are configured in a TOML.<p>write your handlers in virtually any language, and even mix and match languages</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50780266">https://news.ycombinator.com/item?id=50780266</a></p>
+<p>Points: 4</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://d20bench.com](https://d20bench.com)
+🔗 **Read more:** [https://bebox.run](https://bebox.run)
 
 ---
 
-### 3. RSS Still Works
+### 3. Open Music Theory
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://toolbox.rss.here.now/">https://toolbox.rss.here.now/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50778105">https://news.ycombinator.com/item?id=50778105</a></p>
-<p>Points: 194</p>
-<p># Comments: 81</p>
+<p>Article URL: <a href="https://viva.pressbooks.pub/openmusictheory/">https://viva.pressbooks.pub/openmusictheory/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50780145">https://news.ycombinator.com/item?id=50780145</a></p>
+<p>Points: 17</p>
+<p># Comments: 3</p>
 
-🔗 **Read more:** [https://toolbox.rss.here.now/](https://toolbox.rss.here.now/)
+🔗 **Read more:** [https://viva.pressbooks.pub/openmusictheory/](https://viva.pressbooks.pub/openmusictheory/)
 
 ---
 
@@ -71,68 +72,68 @@ The execution, the first carried out by the US military since 1961, had been the
 
 ---
 
-### 5. MI6 chief accuses Russia of sabotage, assassinations and cyber attacks
+### 5. Jensen Huang's Senate grilling may be just a preview for what big tech has coming
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a "world of unpeace" that is "complex, contested" and "on an escalatory path".
+Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Watch: What we know about attack on Pakistan mine
+### 6. Surfer dies in shark attack in eastern Australia
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.
+Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Iran war live: IRGC says 5 ships on fire; Hezbollah protests in Beirut
+### 7. Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Hezbollah says its supporters will continue protests against decision to send a weapons case to security court.
+Talks over military service exemptions continue as Eisenkot faces a deadline to form a new government.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss](https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss](https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss)
 
 ---
 
-### 8. Full stop saves Palestine Action protester from ‘terrorism’ arrest
+### 8. Grenade injures Lebanese security forces during Hezbollah protests
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A UK police officer has told a protester that adding a full stop to a Palestine Action sign will prevent arrest.
+More than 80 Lebanese soldiers and security personnel have been injured in clashes in pro-Hezbollah protests.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/5/full-stop-saves-palestine-action-protester-from-terrorism-arrest?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/5/full-stop-saves-palestine-action-protester-from-terrorism-arrest?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss)
 
 ---
 
-### 9. Bethlehem Christmas tree lights up during troubled times
+### 9. Fears of another rebel takeover in DRC grow as fighting nears Uvira
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Bethlehem lit its Christmas tree in Manger Square for a second year since suspending festivities during the Gaza war.
+Renewed clashes force families from their homes with many fleeing to neighbouring Burundi.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/5/bethlehem-christmas-tree-lights-up-during-troubled-times?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/5/bethlehem-christmas-tree-lights-up-during-troubled-times?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss](https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss)
 
 ---
 
