@@ -1,138 +1,139 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-07 14:13:16
+**Last Update:** 2026-12-07 19:25:39
 
 **Total News:** 12
 
-**Sources:** BBC, Hacker News, NASA, Al Jazeera
+**Sources:** Al Jazeera, Hacker News, NASA, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s
+### 1. Bento: Take Software Apart
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.doubleai.com/research/gb300-speed-on-b200-hardware">https://www.doubleai.com/research/gb300-speed-on-b200-hardware</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50792703">https://news.ycombinator.com/item?id=50792703</a></p>
-<p>Points: 4</p>
+<p>Article URL: <a href="https://takeitapart.app/">https://takeitapart.app/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50796407">https://news.ycombinator.com/item?id=50796407</a></p>
+<p>Points: 11</p>
 <p># Comments: 0</p>
 
-🔗 **Read more:** [https://www.doubleai.com/research/gb300-speed-on-b200-hardware](https://www.doubleai.com/research/gb300-speed-on-b200-hardware)
+🔗 **Read more:** [https://takeitapart.app/](https://takeitapart.app/)
 
 ---
 
-### 2. What AI math is like: a look into the sub-n-log-n multiplication algorithm
+### 2. Materia-UI: A Final Fantasy VII UI component library
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html">https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50792109">https://news.ycombinator.com/item?id=50792109</a></p>
-<p>Points: 9</p>
-<p># Comments: 1</p>
+<p>Article URL: <a href="https://www.materia-ui.com/">https://www.materia-ui.com/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50795676">https://news.ycombinator.com/item?id=50795676</a></p>
+<p>Points: 165</p>
+<p># Comments: 30</p>
 
-🔗 **Read more:** [https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html](https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html)
+🔗 **Read more:** [https://www.materia-ui.com/](https://www.materia-ui.com/)
 
 ---
 
-### 3. Quantifying the Mathocalypse
+### 3. Ask HN: Were you notified by DoorDash about its 274M-account data breach?
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://defensesindepth.bio/quantifying-the-mathocalypse/">https://defensesindepth.bio/quantifying-the-mathocalypse/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50791555">https://news.ycombinator.com/item?id=50791555</a></p>
-<p>Points: 19</p>
-<p># Comments: 4</p>
+<p>This morning, I received a notification from Have I Been Pwned that my personal information was exposed in the October 2026 DoorDash data breach.<p>According to HIBP, the compromised data includes names, email addresses, phone numbers and physical addresses.<p>What caught my attention was this statement regarding DoorDash's disclosure:<p>DoorDash advised that they had shut down the unauthorised access and had "directly notified affected users as required".<p>I've searched my email history and found no such notification from DoorDash.<p>Curious how many others on HN received their first notification of this breach from HIBP rather than DoorDash itself.<p>Also curious how much legal latitude companies have in determining which affected users qualify for direct notification under the "as required" language.</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50795410">https://news.ycombinator.com/item?id=50795410</a></p>
+<p>Points: 180</p>
+<p># Comments: 51</p>
 
-🔗 **Read more:** [https://defensesindepth.bio/quantifying-the-mathocalypse/](https://defensesindepth.bio/quantifying-the-mathocalypse/)
+🔗 **Read more:** [https://news.ycombinator.com/item?id=50795410](https://news.ycombinator.com/item?id=50795410)
 
 ---
 
-### 4. Hospitals given two years to eradicate 'distressing' corridor care
+### 4. UK to provide more Storm Shadow missiles to Ukraine as Zelensky meets PM and Prince William
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Health secretary brings forward deadline to end practice of treating patients in make-shift areas.
+The prime minister also confirmed details of a new package of Storm Shadow long-range missiles for Ukraine.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cwm2m90e470zo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cwm2m90e470zo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Eisenkot says he has formed a government to replace Netanyahu as Israeli PM
+### 5. Zelensky comes to UK with 'stark warning' on Russia
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The former military chief said he had no choice but to form an "emergency government" before continuing negotiations to broaden his coalition.
+It comes as Andy Burnham announces a new package of long-range missiles for Ukraine.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/ckvg201xz731o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/ckvg201xz731o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Watch: What hurdles remain for Eisenkot to become Israel's next PM?
+### 6. Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.
+Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Who are the figures behind Gadi Eisenkot’s potential new Israeli gov’t?
+### 7. England chosen to host UEFA Nations League finals
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Rival generals, centrists and Arab and Haredi leaders could make up Gadi Eisenkot’s fragile Israeli coalition.
+Manchester United and Everton to host matches, if England qualify for final four in 2027
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/7/who-are-the-figures-behind-gadi-eisenkots-potential-new-israeli-coalition?traffic_source=rss](https://www.aljazeera.com/news/2026/12/7/who-are-the-figures-behind-gadi-eisenkots-potential-new-israeli-coalition?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/7/england-chosen-to-host-uefa-nations-league-finals?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/7/england-chosen-to-host-uefa-nations-league-finals?traffic_source=rss)
 
 ---
 
-### 8. Israeli air strike in Gaza kills at least two Palestinians
+### 8. English football regulator opens suitability probe into Man City officials
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Gaza Civil Defence recovers two bodies after latest Israeli air strike, despite an ongoing &#039;ceasefire&#039; agreement.
+IFR to investigate people named in independent commission&#039;s verdict ⁠finding City guilty ⁠of financial rule breaches.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians?traffic_source=rss](https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/7/english-football-regulator-opens-suitability-probe-into-man-city-officials?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/7/english-football-regulator-opens-suitability-probe-into-man-city-officials?traffic_source=rss)
 
 ---
 
-### 9. Driver loses control of bus in Turkiye and veers off road
+### 9. Full verdict on Man City financial rule breaches: All you need to know
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A public bus in Izmir veered off a road, slamming into parked cars, trees and a streetlight as it hurtled.
+Independent commission releases 958-page full report into Manchester City&#039;s breaches of Premier League rules.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/7/driver-loses-control-of-bus-in-turkiye-and-veers-off-road?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/7/driver-loses-control-of-bus-in-turkiye-and-veers-off-road?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/7/full-verdict-on-man-city-financial-rule-breaches-all-you-need-to-know?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/7/full-verdict-on-man-city-financial-rule-breaches-all-you-need-to-know?traffic_source=rss)
 
 ---
 

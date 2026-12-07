@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-07T19:25:39+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "Hacker News",
+        "NASA",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Bento: Take Software Apart",
+            "description": "<p>Article URL: <a href=\"https://takeitapart.app/\">https://takeitapart.app/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50796407\">https://news.ycombinator.com/item?id=50796407</a></p>\n<p>Points: 11</p>\n<p># Comments: 0</p>",
+            "url": "https://takeitapart.app/",
+            "published": "Mon, 07 Dec 2026 15:30:00 +0000",
+            "fetched": "2026-12-07T19:25:39+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Materia-UI: A Final Fantasy VII UI component library",
+            "description": "<p>Article URL: <a href=\"https://www.materia-ui.com/\">https://www.materia-ui.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50795676\">https://news.ycombinator.com/item?id=50795676</a></p>\n<p>Points: 165</p>\n<p># Comments: 30</p>",
+            "url": "https://www.materia-ui.com/",
+            "published": "Mon, 07 Dec 2026 14:32:15 +0000",
+            "fetched": "2026-12-07T19:25:39+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
+            "description": "<p>This morning, I received a notification from Have I Been Pwned that my personal information was exposed in the October 2026 DoorDash data breach.<p>According to HIBP, the compromised data includes names, email addresses, phone numbers and physical addresses.<p>What caught my attention was this statement regarding DoorDash's disclosure:<p>DoorDash advised that they had shut down the unauthorised access and had \"directly notified affected users as required\".<p>I've searched my email history and found no such notification from DoorDash.<p>Curious how many others on HN received their first notification of this breach from HIBP rather than DoorDash itself.<p>Also curious how much legal latitude companies have in determining which affected users qualify for direct notification under the \"as required\" language.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50795410\">https://news.ycombinator.com/item?id=50795410</a></p>\n<p>Points: 180</p>\n<p># Comments: 51</p>",
+            "url": "https://news.ycombinator.com/item?id=50795410",
+            "published": "Mon, 07 Dec 2026 14:06:55 +0000",
+            "fetched": "2026-12-07T19:25:39+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "UK to provide more Storm Shadow missiles to Ukraine as Zelensky meets PM and Prince William",
+            "description": "The prime minister also confirmed details of a new package of Storm Shadow long-range missiles for Ukraine.",
+            "url": "https://www.bbc.co.uk/news/articles/cwm2m90e470zo?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 07 Dec 2026 14:50:49 GMT",
+            "fetched": "2026-12-07T19:25:39+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Zelensky comes to UK with 'stark warning' on Russia",
+            "description": "It comes as Andy Burnham announces a new package of long-range missiles for Ukraine.",
+            "url": "https://www.bbc.co.uk/news/videos/ckvg201xz731o?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 07 Dec 2026 14:46:39 GMT",
+            "fetched": "2026-12-07T19:25:39+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+            "description": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
+            "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 07 Dec 2026 15:21:07 GMT",
+            "fetched": "2026-12-07T19:25:39+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "England chosen to host UEFA Nations League finals",
+            "description": "Manchester United and Everton to host matches, if England qualify for final four in 2027",
+            "url": "https://www.aljazeera.com/sports/2026/12/7/england-chosen-to-host-uefa-nations-league-finals?traffic_source=rss",
+            "published": "Mon, 07 Dec 2026 15:30:29 +0000",
+            "fetched": "2026-12-07T19:25:39+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "English football regulator opens suitability probe into Man City officials",
+            "description": "IFR to investigate people named in independent commission&#039;s verdict ⁠finding City guilty ⁠of financial rule breaches.",
+            "url": "https://www.aljazeera.com/sports/2026/12/7/english-football-regulator-opens-suitability-probe-into-man-city-officials?traffic_source=rss",
+            "published": "Mon, 07 Dec 2026 15:19:54 +0000",
+            "fetched": "2026-12-07T19:25:39+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Full verdict on Man City financial rule breaches: All you need to know",
+            "description": "Independent commission releases 958-page full report into Manchester City&#039;s breaches of Premier League rules.",
+            "url": "https://www.aljazeera.com/sports/2026/12/7/full-verdict-on-man-city-financial-rule-breaches-all-you-need-to-know?traffic_source=rss",
+            "published": "Mon, 07 Dec 2026 15:17:09 +0000",
+            "fetched": "2026-12-07T19:25:39+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Xavier",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868",
+            "published": "2026-12-03T12:00:00Z",
+            "fetched": "2026-12-07T19:25:39+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Bertrand",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+            "published": "2026-12-03T06:00:00Z",
+            "fetched": "2026-12-07T19:25:39+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866",
+            "published": "2026-12-02T08:15:00Z",
+            "fetched": "2026-12-07T19:25:39+03:30"
+        }
+    ]
+}
