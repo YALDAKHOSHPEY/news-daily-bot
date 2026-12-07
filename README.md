@@ -1,84 +1,84 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-07 07:56:10
+**Last Update:** 2026-12-07 14:13:16
 
 **Total News:** 12
 
-**Sources:** NASA, Al Jazeera, Hacker News, BBC
+**Sources:** BBC, Hacker News, NASA, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Startup Loaned Its CEO $4.6M for a House. Co-Founder Who Questioned Fired
+### 1. Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246">https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50790856">https://news.ycombinator.com/item?id=50790856</a></p>
-<p>Points: 10</p>
+<p>Article URL: <a href="https://www.doubleai.com/research/gb300-speed-on-b200-hardware">https://www.doubleai.com/research/gb300-speed-on-b200-hardware</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50792703">https://news.ycombinator.com/item?id=50792703</a></p>
+<p>Points: 4</p>
 <p># Comments: 0</p>
 
-🔗 **Read more:** [https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246](https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246)
+🔗 **Read more:** [https://www.doubleai.com/research/gb300-speed-on-b200-hardware](https://www.doubleai.com/research/gb300-speed-on-b200-hardware)
 
 ---
 
-### 2. Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>
+### 2. What AI math is like: a look into the sub-n-log-n multiplication algorithm
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://chetaslua.github.io/pelican-ride/">https://chetaslua.github.io/pelican-ride/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50790743">https://news.ycombinator.com/item?id=50790743</a></p>
-<p>Points: 40</p>
-<p># Comments: 6</p>
+<p>Article URL: <a href="https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html">https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50792109">https://news.ycombinator.com/item?id=50792109</a></p>
+<p>Points: 9</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://chetaslua.github.io/pelican-ride/](https://chetaslua.github.io/pelican-ride/)
+🔗 **Read more:** [https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html](https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html)
 
 ---
 
-### 3. FreeCAD 26.3 released, moving to three releases a year
+### 3. Quantifying the Mathocalypse
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/FreeCAD/FreeCAD/releases/tag/26.3">https://github.com/FreeCAD/FreeCAD/releases/tag/26.3</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50790663">https://news.ycombinator.com/item?id=50790663</a></p>
-<p>Points: 7</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://defensesindepth.bio/quantifying-the-mathocalypse/">https://defensesindepth.bio/quantifying-the-mathocalypse/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50791555">https://news.ycombinator.com/item?id=50791555</a></p>
+<p>Points: 19</p>
+<p># Comments: 4</p>
 
-🔗 **Read more:** [https://github.com/FreeCAD/FreeCAD/releases/tag/26.3](https://github.com/FreeCAD/FreeCAD/releases/tag/26.3)
+🔗 **Read more:** [https://defensesindepth.bio/quantifying-the-mathocalypse/](https://defensesindepth.bio/quantifying-the-mathocalypse/)
 
 ---
 
-### 4. Hospital bosses given one month to draw up plans to end corridor care
+### 4. Hospitals given two years to eradicate 'distressing' corridor care
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Trusts in England will be given targets and hospitals placed in league tables, with the aim of eradicating the practice by December 2028.
+Health secretary brings forward deadline to end practice of treating patients in make-shift areas.
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Eisenkot says he's ready to form Israeli government
+### 5. Eisenkot says he has formed a government to replace Netanyahu as Israeli PM
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.
+The former military chief said he had no choice but to form an "emergency government" before continuing negotiations to broaden his coalition.
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss)
 
@@ -97,42 +97,42 @@ Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a governm
 
 ---
 
-### 7. Ecuador arrests former Chilean police major over dictatorship-era murders
+### 7. Who are the figures behind Gadi Eisenkot’s potential new Israeli gov’t?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Ecuador’s interior minister says the retired Chilean police officer was wanted for murders committed 53 years ago.
+Rival generals, centrists and Arab and Haredi leaders could make up Gadi Eisenkot’s fragile Israeli coalition.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/7/ecuador-arrests-former-chilean-police-major-over-dictatorship-era-murders?traffic_source=rss](https://www.aljazeera.com/news/2026/12/7/ecuador-arrests-former-chilean-police-major-over-dictatorship-era-murders?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/7/who-are-the-figures-behind-gadi-eisenkots-potential-new-israeli-coalition?traffic_source=rss](https://www.aljazeera.com/news/2026/12/7/who-are-the-figures-behind-gadi-eisenkots-potential-new-israeli-coalition?traffic_source=rss)
 
 ---
 
-### 8. US admits F-16 shot down by ‘friendly fire’
+### 8. Israeli air strike in Gaza kills at least two Palestinians
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The US military has confirmed that an American aircraft accidentally shot down a US F-16.
+Gaza Civil Defence recovers two bodies after latest Israeli air strike, despite an ongoing &#039;ceasefire&#039; agreement.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-2?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-2?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians?traffic_source=rss](https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians?traffic_source=rss)
 
 ---
 
-### 9. Hezbollah retreats from airport road on 6th night of Beirut protests
+### 9. Driver loses control of bus in Turkiye and veers off road
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Hezbollah supporters began withdrawing from Beirut’s main airport road after the group called for it to be reopened.
+A public bus in Izmir veered off a road, slamming into parked cars, trees and a streetlight as it hurtled.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/7/hezbollah-retreats-from-airport-road-on-6th-night-of-beirut-protests?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/7/hezbollah-retreats-from-airport-road-on-6th-night-of-beirut-protests?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/7/driver-loses-control-of-bus-in-turkiye-and-veers-off-road?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/7/driver-loses-control-of-bus-in-turkiye-and-veers-off-road?traffic_source=rss)
 
 ---
 
