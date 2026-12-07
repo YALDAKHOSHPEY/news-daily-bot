@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-07 05:05:30
+**Last Update:** 2026-12-07 07:56:10
 
 **Total News:** 12
 
-**Sources:** BBC, Hacker News, Al Jazeera, NASA
+**Sources:** NASA, Al Jazeera, Hacker News, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. FyshOS v0.1 – The First Fyne Desktop Distribution Makes a Splash
+### 1. Startup Loaned Its CEO $4.6M for a House. Co-Founder Who Questioned Fired
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="http://fyne.io/blog/2026/12/06/fyshos-0.1/">http://fyne.io/blog/2026/12/06/fyshos-0.1/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50789171">https://news.ycombinator.com/item?id=50789171</a></p>
-<p>Points: 8</p>
-<p># Comments: 11</p>
+<p>Article URL: <a href="https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246">https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50790856">https://news.ycombinator.com/item?id=50790856</a></p>
+<p>Points: 10</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [http://fyne.io/blog/2026/12/06/fyshos-0.1/](http://fyne.io/blog/2026/12/06/fyshos-0.1/)
+🔗 **Read more:** [https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246](https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246)
 
 ---
 
-### 2. "ARR" Stands for "Fraud"
+### 2. Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://maddo.xxx/thoughts/arr-stands-for-fraud.html">https://maddo.xxx/thoughts/arr-stands-for-fraud.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50789142">https://news.ycombinator.com/item?id=50789142</a></p>
-<p>Points: 55</p>
-<p># Comments: 14</p>
+<p>Article URL: <a href="https://chetaslua.github.io/pelican-ride/">https://chetaslua.github.io/pelican-ride/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50790743">https://news.ycombinator.com/item?id=50790743</a></p>
+<p>Points: 40</p>
+<p># Comments: 6</p>
 
-🔗 **Read more:** [https://maddo.xxx/thoughts/arr-stands-for-fraud.html](https://maddo.xxx/thoughts/arr-stands-for-fraud.html)
+🔗 **Read more:** [https://chetaslua.github.io/pelican-ride/](https://chetaslua.github.io/pelican-ride/)
 
 ---
 
-### 3. French chateau owner takes Google to court over fake reviews
+### 3. FreeCAD 26.3 released, moving to three releases a year
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140">https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50788870">https://news.ycombinator.com/item?id=50788870</a></p>
-<p>Points: 55</p>
-<p># Comments: 20</p>
+<p>Article URL: <a href="https://github.com/FreeCAD/FreeCAD/releases/tag/26.3">https://github.com/FreeCAD/FreeCAD/releases/tag/26.3</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50790663">https://news.ycombinator.com/item?id=50790663</a></p>
+<p>Points: 7</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140](https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140)
+🔗 **Read more:** [https://github.com/FreeCAD/FreeCAD/releases/tag/26.3](https://github.com/FreeCAD/FreeCAD/releases/tag/26.3)
 
 ---
 
@@ -84,7 +84,7 @@ His declaration puts him a step closer to replacing Benjamin Netanyahu on a path
 
 ---
 
-### 6. Watch: What hurdles remain before a new Israeli government forms?
+### 6. Watch: What hurdles remain for Eisenkot to become Israel's next PM?
 
 **Source:** BBC
 
@@ -97,42 +97,42 @@ Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a governm
 
 ---
 
-### 7. US military launches another boat strike in Caribbean Sea, killing two
+### 7. Ecuador arrests former Chilean police major over dictatorship-era murders
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The death toll from Donald Trump&#039;s boat-strike campaign has risen to nearly 250 since its launch in September 2025.
+Ecuador’s interior minister says the retired Chilean police officer was wanted for murders committed 53 years ago.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss](https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/7/ecuador-arrests-former-chilean-police-major-over-dictatorship-era-murders?traffic_source=rss](https://www.aljazeera.com/news/2026/12/7/ecuador-arrests-former-chilean-police-major-over-dictatorship-era-murders?traffic_source=rss)
 
 ---
 
-### 8. Justice on wheels: Inside Harare’s new mobile courtroom
+### 8. US admits F-16 shot down by ‘friendly fire’
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Mobile courtrooms bring justice closer to Zimbabwe’s underserved communities.
+The US military has confirmed that an American aircraft accidentally shot down a US F-16.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/7/justice-on-wheels-inside-harares-new-mobile-courtroom?traffic_source=rss](https://www.aljazeera.com/news/2026/12/7/justice-on-wheels-inside-harares-new-mobile-courtroom?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-2?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-2?traffic_source=rss)
 
 ---
 
-### 9. Iran war live: US says F-16 downed near Hormuz hit by another US aircraft
+### 9. Hezbollah retreats from airport road on 6th night of Beirut protests
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-US military says the fighter jet was shot down due to &#039;incorrect targeting&#039; by another US aircraft.
+Hezbollah supporters began withdrawing from Beirut’s main airport road after the group called for it to be reopened.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss](https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/7/hezbollah-retreats-from-airport-road-on-6th-night-of-beirut-protests?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/7/hezbollah-retreats-from-airport-road-on-6th-night-of-beirut-protests?traffic_source=rss)
 
 ---
 
