@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-08T20:28:08+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "BBC",
+        "NASA",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "The Singularity",
+            "description": "<p>Article URL: <a href=\"https://www.math.columbia.edu/~woit/wordpress/?p=16037\">https://www.math.columbia.edu/~woit/wordpress/?p=16037</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50810265\">https://news.ycombinator.com/item?id=50810265</a></p>\n<p>Points: 13</p>\n<p># Comments: 2</p>",
+            "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16037",
+            "published": "Tue, 08 Dec 2026 16:16:49 +0000",
+            "fetched": "2026-12-08T20:28:08+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "LibreOffice Breaks Download and Donation Records as Users Flee US-Based Tech",
+            "description": "<p>Article URL: <a href=\"https://gadgeteer.co.za/libreoffice-breaks-download-and-donation-records-as-users-flee-us-based-tech-co-founder-says/\">https://gadgeteer.co.za/libreoffice-breaks-download-and-donation-records-as-users-flee-us-based-tech-co-founder-says/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50810194\">https://news.ycombinator.com/item?id=50810194</a></p>\n<p>Points: 29</p>\n<p># Comments: 6</p>",
+            "url": "https://gadgeteer.co.za/libreoffice-breaks-download-and-donation-records-as-users-flee-us-based-tech-co-founder-says/",
+            "published": "Tue, 08 Dec 2026 16:11:31 +0000",
+            "fetched": "2026-12-08T20:28:08+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Plasma physics progress towards fusion energy",
+            "description": "<p>Article URL: <a href=\"https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria\">https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50810109\">https://news.ycombinator.com/item?id=50810109</a></p>\n<p>Points: 7</p>\n<p># Comments: 0</p>",
+            "url": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
+            "published": "Tue, 08 Dec 2026 16:04:57 +0000",
+            "fetched": "2026-12-08T20:28:08+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "I was 14. How could the man accused of raping me argue successfully I consented to sex?",
+            "description": "Sadie says the law failed her when a man in his 30s was allowed to argue she had agreed to sexual activity. The government now says the law is about to change.",
+            "url": "https://www.bbc.co.uk/news/articles/cmlyex4p7v3lo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 08 Dec 2026 13:03:14 GMT",
+            "fetched": "2026-12-08T20:28:08+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Thousands involved in online drug rape networks, says National Crime Agency",
+            "description": "The operation has led to hundreds of global online networks being identified and 55 arrests in the UK and overseas.",
+            "url": "https://www.bbc.co.uk/news/articles/cr782q6jv0w0o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 08 Dec 2026 16:21:28 GMT",
+            "fetched": "2026-12-08T20:28:08+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Far right takes power in German state for first time since World War Two",
+            "description": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
+            "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 08 Dec 2026 16:56:50 GMT",
+            "fetched": "2026-12-08T20:28:08+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "How much will Lebanon pay for Hezbollah’s gamble?",
+            "description": "Iran wants leverage, Washington wants Hezbollah taken out, and both can afford to wait longer than Lebanon can.",
+            "url": "https://www.aljazeera.com/opinions/2026/12/8/how-much-will-lebanon-pay-for-hezbollahs-gamble?traffic_source=rss",
+            "published": "Tue, 08 Dec 2026 16:31:53 +0000",
+            "fetched": "2026-12-08T20:28:08+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Inside one family’s fight against the US’s third-country deportations",
+            "description": "Eric Gonzalez Pena fled persecution in Cuba. Now, he fears for his safety after the US deported him to Central Africa.",
+            "url": "https://www.aljazeera.com/features/longform/2026/12/8/inside-one-familys-fight-against-the-uss-third-country-deportations?traffic_source=rss",
+            "published": "Tue, 08 Dec 2026 16:27:52 +0000",
+            "fetched": "2026-12-08T20:28:08+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "‘Drowning in debt’: Two British sisters see little hope after university",
+            "description": "Many recent graduates leave university with high repayments and are struggling to find sustainable work.",
+            "url": "https://www.aljazeera.com/news/2026/12/8/drowning-in-debt-two-british-sisters-see-little-hope-after-university?traffic_source=rss",
+            "published": "Tue, 08 Dec 2026 16:12:51 +0000",
+            "fetched": "2026-12-08T20:28:08+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Iceberg A76C",
+            "description": "Natural event: Sea and Lake Ice",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_5359",
+            "published": "2021-05-28T00:00:00Z",
+            "fetched": "2026-12-08T20:28:08+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Iceberg A81",
+            "description": "Natural event: Sea and Lake Ice",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6320",
+            "published": "2023-01-27T00:00:00Z",
+            "fetched": "2026-12-08T20:28:08+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Iceberg D33A",
+            "description": "Natural event: Sea and Lake Ice",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6423",
+            "published": "2023-09-08T00:00:00Z",
+            "fetched": "2026-12-08T20:28:08+03:30"
+        }
+    ]
+}
