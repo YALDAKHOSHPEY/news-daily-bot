@@ -1,62 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-08 04:50:24
+**Last Update:** 2026-12-08 08:45:57
 
 **Total News:** 12
 
-**Sources:** NASA, Al Jazeera, Hacker News, BBC
+**Sources:** NASA, Al Jazeera, BBC, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. Sidewalk Archive: How has ordinary life changed since the earliest films?
+### 1. Neural Deformable Optimizer: a learned iterative solver for cloth simulation
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.sidewalkarchive.com">https://www.sidewalkarchive.com</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50802780">https://news.ycombinator.com/item?id=50802780</a></p>
-<p>Points: 7</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://zhoujingyu.com/nedo/">https://zhoujingyu.com/nedo/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50803387">https://news.ycombinator.com/item?id=50803387</a></p>
+<p>Points: 59</p>
+<p># Comments: 5</p>
 
-🔗 **Read more:** [https://www.sidewalkarchive.com](https://www.sidewalkarchive.com)
+🔗 **Read more:** [https://zhoujingyu.com/nedo/](https://zhoujingyu.com/nedo/)
 
 ---
 
-### 2. Building a theorem prover in pure TypeScript Types and proving Riemann with it
+### 2. Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>All proof files in .ts and a single tsc -b call verifies that the Riemann Hypothesis is true.<p>The entire Riemann hypothesis proof exported fully into typescript types that a TS kernel can check. It is about 1.5 GB of typescript as stored in the repo, and about 16 GB once inflated.</p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50802686">https://news.ycombinator.com/item?id=50802686</a></p>
-<p>Points: 12</p>
-<p># Comments: 4</p>
+<p>Article URL: <a href="https://postbirdapp.com/">https://postbirdapp.com/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50803342">https://news.ycombinator.com/item?id=50803342</a></p>
+<p>Points: 31</p>
+<p># Comments: 5</p>
 
-🔗 **Read more:** [https://github.com/FrickHazard/typescript-riemann-hypothesis](https://github.com/FrickHazard/typescript-riemann-hypothesis)
+🔗 **Read more:** [https://postbirdapp.com/](https://postbirdapp.com/)
 
 ---
 
-### 3. Beyond the Theorem Economy
+### 3. Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Previous writing by David Bessis includes his article “The fall of the theorem economy” (https://davidbessis.substack.com/p/the-fall-of-the-theorem-economy) which was widely shared in mathematical circles.<p>In this time of upheaval in mathematics (speaking as a mathematician myself) I find Bessis one of the few people who doesn’t embellish and isn’t histrionic (in either the pro- or anti-AI directions), but who actually articulates very well what many mathematicians think and value, and why, without shying away from the hard questions we face as a profession. He’s a very good writer too.</p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50802424">https://news.ycombinator.com/item?id=50802424</a></p>
-<p>Points: 34</p>
-<p># Comments: 7</p>
+<p>Article URL: <a href="https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/">https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50803268">https://news.ycombinator.com/item?id=50803268</a></p>
+<p>Points: 130</p>
+<p># Comments: 61</p>
 
-🔗 **Read more:** [https://davidbessis.substack.com/p/beyond-the-theorem-economy](https://davidbessis.substack.com/p/beyond-the-theorem-economy)
+🔗 **Read more:** [https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/)
 
 ---
 
@@ -93,48 +91,48 @@ The BBC's technology editor Zoe Kleinman explains how the ban will work when enf
 **Category:** world
 
 **Description:**
-The girl will become only the second child to be awarded the UK's highest peacetime bravery award.
+The girl will become only the second child to be awarded the UK's highest civillian bravery award.
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ck7v2qy6d2l1o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ck7v2qy6d2l1o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. NASA reveals breathtaking first images from Roman Space Telescope
+### 7. Pakistani air strike kills three Afghan soldiers in Nimroz, official says
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-NASA has released the first images from its Roman Space Telescope, showing the Milky Way&#039;s heart and distant galaxies.
+The attack heightens Afghan-Pakistani border tensions, which have stayed strained since deadly February clashes.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope?traffic_source=rss](https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says?traffic_source=rss](https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says?traffic_source=rss)
 
 ---
 
-### 8. Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh
+### 8. Australia’s business conditions plummet amid recession fears, survey finds
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Iran&#039;s top diplomat calls for a deal that ensures &#039;real peace&#039; and warns the country is prepared to fight back hard.
+Conditions weakest since global financial crisis, excluding COVID-19 pandemic, National Australia Bank survey shows.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss](https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/8/australias-business-conditions-plummet-amid-recession-fears-survey-finds?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/8/australias-business-conditions-plummet-amid-recession-fears-survey-finds?traffic_source=rss)
 
 ---
 
-### 9. More than 100 states pledge to uphold rules of war at Jordan conference
+### 9. New York subway teens face murder over Chinese immigrant death
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Myanmar and Israel are not among the 133 signatories of a declaration on upholding the rules of war.
+New York’s Brooklyn District Attorney is charging a 17-year-old with murder in the fatal beating of chef ‘Jacky’.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/7/more-than-100-states-pledge-to-uphold-rules-of-war-at-jordan-conference?traffic_source=rss](https://www.aljazeera.com/news/2026/12/7/more-than-100-states-pledge-to-uphold-rules-of-war-at-jordan-conference?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/8/new-york-subway-teens-face-murder-over-chinese-immigrant-death?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/8/new-york-subway-teens-face-murder-over-chinese-immigrant-death?traffic_source=rss)
 
 ---
 

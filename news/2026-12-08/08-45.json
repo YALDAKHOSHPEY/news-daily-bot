@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-08T08:45:57+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "Al Jazeera",
+        "BBC",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+            "description": "<p>Article URL: <a href=\"https://zhoujingyu.com/nedo/\">https://zhoujingyu.com/nedo/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50803387\">https://news.ycombinator.com/item?id=50803387</a></p>\n<p>Points: 59</p>\n<p># Comments: 5</p>",
+            "url": "https://zhoujingyu.com/nedo/",
+            "published": "Tue, 08 Dec 2026 02:03:23 +0000",
+            "fetched": "2026-12-08T08:45:57+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows",
+            "description": "<p>Article URL: <a href=\"https://postbirdapp.com/\">https://postbirdapp.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50803342\">https://news.ycombinator.com/item?id=50803342</a></p>\n<p>Points: 31</p>\n<p># Comments: 5</p>",
+            "url": "https://postbirdapp.com/",
+            "published": "Tue, 08 Dec 2026 01:55:52 +0000",
+            "fetched": "2026-12-08T08:45:57+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+            "description": "<p>Article URL: <a href=\"https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/\">https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50803268\">https://news.ycombinator.com/item?id=50803268</a></p>\n<p>Points: 130</p>\n<p># Comments: 61</p>",
+            "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+            "published": "Tue, 08 Dec 2026 01:43:08 +0000",
+            "fetched": "2026-12-08T08:45:57+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "UK social media ban for under-16s to start on 26 May",
+            "description": "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.",
+            "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 07 Dec 2026 22:30:03 GMT",
+            "fetched": "2026-12-08T08:45:57+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Watch: What we know about UK's under-16s social media ban",
+            "description": "The BBC's technology editor Zoe Kleinman explains how the ban will work when enforced in May 2027.",
+            "url": "https://www.bbc.co.uk/news/videos/cmwy9v0927g7o?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 07 Dec 2026 22:27:46 GMT",
+            "fetched": "2026-12-08T08:45:57+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Girl awarded George Cross for heroism during Southport attack",
+            "description": "The girl will become only the second child to be awarded the UK's highest civillian bravery award.",
+            "url": "https://www.bbc.co.uk/news/articles/ck7v2qy6d2l1o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 08 Dec 2026 00:56:17 GMT",
+            "fetched": "2026-12-08T08:45:57+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Pakistani air strike kills three Afghan soldiers in Nimroz, official says",
+            "description": "The attack heightens Afghan-Pakistani border tensions, which have stayed strained since deadly February clashes.",
+            "url": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says?traffic_source=rss",
+            "published": "Tue, 08 Dec 2026 04:43:57 +0000",
+            "fetched": "2026-12-08T08:45:57+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Australia’s business conditions plummet amid recession fears, survey finds",
+            "description": "Conditions weakest since global financial crisis, excluding COVID-19 pandemic, National Australia Bank survey shows.",
+            "url": "https://www.aljazeera.com/economy/2026/12/8/australias-business-conditions-plummet-amid-recession-fears-survey-finds?traffic_source=rss",
+            "published": "Tue, 08 Dec 2026 04:32:37 +0000",
+            "fetched": "2026-12-08T08:45:57+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "New York subway teens face murder over Chinese immigrant death",
+            "description": "New York’s Brooklyn District Attorney is charging a 17-year-old with murder in the fatal beating of chef ‘Jacky’.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/new-york-subway-teens-face-murder-over-chinese-immigrant-death?traffic_source=rss",
+            "published": "Tue, 08 Dec 2026 04:08:12 +0000",
+            "fetched": "2026-12-08T08:45:57+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Xavier",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868",
+            "published": "2026-12-03T12:00:00Z",
+            "fetched": "2026-12-08T08:45:57+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Bertrand",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+            "published": "2026-12-03T06:00:00Z",
+            "fetched": "2026-12-08T08:45:57+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866",
+            "published": "2026-12-02T08:15:00Z",
+            "fetched": "2026-12-08T08:45:57+03:30"
+        }
+    ]
+}

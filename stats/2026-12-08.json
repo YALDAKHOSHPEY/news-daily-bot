@@ -10,7 +10,17 @@
                 "Hacker News",
                 "BBC"
             ]
+        },
+        {
+            "time": "08-45",
+            "news_count": 12,
+            "sources": [
+                "NASA",
+                "Al Jazeera",
+                "BBC",
+                "Hacker News"
+            ]
         }
     ],
-    "total_news": 12
+    "total_news": 24
 }
