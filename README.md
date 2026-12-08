@@ -1,64 +1,29 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-08 20:28:08
+**Last Update:** 2026-12-09 02:16:21
 
-**Total News:** 12
+**Total News:** 9
 
-**Sources:** Al Jazeera, BBC, NASA, Hacker News
+**Sources:** Al Jazeera, BBC, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. The Singularity
+### 1. World on borrowed time with AI safety, Microsoft warns
 
-**Source:** Hacker News
+**Source:** BBC
 
-**Category:** technology
+**Category:** world
 
 **Description:**
-<p>Article URL: <a href="https://www.math.columbia.edu/~woit/wordpress/?p=16037">https://www.math.columbia.edu/~woit/wordpress/?p=16037</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50810265">https://news.ycombinator.com/item?id=50810265</a></p>
-<p>Points: 13</p>
-<p># Comments: 2</p>
+Microsoft president Brad Smith says the world should not wait for "something truly catastrophic" before acting.
 
-🔗 **Read more:** [https://www.math.columbia.edu/~woit/wordpress/?p=16037](https://www.math.columbia.edu/~woit/wordpress/?p=16037)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 2. LibreOffice Breaks Download and Donation Records as Users Flee US-Based Tech
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://gadgeteer.co.za/libreoffice-breaks-download-and-donation-records-as-users-flee-us-based-tech-co-founder-says/">https://gadgeteer.co.za/libreoffice-breaks-download-and-donation-records-as-users-flee-us-based-tech-co-founder-says/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50810194">https://news.ycombinator.com/item?id=50810194</a></p>
-<p>Points: 29</p>
-<p># Comments: 6</p>
-
-🔗 **Read more:** [https://gadgeteer.co.za/libreoffice-breaks-download-and-donation-records-as-users-flee-us-based-tech-co-founder-says/](https://gadgeteer.co.za/libreoffice-breaks-download-and-donation-records-as-users-flee-us-based-tech-co-founder-says/)
-
----
-
-### 3. Plasma physics progress towards fusion energy
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria">https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50810109">https://news.ycombinator.com/item?id=50810109</a></p>
-<p>Points: 7</p>
-<p># Comments: 0</p>
-
-🔗 **Read more:** [https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria](https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria)
-
----
-
-### 4. I was 14. How could the man accused of raping me argue successfully I consented to sex?
+### 2. I was 14. How could the man accused of raping me argue successfully I consented to sex?
 
 **Source:** BBC
 
@@ -71,7 +36,7 @@ Sadie says the law failed her when a man in his 30s was allowed to argue she had
 
 ---
 
-### 5. Thousands involved in online drug rape networks, says National Crime Agency
+### 3. Thousands involved in online drug rape networks, says National Crime Agency
 
 **Source:** BBC
 
@@ -84,94 +49,81 @@ The operation has led to hundreds of global online networks being identified and
 
 ---
 
-### 6. Far right takes power in German state for first time since World War Two
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Germany's chancellor warns of a "profound turning-point" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. How much will Lebanon pay for Hezbollah’s gamble?
+### 4. Pro-Palestine activist smashes windows at factory supplying arms to Israel
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Iran wants leverage, Washington wants Hezbollah taken out, and both can afford to wait longer than Lebanon can.
+An activist from People Against Genocide used a hammer on a rope to smash the windows of the London factory.
 
-🔗 **Read more:** [https://www.aljazeera.com/opinions/2026/12/8/how-much-will-lebanon-pay-for-hezbollahs-gamble?traffic_source=rss](https://www.aljazeera.com/opinions/2026/12/8/how-much-will-lebanon-pay-for-hezbollahs-gamble?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/8/pro-palestine-activist-smashes-windows-at-factory-supplying-arms-to-israel?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/8/pro-palestine-activist-smashes-windows-at-factory-supplying-arms-to-israel?traffic_source=rss)
 
 ---
 
-### 8. Inside one family’s fight against the US’s third-country deportations
+### 5. Who’s the CEO allegedly working to divert Nvidia AI chips to China?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Eric Gonzalez Pena fled persecution in Cuba. Now, he fears for his safety after the US deported him to Central Africa.
+The indictment alleges that Megaspeed, a company formerly led by Alice Huang, helped divert Nvidia technology to China.
 
-🔗 **Read more:** [https://www.aljazeera.com/features/longform/2026/12/8/inside-one-familys-fight-against-the-uss-third-country-deportations?traffic_source=rss](https://www.aljazeera.com/features/longform/2026/12/8/inside-one-familys-fight-against-the-uss-third-country-deportations?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/8/whos-the-ceo-allegedly-working-to-divert-nvidia-ai-chips-to-china?traffic_source=rss](https://www.aljazeera.com/news/2026/12/8/whos-the-ceo-allegedly-working-to-divert-nvidia-ai-chips-to-china?traffic_source=rss)
 
 ---
 
-### 9. ‘Drowning in debt’: Two British sisters see little hope after university
+### 6. Beijing residents react to NYC subway killing of Chinese immigrant
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Many recent graduates leave university with high repayments and are struggling to find sustainable work.
+Residents in Beijing expressed concerns about discrimination in the US after a Chinese immigrant was beaten to death.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/8/drowning-in-debt-two-british-sisters-see-little-hope-after-university?traffic_source=rss](https://www.aljazeera.com/news/2026/12/8/drowning-in-debt-two-british-sisters-see-little-hope-after-university?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/8/beijing-residents-react-to-nyc-subway-killing-of-chinese-immigrant?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/8/beijing-residents-react-to-nyc-subway-killing-of-chinese-immigrant?traffic_source=rss)
 
 ---
 
-### 10. Iceberg A76C
+### 7. Tropical Cyclone 06B
 
 **Source:** NASA
 
 **Category:** nature
 
 **Description:**
-Natural event: Sea and Lake Ice
+Natural event: Severe Storms
 
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_5359](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_5359)
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26968](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26968)
 
 ---
 
-### 11. Iceberg A81
+### 8. Tropical Cyclone Xavier
 
 **Source:** NASA
 
 **Category:** nature
 
 **Description:**
-Natural event: Sea and Lake Ice
+Natural event: Severe Storms
 
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6320](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6320)
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868)
 
 ---
 
-### 12. Iceberg D33A
+### 9. Tropical Cyclone Bertrand
 
 **Source:** NASA
 
 **Category:** nature
 
 **Description:**
-Natural event: Sea and Lake Ice
+Natural event: Severe Storms
 
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6423](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6423)
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869)
 
 ---
 
