@@ -1,142 +1,142 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-09 10:49:08
+**Last Update:** 2026-12-09 20:37:04
 
 **Total News:** 12
 
-**Sources:** NASA, BBC, Al Jazeera, Hacker News
+**Sources:** BBC, Al Jazeera, NASA, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. The Intel 8087 chip: logarithm algorithms
+### 1. AI's water use is colossal – scientists are now revealing just how big
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html">http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50819142">https://news.ycombinator.com/item?id=50819142</a></p>
-<p>Points: 15</p>
-<p># Comments: 1</p>
+<p>Article URL: <a href="https://www.nature.com/articles/d41586-026-04017-8">https://www.nature.com/articles/d41586-026-04017-8</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50824941">https://news.ycombinator.com/item?id=50824941</a></p>
+<p>Points: 24</p>
+<p># Comments: 7</p>
 
-🔗 **Read more:** [http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html](http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html)
+🔗 **Read more:** [https://www.nature.com/articles/d41586-026-04017-8](https://www.nature.com/articles/d41586-026-04017-8)
 
 ---
 
-### 2. Our policy now prohibits using Claude to research ways to break cryptography
+### 2. Hetzner threatened to lock out BetterStack
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.anthropic.com/legal/aup">https://www.anthropic.com/legal/aup</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50819079">https://news.ycombinator.com/item?id=50819079</a></p>
-<p>Points: 7</p>
-<p># Comments: 2</p>
+<p>Article URL: <a href="https://betterstack.com/blog/hetzner-locks-our-servers/">https://betterstack.com/blog/hetzner-locks-our-servers/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50823972">https://news.ycombinator.com/item?id=50823972</a></p>
+<p>Points: 99</p>
+<p># Comments: 46</p>
 
-🔗 **Read more:** [https://www.anthropic.com/legal/aup](https://www.anthropic.com/legal/aup)
+🔗 **Read more:** [https://betterstack.com/blog/hetzner-locks-our-servers/](https://betterstack.com/blog/hetzner-locks-our-servers/)
 
 ---
 
-### 3. Kodak Revives Microfilm for Long-Term Records Preservation
+### 3. Theta. The first foundation model of neural networks
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/">https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50818663">https://news.ycombinator.com/item?id=50818663</a></p>
-<p>Points: 33</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://weightspacelabs.ai/theta/">https://weightspacelabs.ai/theta/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50823377">https://news.ycombinator.com/item?id=50823377</a></p>
+<p>Points: 167</p>
+<p># Comments: 78</p>
 
-🔗 **Read more:** [https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/](https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/)
+🔗 **Read more:** [https://weightspacelabs.ai/theta/](https://weightspacelabs.ai/theta/)
 
 ---
 
-### 4. Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine
+### 4. Councils warn adding BBC levy to council tax could see non-payment rise
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and relatives of the dead.
+The prime minister was asked about adding a charge to utility bills or streaming subscriptions, to replace the licence fee.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say
+### 5. Andrew Tate charged in UK with sexual activity with a child
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.
+Prosecutors say there is sufficient evidence to bring charges against the former kickboxer who is in custody in the US.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6jeqpj7zvwjo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6jeqpj7zvwjo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Anthropic restricts new AI models over hacking fears as cyber-security warnings grow
+### 6. National Insurance numbers stolen in Hargreaves Lansdown cyber attack
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.
+Other personal information including names and dates of birth have been compromised in the incident.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Hezbollah calls for nationwide strike as Lebanon protests escalate
+### 7. The 1980s in the Arab World: Politics, Economy and Society
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Hezbollah is calling for a general shutdown and mass demonstrations starting at 07:00 GMT on December 9.
+A pivotal decade in the Arab world: war, new Islamic movements and social change.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/9/hezbollah-calls-for-nationwide-strike-as-lebanon-protests-escalate-3?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/9/hezbollah-calls-for-nationwide-strike-as-lebanon-protests-escalate-3?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/al-jazeera-world/2026/12/9/the-1980s-in-the-arab-world-politics-economy-and-society?traffic_source=rss](https://www.aljazeera.com/video/al-jazeera-world/2026/12/9/the-1980s-in-the-arab-world-politics-economy-and-society?traffic_source=rss)
 
 ---
 
-### 8. Spanish commentator apologises after racist remarks allegation about Gukesh
+### 8. Arsenal vs Real Madrid LIVE: UEFA Champions League
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Chess.com’s Spanish commentator accused of racism after using an exaggerated Indian accent while making remarks.
+Follow updates with live build-up and team news coverage from our text commentary stream as Kylian Mbappe headlines.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/9/chesscom-spanish-commentator-racist-remark-gukesh-dommaraju-india-world-championship?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/9/chesscom-spanish-commentator-racist-remark-gukesh-dommaraju-india-world-championship?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/liveblog/2026/12/9/arsenal-vs-real-madrid-live-uefa-champions-league?traffic_source=rss](https://www.aljazeera.com/sports/liveblog/2026/12/9/arsenal-vs-real-madrid-live-uefa-champions-league?traffic_source=rss)
 
 ---
 
-### 9. South Korea’s governing party files motion to impeach chief justice
+### 9. UN rights chief renews call for tighter AI regulation
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Democratic Party has accused Supreme Court Chief Justice Jo Hee-de of constitutional violations.
+The United Nations human rights chief Volker Turk has urged tighter regulation on the use of artificial intelligence.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/9/south-koreas-governing-party-files-motion-to-impeach-chief-justice?traffic_source=rss](https://www.aljazeera.com/news/2026/12/9/south-koreas-governing-party-files-motion-to-impeach-chief-justice?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/9/un-rights-chief-renews-call-for-tighter-ai-regulation?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/9/un-rights-chief-renews-call-for-tighter-ai-regulation?traffic_source=rss)
 
 ---
 
-### 10. Tropical Cyclone 06B
+### 10. Tropical Cyclone Kaani
 
 **Source:** NASA
 

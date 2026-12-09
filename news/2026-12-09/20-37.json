@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-09T20:37:04+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "BBC",
+        "Al Jazeera",
+        "NASA",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "AI's water use is colossal – scientists are now revealing just how big",
+            "description": "<p>Article URL: <a href=\"https://www.nature.com/articles/d41586-026-04017-8\">https://www.nature.com/articles/d41586-026-04017-8</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50824941\">https://news.ycombinator.com/item?id=50824941</a></p>\n<p>Points: 24</p>\n<p># Comments: 7</p>",
+            "url": "https://www.nature.com/articles/d41586-026-04017-8",
+            "published": "Wed, 09 Dec 2026 16:43:20 +0000",
+            "fetched": "2026-12-09T20:37:04+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Hetzner threatened to lock out BetterStack",
+            "description": "<p>Article URL: <a href=\"https://betterstack.com/blog/hetzner-locks-our-servers/\">https://betterstack.com/blog/hetzner-locks-our-servers/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50823972\">https://news.ycombinator.com/item?id=50823972</a></p>\n<p>Points: 99</p>\n<p># Comments: 46</p>",
+            "url": "https://betterstack.com/blog/hetzner-locks-our-servers/",
+            "published": "Wed, 09 Dec 2026 15:41:11 +0000",
+            "fetched": "2026-12-09T20:37:04+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Theta. The first foundation model of neural networks",
+            "description": "<p>Article URL: <a href=\"https://weightspacelabs.ai/theta/\">https://weightspacelabs.ai/theta/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50823377\">https://news.ycombinator.com/item?id=50823377</a></p>\n<p>Points: 167</p>\n<p># Comments: 78</p>",
+            "url": "https://weightspacelabs.ai/theta/",
+            "published": "Wed, 09 Dec 2026 14:59:58 +0000",
+            "fetched": "2026-12-09T20:37:04+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Councils warn adding BBC levy to council tax could see non-payment rise",
+            "description": "The prime minister was asked about adding a charge to utility bills or streaming subscriptions, to replace the licence fee.",
+            "url": "https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 09 Dec 2026 16:21:59 GMT",
+            "fetched": "2026-12-09T20:37:04+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Andrew Tate charged in UK with sexual activity with a child",
+            "description": "Prosecutors say there is sufficient evidence to bring charges against the former kickboxer who is in custody in the US.",
+            "url": "https://www.bbc.co.uk/news/articles/c6jeqpj7zvwjo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 09 Dec 2026 16:14:42 GMT",
+            "fetched": "2026-12-09T20:37:04+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "National Insurance numbers stolen in Hargreaves Lansdown cyber attack",
+            "description": "Other personal information including names and dates of birth have been compromised in the incident.",
+            "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 09 Dec 2026 16:59:42 GMT",
+            "fetched": "2026-12-09T20:37:04+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "The 1980s in the Arab World: Politics, Economy and Society",
+            "description": "A pivotal decade in the Arab world: war, new Islamic movements and social change.",
+            "url": "https://www.aljazeera.com/video/al-jazeera-world/2026/12/9/the-1980s-in-the-arab-world-politics-economy-and-society?traffic_source=rss",
+            "published": "Wed, 09 Dec 2026 17:00:00 +0000",
+            "fetched": "2026-12-09T20:37:04+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Arsenal vs Real Madrid LIVE: UEFA Champions League",
+            "description": "Follow updates with live build-up and team news coverage from our text commentary stream as Kylian Mbappe headlines.",
+            "url": "https://www.aljazeera.com/sports/liveblog/2026/12/9/arsenal-vs-real-madrid-live-uefa-champions-league?traffic_source=rss",
+            "published": "Wed, 09 Dec 2026 16:59:56 +0000",
+            "fetched": "2026-12-09T20:37:04+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "UN rights chief renews call for tighter AI regulation",
+            "description": "The United Nations human rights chief Volker Turk has urged tighter regulation on the use of artificial intelligence.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/un-rights-chief-renews-call-for-tighter-ai-regulation?traffic_source=rss",
+            "published": "Wed, 09 Dec 2026 16:59:44 +0000",
+            "fetched": "2026-12-09T20:37:04+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Kaani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26968",
+            "published": "2026-12-08T06:00:00Z",
+            "fetched": "2026-12-09T20:37:04+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Xavier",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868",
+            "published": "2026-12-03T12:00:00Z",
+            "fetched": "2026-12-09T20:37:04+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Bertrand",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+            "published": "2026-12-03T06:00:00Z",
+            "fetched": "2026-12-09T20:37:04+03:30"
+        }
+    ]
+}
