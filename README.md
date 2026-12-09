@@ -1,77 +1,42 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-09 20:37:04
+**Last Update:** 2026-12-10 02:24:55
 
-**Total News:** 12
+**Total News:** 9
 
-**Sources:** BBC, Al Jazeera, NASA, Hacker News
+**Sources:** NASA, Al Jazeera, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. AI's water use is colossal – scientists are now revealing just how big
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.nature.com/articles/d41586-026-04017-8">https://www.nature.com/articles/d41586-026-04017-8</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50824941">https://news.ycombinator.com/item?id=50824941</a></p>
-<p>Points: 24</p>
-<p># Comments: 7</p>
-
-🔗 **Read more:** [https://www.nature.com/articles/d41586-026-04017-8](https://www.nature.com/articles/d41586-026-04017-8)
-
----
-
-### 2. Hetzner threatened to lock out BetterStack
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://betterstack.com/blog/hetzner-locks-our-servers/">https://betterstack.com/blog/hetzner-locks-our-servers/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50823972">https://news.ycombinator.com/item?id=50823972</a></p>
-<p>Points: 99</p>
-<p># Comments: 46</p>
-
-🔗 **Read more:** [https://betterstack.com/blog/hetzner-locks-our-servers/](https://betterstack.com/blog/hetzner-locks-our-servers/)
-
----
-
-### 3. Theta. The first foundation model of neural networks
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://weightspacelabs.ai/theta/">https://weightspacelabs.ai/theta/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50823377">https://news.ycombinator.com/item?id=50823377</a></p>
-<p>Points: 167</p>
-<p># Comments: 78</p>
-
-🔗 **Read more:** [https://weightspacelabs.ai/theta/](https://weightspacelabs.ai/theta/)
-
----
-
-### 4. Councils warn adding BBC levy to council tax could see non-payment rise
+### 1. Authorities warn adding BBC levy to council tax could see non-payment rise
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The prime minister was asked about adding a charge to utility bills or streaming subscriptions, to replace the licence fee.
+Andy Burnham says during Prime Minister's Questions he was open to various options to fund the BBC, including adding a fixed charge to household bills or council tax.
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Andrew Tate charged in UK with sexual activity with a child
+### 2. Inside the BBC funding crisis: Could it still clinch the deal it wants?
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+The last week has marked a real existential threat for the BBC, writes Katie Razzall, but some insiders hope it could still pull off a coup.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqj3kpkxyp08o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqj3kpkxyp08o?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 3. Andrew Tate charged in UK with sexual activity with a child
 
 **Source:** BBC
 
@@ -84,59 +49,46 @@ Prosecutors say there is sufficient evidence to bring charges against the former
 
 ---
 
-### 6. National Insurance numbers stolen in Hargreaves Lansdown cyber attack
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Other personal information including names and dates of birth have been compromised in the incident.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. The 1980s in the Arab World: Politics, Economy and Society
+### 4. One killed in drone attack that Colombian president says targeted him
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A pivotal decade in the Arab world: war, new Islamic movements and social change.
+Abelardo de la Espriella claimed that a drone intended for his helicopter crashed, leaving a woman dead.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/al-jazeera-world/2026/12/9/the-1980s-in-the-arab-world-politics-economy-and-society?traffic_source=rss](https://www.aljazeera.com/video/al-jazeera-world/2026/12/9/the-1980s-in-the-arab-world-politics-economy-and-society?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss](https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss)
 
 ---
 
-### 8. Arsenal vs Real Madrid LIVE: UEFA Champions League
+### 5. France deports pro-Palestine Swedish academic
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Follow updates with live build-up and team news coverage from our text commentary stream as Kylian Mbappe headlines.
+Swedish academic and pro-Palestine activist Andreas Malm was deported from France ahead of a planned seminar.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/liveblog/2026/12/9/arsenal-vs-real-madrid-live-uefa-champions-league?traffic_source=rss](https://www.aljazeera.com/sports/liveblog/2026/12/9/arsenal-vs-real-madrid-live-uefa-champions-league?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/9/france-deports-pro-palestine-swedish-academic?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/9/france-deports-pro-palestine-swedish-academic?traffic_source=rss)
 
 ---
 
-### 9. UN rights chief renews call for tighter AI regulation
+### 6. Princess Diana’s ‘revenge dress’ sells for $7.2m, setting a world record
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The United Nations human rights chief Volker Turk has urged tighter regulation on the use of artificial intelligence.
+Princess Diana&#039;s black silk &#039;revenge dress&#039; has sold at auction for just under $7.2m, including fees.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/9/un-rights-chief-renews-call-for-tighter-ai-regulation?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/9/un-rights-chief-renews-call-for-tighter-ai-regulation?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/9/princess-dianas-revenge-dress-sells-for-7-2m-setting-a-world-record?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/9/princess-dianas-revenge-dress-sells-for-7-2m-setting-a-world-record?traffic_source=rss)
 
 ---
 
-### 10. Tropical Cyclone Kaani
+### 7. Tropical Cyclone Kaani
 
 **Source:** NASA
 
@@ -149,7 +101,7 @@ Natural event: Severe Storms
 
 ---
 
-### 11. Tropical Cyclone Xavier
+### 8. Tropical Cyclone Xavier
 
 **Source:** NASA
 
@@ -162,7 +114,7 @@ Natural event: Severe Storms
 
 ---
 
-### 12. Tropical Cyclone Bertrand
+### 9. Tropical Cyclone Bertrand
 
 **Source:** NASA
 

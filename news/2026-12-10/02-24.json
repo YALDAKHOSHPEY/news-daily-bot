@@ -1,0 +1,93 @@
+{
+    "update_time": "2026-12-10T02:24:55+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 9,
+    "sources_used": [
+        "NASA",
+        "Al Jazeera",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Authorities warn adding BBC levy to council tax could see non-payment rise",
+            "description": "Andy Burnham says during Prime Minister's Questions he was open to various options to fund the BBC, including adding a fixed charge to household bills or council tax.",
+            "url": "https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 09 Dec 2026 22:27:25 GMT",
+            "fetched": "2026-12-10T02:24:55+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Inside the BBC funding crisis: Could it still clinch the deal it wants?",
+            "description": "The last week has marked a real existential threat for the BBC, writes Katie Razzall, but some insiders hope it could still pull off a coup.",
+            "url": "https://www.bbc.co.uk/news/articles/cqj3kpkxyp08o?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 09 Dec 2026 21:52:36 GMT",
+            "fetched": "2026-12-10T02:24:55+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Andrew Tate charged in UK with sexual activity with a child",
+            "description": "Prosecutors say there is sufficient evidence to bring charges against the former kickboxer who is in custody in the US.",
+            "url": "https://www.bbc.co.uk/news/articles/c6jeqpj7zvwjo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 09 Dec 2026 17:20:29 GMT",
+            "fetched": "2026-12-10T02:24:55+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "One killed in drone attack that Colombian president says targeted him",
+            "description": "Abelardo de la Espriella claimed that a drone intended for his helicopter crashed, leaving a woman dead.",
+            "url": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss",
+            "published": "Wed, 09 Dec 2026 22:26:58 +0000",
+            "fetched": "2026-12-10T02:24:55+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "France deports pro-Palestine Swedish academic",
+            "description": "Swedish academic and pro-Palestine activist Andreas Malm was deported from France ahead of a planned seminar.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/france-deports-pro-palestine-swedish-academic?traffic_source=rss",
+            "published": "Wed, 09 Dec 2026 22:24:55 +0000",
+            "fetched": "2026-12-10T02:24:55+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Princess Diana’s ‘revenge dress’ sells for $7.2m, setting a world record",
+            "description": "Princess Diana&#039;s black silk &#039;revenge dress&#039; has sold at auction for just under $7.2m, including fees.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/princess-dianas-revenge-dress-sells-for-7-2m-setting-a-world-record?traffic_source=rss",
+            "published": "Wed, 09 Dec 2026 22:18:06 +0000",
+            "fetched": "2026-12-10T02:24:55+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Kaani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26968",
+            "published": "2026-12-08T06:00:00Z",
+            "fetched": "2026-12-10T02:24:55+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Xavier",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868",
+            "published": "2026-12-03T12:00:00Z",
+            "fetched": "2026-12-10T02:24:55+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Bertrand",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+            "published": "2026-12-03T06:00:00Z",
+            "fetched": "2026-12-10T02:24:55+03:30"
+        }
+    ]
+}
