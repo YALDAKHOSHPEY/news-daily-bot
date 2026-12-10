@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-10T10:31:18+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "BBC",
+        "Al Jazeera",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Show HN: Ultra-wideband pt. 1 – how it works",
+            "description": "<p>an introduction to magical technology known as ultra-wideband(uwb).</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50833907\">https://news.ycombinator.com/item?id=50833907</a></p>\n<p>Points: 12</p>\n<p># Comments: 4</p>",
+            "url": "https://awill.co/uwb-pt1",
+            "published": "Thu, 10 Dec 2026 05:26:16 +0000",
+            "fetched": "2026-12-10T10:31:18+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Run iOS 27 as an App on Android",
+            "description": "<p>Article URL: <a href=\"https://github.com/tiann/iDroid\">https://github.com/tiann/iDroid</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50833569\">https://news.ycombinator.com/item?id=50833569</a></p>\n<p>Points: 81</p>\n<p># Comments: 21</p>",
+            "url": "https://github.com/tiann/iDroid",
+            "published": "Thu, 10 Dec 2026 04:39:10 +0000",
+            "fetched": "2026-12-10T10:31:18+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "US draft law that could restrict publication of open weights AI models [pdf]",
+            "description": "<p>Article URL: <a href=\"https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf\">https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50833479\">https://news.ycombinator.com/item?id=50833479</a></p>\n<p>Points: 180</p>\n<p># Comments: 110</p>",
+            "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+            "published": "Thu, 10 Dec 2026 04:24:35 +0000",
+            "fetched": "2026-12-10T10:31:18+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Next year 'virtually certain' to be world's hottest on record, says Met Office",
+            "description": "The warming effect of El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to unprecedented levels in 2027.",
+            "url": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 10 Dec 2026 00:31:09 GMT",
+            "fetched": "2026-12-10T10:31:18+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Why this super El Niño is raising new questions about our changing climate",
+            "description": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
+            "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 10 Dec 2026 00:27:23 GMT",
+            "fetched": "2026-12-10T10:31:18+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Every pregnant woman in England to have named midwife in maternity overhaul",
+            "description": "After a series of scandals, a £70m investment in maternity care has been announced but campaigners say nothing in the proposals will make maternity care safer.",
+            "url": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 10 Dec 2026 06:58:20 GMT",
+            "fetched": "2026-12-10T10:31:18+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "‘Lives are like hell’: Gaza’s children forced to grow up before their time",
+            "description": "Children in Gaza shoulder adult responsibilities amid loss, displacement, and trauma.",
+            "url": "https://www.aljazeera.com/news/2026/12/10/lives-are-like-hell-gazas-children-forced-to-grow-up-before-their-time?traffic_source=rss",
+            "published": "Thu, 10 Dec 2026 06:39:53 +0000",
+            "fetched": "2026-12-10T10:31:18+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Bangladesh’s BNP is fighting the old regime with a self-inflicted handicap",
+            "description": "By resisting voter-approved reforms, the BNP is undermining the gains of the July revolution.",
+            "url": "https://www.aljazeera.com/opinions/2026/12/10/bangladeshs-bnp-is-fighting-the-old-regime-with-a-self-inflicted-handicap?traffic_source=rss",
+            "published": "Thu, 10 Dec 2026 06:28:00 +0000",
+            "fetched": "2026-12-10T10:31:18+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Tyson Fury wins coin toss during face-off with Anthony Joshua",
+            "description": "Joshua will walk first at Cardiff&#039;s Principality Stadium and then wait for &#039;Gypsy King&#039; Fury on Saturday at 01:00 GMT.",
+            "url": "https://www.aljazeera.com/sports/2026/12/10/tyson-fury-wins-coin-toss-during-face-off-with-anthony-joshua?traffic_source=rss",
+            "published": "Thu, 10 Dec 2026 06:20:05 +0000",
+            "fetched": "2026-12-10T10:31:18+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Kaani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26968",
+            "published": "2026-12-08T06:00:00Z",
+            "fetched": "2026-12-10T10:31:18+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Bertrand",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+            "published": "2026-12-03T06:00:00Z",
+            "fetched": "2026-12-10T10:31:18+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866",
+            "published": "2026-12-02T08:15:00Z",
+            "fetched": "2026-12-10T10:31:18+03:30"
+        }
+    ]
+}
