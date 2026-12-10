@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-10T14:27:08+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "Hacker News",
+        "BBC",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+            "description": "<p>Article URL: <a href=\"https://blog.cloudflare.com/1111-withdrawal-from-belgium/\">https://blog.cloudflare.com/1111-withdrawal-from-belgium/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50836021\">https://news.ycombinator.com/item?id=50836021</a></p>\n<p>Points: 121</p>\n<p># Comments: 34</p>",
+            "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+            "published": "Thu, 10 Dec 2026 10:10:33 +0000",
+            "fetched": "2026-12-10T14:27:08+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Why Postgres synchronous replication doesn't have to cost 3x",
+            "description": "<p>Article URL: <a href=\"https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x\">https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50835970\">https://news.ycombinator.com/item?id=50835970</a></p>\n<p>Points: 7</p>\n<p># Comments: 1</p>",
+            "url": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x",
+            "published": "Thu, 10 Dec 2026 10:04:07 +0000",
+            "fetched": "2026-12-10T14:27:08+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Apple tests locking iPhone apps over missed device payments",
+            "description": "<p>Article URL: <a href=\"https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/\">https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50835942\">https://news.ycombinator.com/item?id=50835942</a></p>\n<p>Points: 14</p>\n<p># Comments: 16</p>",
+            "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
+            "published": "Thu, 10 Dec 2026 10:00:28 +0000",
+            "fetched": "2026-12-10T14:27:08+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Every pregnant woman in England to have named midwifery team in maternity overhaul",
+            "description": "The £70m investment in maternity care follows a series of scandals that led to hundreds of families suffering avoidable deaths and injuries.",
+            "url": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 10 Dec 2026 10:28:52 GMT",
+            "fetched": "2026-12-10T14:27:08+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+            "description": "Gadi Eisenkot only needs a simple majority in the confidence vote on Thursday to oust Israel's longest-serving prime minister.",
+            "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 10 Dec 2026 05:49:20 GMT",
+            "fetched": "2026-12-10T14:27:08+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Apprentice star made 'millions' selling unproven treatment for illness and disease",
+            "description": "Experts reject Jessica Cunningham's claim that Belief Coding is \"science backed\".",
+            "url": "https://www.bbc.co.uk/news/articles/c39m1gwwdlgo?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 10 Dec 2026 00:54:07 GMT",
+            "fetched": "2026-12-10T14:27:08+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "UK social media ban: child protection or surveillance?",
+            "description": "UK social media ban: child protection or surveillance?",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/uk-social-media-ban-child-protection-or-surveillance?traffic_source=rss",
+            "published": "Thu, 10 Dec 2026 10:12:26 +0000",
+            "fetched": "2026-12-10T14:27:08+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Pakistani singers behind hit ‘Alfaaz’ speak to Al Jazeera",
+            "description": "Singers behind viral hit ‘Alfaaz’ talk to Al Jazeera about its popularity across India and Pakistan.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/pakistani-singers-behind-hit-alfaaz-speak-to-al-jazeera?traffic_source=rss",
+            "published": "Thu, 10 Dec 2026 10:07:26 +0000",
+            "fetched": "2026-12-10T14:27:08+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Russia strikes another mall in Ukraine",
+            "description": "Russia strikes another mall in Ukraine",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/russia-strikes-another-mall-in-ukraine?traffic_source=rss",
+            "published": "Thu, 10 Dec 2026 10:03:45 +0000",
+            "fetched": "2026-12-10T14:27:08+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Kaani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26968",
+            "published": "2026-12-08T06:00:00Z",
+            "fetched": "2026-12-10T14:27:08+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Bertrand",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+            "published": "2026-12-03T06:00:00Z",
+            "fetched": "2026-12-10T14:27:08+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866",
+            "published": "2026-12-02T08:15:00Z",
+            "fetched": "2026-12-10T14:27:08+03:30"
+        }
+    ]
+}
