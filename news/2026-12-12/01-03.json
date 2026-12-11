@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-12T01:03:27+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "BBC",
+        "NASA",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "IBM banning communications about HashiCorp incident",
+            "description": "<p>Article URL: <a href=\"https://twitter.com/GergelyOrosz/status/2131474363119800642\">https://twitter.com/GergelyOrosz/status/2131474363119800642</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50858627\">https://news.ycombinator.com/item?id=50858627</a></p>\n<p>Points: 86</p>\n<p># Comments: 23</p>",
+            "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
+            "published": "Fri, 11 Dec 2026 20:17:24 +0000",
+            "fetched": "2026-12-12T01:03:27+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Designing fault-tolerant industrial networks: Lessons learned the hard way",
+            "description": "<p>Article URL: <a href=\"https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn\">https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50858350\">https://news.ycombinator.com/item?id=50858350</a></p>\n<p>Points: 20</p>\n<p># Comments: 1</p>",
+            "url": "https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn",
+            "published": "Fri, 11 Dec 2026 19:56:12 +0000",
+            "fetched": "2026-12-12T01:03:27+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "GPT-6.3 Astra",
+            "description": "<p><a href=\"https://x.com/ArtificialAnlys/status/2131467792155312418\" rel=\"nofollow\">https://x.com/ArtificialAnlys/status/2131467792155312418</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50857431\">https://news.ycombinator.com/item?id=50857431</a></p>\n<p>Points: 695</p>\n<p># Comments: 385</p>",
+            "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+            "published": "Fri, 11 Dec 2026 18:57:48 +0000",
+            "fetched": "2026-12-12T01:03:27+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+            "description": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
+            "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 11 Dec 2026 21:09:39 GMT",
+            "fetched": "2026-12-12T01:03:27+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+            "description": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.",
+            "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 11 Dec 2026 16:43:48 GMT",
+            "fetched": "2026-12-12T01:03:27+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+            "description": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
+            "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 11 Dec 2026 20:56:01 GMT",
+            "fetched": "2026-12-12T01:03:27+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Why India’s Modi visit to Canada is dividing the diaspora",
+            "description": "As India&#039;s prime minister arrives in Canada, some communities have embraced his visit while others have objected.",
+            "url": "https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora?traffic_source=rss",
+            "published": "Fri, 11 Dec 2026 20:58:33 +0000",
+            "fetched": "2026-12-12T01:03:27+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Netflix wins US broadcasting rights for men’s World Cup as Fox loses deal",
+            "description": "Netflix is paying| FIFA between $3.5-$4bn for the World Cup broadcast rights, according to sources cited by US media.",
+            "url": "https://www.aljazeera.com/sports/2026/12/11/netflix-wins-us-broadcasting-rights-for-world-cup-as-fox-loses-deal?traffic_source=rss",
+            "published": "Fri, 11 Dec 2026 20:36:31 +0000",
+            "fetched": "2026-12-12T01:03:27+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Police responding to shooting at Milwaukee Islamic centre in US",
+            "description": "Associated press reports two dead in attack at Islamic Dawa Center in Wisconsin.",
+            "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
+            "published": "Fri, 11 Dec 2026 20:32:00 +0000",
+            "fetched": "2026-12-12T01:03:27+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27005",
+            "published": "2026-12-08T12:38:00Z",
+            "fetched": "2026-12-12T01:03:27+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Kaani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26968",
+            "published": "2026-12-08T06:00:00Z",
+            "fetched": "2026-12-12T01:03:27+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Karangtang Volcano, Indonesia",
+            "description": "Natural event: Volcanoes",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27010",
+            "published": "2026-12-08T00:00:00Z",
+            "fetched": "2026-12-12T01:03:27+03:30"
+        }
+    ]
+}
