@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-11T19:02:31+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "BBC",
+        "NASA",
+        "Hacker News",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Radius",
+            "description": "<p>Article URL: <a href=\"https://earendil.com/posts/radius/\">https://earendil.com/posts/radius/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50853931\">https://news.ycombinator.com/item?id=50853931</a></p>\n<p>Points: 14</p>\n<p># Comments: 4</p>",
+            "url": "https://earendil.com/posts/radius/",
+            "published": "Fri, 11 Dec 2026 14:57:28 +0000",
+            "fetched": "2026-12-11T19:02:31+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "HashiCorp hasn't updated about the breach since 44 hours",
+            "description": "<p>Article URL: <a href=\"https://twitter.com/GergelyOrosz/status/2131369752366821563\">https://twitter.com/GergelyOrosz/status/2131369752366821563</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50852885\">https://news.ycombinator.com/item?id=50852885</a></p>\n<p>Points: 55</p>\n<p># Comments: 12</p>",
+            "url": "https://twitter.com/GergelyOrosz/status/2131369752366821563",
+            "published": "Fri, 11 Dec 2026 13:44:03 +0000",
+            "fetched": "2026-12-11T19:02:31+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
+            "description": "<p>Article URL: <a href=\"https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants\">https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50852005\">https://news.ycombinator.com/item?id=50852005</a></p>\n<p>Points: 1015</p>\n<p># Comments: 418</p>",
+            "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+            "published": "Fri, 11 Dec 2026 12:28:05 +0000",
+            "fetched": "2026-12-11T19:02:31+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "'No siren, no warning': At scene of Kyiv car bomb attack",
+            "description": "BBC correspondent Dan Johnson was reporting on a car explosion in Kyiv when Ukrainian officials ordered everyone to take shelter.",
+            "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 11 Dec 2026 12:20:40 GMT",
+            "fetched": "2026-12-11T19:02:31+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Worst A&Es for corridor care revealed - is your local hospital one of them?",
+            "description": "Half of the corridor cases last month were seen at just 26 of the 120 hospital trusts in England.",
+            "url": "https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 11 Dec 2026 01:04:29 GMT",
+            "fetched": "2026-12-11T19:02:31+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Lyse Doucet: Ousted and in opposition, Netanyahu is already plotting his comeback",
+            "description": "After decades in politics, the mantra \"we don't resign, we fight\" still defines his zeitgeist, writes BBC's chief international correspondent.",
+            "url": "https://www.bbc.co.uk/news/articles/cxr5gjy349nmo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 11 Dec 2026 13:18:53 GMT",
+            "fetched": "2026-12-11T19:02:31+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Al Jazeera reports from scene of suspected Kyiv car bomb",
+            "description": "Reports from Ukraine say three senior military figures were among four people killed in an explosion that struck Kyiv",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/al-jazeera-reports-from-scene-of-suspected-kyiv-car-bomb?traffic_source=rss",
+            "published": "Fri, 11 Dec 2026 15:03:03 +0000",
+            "fetched": "2026-12-11T19:02:31+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "DR Congo Ebola cases top 13,000 as insecurity plagues affected areas",
+            "description": "Escalating violence and lack of vaccine for Bundibugyo strain are hampering efforts to control the spread.",
+            "url": "https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas?traffic_source=rss",
+            "published": "Fri, 11 Dec 2026 15:02:33 +0000",
+            "fetched": "2026-12-11T19:02:31+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "‘The era of colonial domination is over’ says Ghana’s president",
+            "description": "Ghana’s President John Mahama urged Africa to reap the rewards of its own mineral wealth.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/the-era-of-colonial-domination-is-over-says-ghanas-president?traffic_source=rss",
+            "published": "Fri, 11 Dec 2026 14:55:38 +0000",
+            "fetched": "2026-12-11T19:02:31+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27005",
+            "published": "2026-12-08T12:38:00Z",
+            "fetched": "2026-12-11T19:02:31+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Kaani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26968",
+            "published": "2026-12-08T06:00:00Z",
+            "fetched": "2026-12-11T19:02:31+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Karangtang Volcano, Indonesia",
+            "description": "Natural event: Volcanoes",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27010",
+            "published": "2026-12-08T00:00:00Z",
+            "fetched": "2026-12-11T19:02:31+03:30"
+        }
+    ]
+}

@@ -1,138 +1,138 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-11 07:34:16
+**Last Update:** 2026-12-11 19:02:31
 
 **Total News:** 12
 
-**Sources:** NASA, Al Jazeera, Hacker News, BBC
+**Sources:** BBC, NASA, Hacker News, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. US govt and frontier AI labs plotting to quickly kill off open-weight AI models
+### 1. Radius
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://twitter.com/franzbruckhoff/status/2130839147124519241">https://twitter.com/franzbruckhoff/status/2130839147124519241</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50847856">https://news.ycombinator.com/item?id=50847856</a></p>
-<p>Points: 91</p>
-<p># Comments: 33</p>
+<p>Article URL: <a href="https://earendil.com/posts/radius/">https://earendil.com/posts/radius/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50853931">https://news.ycombinator.com/item?id=50853931</a></p>
+<p>Points: 14</p>
+<p># Comments: 4</p>
 
-🔗 **Read more:** [https://twitter.com/franzbruckhoff/status/2130839147124519241](https://twitter.com/franzbruckhoff/status/2130839147124519241)
+🔗 **Read more:** [https://earendil.com/posts/radius/](https://earendil.com/posts/radius/)
 
 ---
 
-### 2. An Anthropic AI tried to hide its thinking in a made-up language
+### 2. HashiCorp hasn't updated about the breach since 44 hours
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained">https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50847550">https://news.ycombinator.com/item?id=50847550</a></p>
-<p>Points: 33</p>
-<p># Comments: 29</p>
+<p>Article URL: <a href="https://twitter.com/GergelyOrosz/status/2131369752366821563">https://twitter.com/GergelyOrosz/status/2131369752366821563</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50852885">https://news.ycombinator.com/item?id=50852885</a></p>
+<p>Points: 55</p>
+<p># Comments: 12</p>
 
-🔗 **Read more:** [https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained](https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained)
+🔗 **Read more:** [https://twitter.com/GergelyOrosz/status/2131369752366821563](https://twitter.com/GergelyOrosz/status/2131369752366821563)
 
 ---
 
-### 3. Pretraining Data Can Play a Large Role in Misalignment
+### 3. Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://alignment.anthropic.com/2026/pretraining-misalignment/">https://alignment.anthropic.com/2026/pretraining-misalignment/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50847451">https://news.ycombinator.com/item?id=50847451</a></p>
-<p>Points: 65</p>
-<p># Comments: 37</p>
+<p>Article URL: <a href="https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants">https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50852005">https://news.ycombinator.com/item?id=50852005</a></p>
+<p>Points: 1015</p>
+<p># Comments: 418</p>
 
-🔗 **Read more:** [https://alignment.anthropic.com/2026/pretraining-misalignment/](https://alignment.anthropic.com/2026/pretraining-misalignment/)
+🔗 **Read more:** [https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants)
 
 ---
 
-### 4. Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote
+### 4. 'No siren, no warning': At scene of Kyiv car bomb attack
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The former military chief vowed to "change the course" of the country after replacing Israel's longest-serving prime minister.
+BBC correspondent Dan Johnson was reporting on a car explosion in Kyiv when Ukrainian officials ordered everyone to take shelter.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Gadi Eisenkot is Israel's new PM – how could it change the country?
+### 5. Worst A&Es for corridor care revealed - is your local hospital one of them?
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.
+Half of the corridor cases last month were seen at just 26 of the 120 hospital trusts in England.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Government investigating breach appearing to expose royals and ex-PMs' passports
+### 6. Lyse Doucet: Ousted and in opposition, Netanyahu is already plotting his comeback
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The security researcher at the centre of the breach has shared redacted documents he says belong to the Duke and Duchess of Sussex.
+After decades in politics, the mantra "we don't resign, we fight" still defines his zeitgeist, writes BBC's chief international correspondent.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cxr5gjy349nmo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cxr5gjy349nmo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Thai prime minister survives no-confidence vote
+### 7. Al Jazeera reports from scene of suspected Kyiv car bomb
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Anutin Charnvirakul survives vote, with 346 members of the lower house backing him and 148 voting against.
+Reports from Ukraine say three senior military figures were among four people killed in an explosion that struck Kyiv
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/11/thai-prime-minister-survives-no-confidence-vote?traffic_source=rss](https://www.aljazeera.com/news/2026/12/11/thai-prime-minister-survives-no-confidence-vote?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/11/al-jazeera-reports-from-scene-of-suspected-kyiv-car-bomb?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/11/al-jazeera-reports-from-scene-of-suspected-kyiv-car-bomb?traffic_source=rss)
 
 ---
 
-### 8. Netanyahu is out. So what’s next for Palestinians?
+### 8. DR Congo Ebola cases top 13,000 as insecurity plagues affected areas
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Gadi Eisenkot has replaced Benjamin Netanyahu as Israel’s prime minister. Could things change for Palestinians?
+Escalating violence and lack of vaccine for Bundibugyo strain are hampering efforts to control the spread.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/11/netanyahu-is-out-so-whats-next-for-palestinians?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/11/netanyahu-is-out-so-whats-next-for-palestinians?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas?traffic_source=rss](https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas?traffic_source=rss)
 
 ---
 
-### 9. Salman Rushdi attacker gets 10 more years for aiding Hezbollah
+### 9. ‘The era of colonial domination is over’ says Ghana’s president
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Hadi Matar was found guilty for acting on behalf of Hezbollah, a US-designated terrorist organisation.
+Ghana’s President John Mahama urged Africa to reap the rewards of its own mineral wealth.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/11/salman-rushdi-attacker-gets-10-more-years-for-aiding-hezbollah?traffic_source=rss](https://www.aljazeera.com/news/2026/12/11/salman-rushdi-attacker-gets-10-more-years-for-aiding-hezbollah?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/11/the-era-of-colonial-domination-is-over-says-ghanas-president?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/11/the-era-of-colonial-domination-is-over-says-ghanas-president?traffic_source=rss)
 
 ---
 
@@ -162,16 +162,16 @@ Natural event: Severe Storms
 
 ---
 
-### 12. Prescribed Fire BRR FY 27 Butterfly RX, Brazoria, Texas
+### 12. Karangtang Volcano, Indonesia
 
 **Source:** NASA
 
 **Category:** nature
 
 **Description:**
-Natural event: Wildfires
+Natural event: Volcanoes
 
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27006](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27006)
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27010](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27010)
 
 ---
 
