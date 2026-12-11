@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-11 03:57:05
+**Last Update:** 2026-12-11 07:34:16
 
 **Total News:** 12
 
-**Sources:** Hacker News, Al Jazeera, BBC, NASA
+**Sources:** NASA, Al Jazeera, Hacker News, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Breaking HDCP 2.x – Part 1: Keys in the Firmware
+### 1. US govt and frontier AI labs plotting to quickly kill off open-weight AI models
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html">https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50846306">https://news.ycombinator.com/item?id=50846306</a></p>
-<p>Points: 14</p>
-<p># Comments: 4</p>
+<p>Article URL: <a href="https://twitter.com/franzbruckhoff/status/2130839147124519241">https://twitter.com/franzbruckhoff/status/2130839147124519241</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50847856">https://news.ycombinator.com/item?id=50847856</a></p>
+<p>Points: 91</p>
+<p># Comments: 33</p>
 
-🔗 **Read more:** [https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html](https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html)
+🔗 **Read more:** [https://twitter.com/franzbruckhoff/status/2130839147124519241](https://twitter.com/franzbruckhoff/status/2130839147124519241)
 
 ---
 
-### 2. Foreign Hackers Reportedly Breached U.S. Cyber Command
+### 2. An Anthropic AI tried to hide its thinking in a made-up language
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/">https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50845570">https://news.ycombinator.com/item?id=50845570</a></p>
-<p>Points: 67</p>
-<p># Comments: 15</p>
+<p>Article URL: <a href="https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained">https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50847550">https://news.ycombinator.com/item?id=50847550</a></p>
+<p>Points: 33</p>
+<p># Comments: 29</p>
 
-🔗 **Read more:** [https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/](https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/)
+🔗 **Read more:** [https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained](https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained)
 
 ---
 
-### 3. Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco
+### 3. Pretraining Data Can Play a Large Role in Misalignment
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure">https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50844617">https://news.ycombinator.com/item?id=50844617</a></p>
-<p>Points: 0</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://alignment.anthropic.com/2026/pretraining-misalignment/">https://alignment.anthropic.com/2026/pretraining-misalignment/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50847451">https://news.ycombinator.com/item?id=50847451</a></p>
+<p>Points: 65</p>
+<p># Comments: 37</p>
 
-🔗 **Read more:** [https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure](https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure)
+🔗 **Read more:** [https://alignment.anthropic.com/2026/pretraining-misalignment/](https://alignment.anthropic.com/2026/pretraining-misalignment/)
 
 ---
 
@@ -84,55 +84,55 @@ The former military chief has led the most diverse coalition in Israel's history
 
 ---
 
-### 6. Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67
+### 6. Government investigating breach appearing to expose royals and ex-PMs' passports
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Holmes was one of the UK's best-known daytime TV hosts thanks to shows like This Morning and GMTV.
+The security researcher at the centre of the breach has shared redacted documents he says belong to the Duke and Duchess of Sussex.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cy74l0vgjz4o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cy74l0vgjz4o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Kenya’s femicide crisis: When home is no longer safe
+### 7. Thai prime minister survives no-confidence vote
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Despite legal reforms, rights activists say gaps in protection and justice leave women at risk.
+Anutin Charnvirakul survives vote, with 346 members of the lower house backing him and 148 voting against.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/11/kenyas-femicide-crisis-when-home-is-no-longer-safe?traffic_source=rss](https://www.aljazeera.com/news/2026/12/11/kenyas-femicide-crisis-when-home-is-no-longer-safe?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/11/thai-prime-minister-survives-no-confidence-vote?traffic_source=rss](https://www.aljazeera.com/news/2026/12/11/thai-prime-minister-survives-no-confidence-vote?traffic_source=rss)
 
 ---
 
-### 8. Iran war live: Tehran closes some schools to save energy as shortages hit
+### 8. Netanyahu is out. So what’s next for Palestinians?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Tehran closes some schools and universities to save energy as shortages worsen during nine months of war with US.
+Gadi Eisenkot has replaced Benjamin Netanyahu as Israel’s prime minister. Could things change for Palestinians?
 
-🔗 **Read more:** [https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit?traffic_source=rss](https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/11/netanyahu-is-out-so-whats-next-for-palestinians?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/11/netanyahu-is-out-so-whats-next-for-palestinians?traffic_source=rss)
 
 ---
 
-### 9. Raging floods deluge parts of northeast Afghanistan
+### 9. Salman Rushdi attacker gets 10 more years for aiding Hezbollah
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Afghanistan news outlets have published videos showing devastating floods in the northeastern province of Badakhshan.
+Hadi Matar was found guilty for acting on behalf of Hezbollah, a US-designated terrorist organisation.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/10/raging-floods-deluge-parts-of-northeast-afghanistan?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/10/raging-floods-deluge-parts-of-northeast-afghanistan?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/11/salman-rushdi-attacker-gets-10-more-years-for-aiding-hezbollah?traffic_source=rss](https://www.aljazeera.com/news/2026/12/11/salman-rushdi-attacker-gets-10-more-years-for-aiding-hezbollah?traffic_source=rss)
 
 ---
 
