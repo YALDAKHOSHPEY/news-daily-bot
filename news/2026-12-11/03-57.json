@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-11T03:57:05+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Hacker News",
+        "Al Jazeera",
+        "BBC",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
+            "description": "<p>Article URL: <a href=\"https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html\">https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50846306\">https://news.ycombinator.com/item?id=50846306</a></p>\n<p>Points: 14</p>\n<p># Comments: 4</p>",
+            "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+            "published": "Thu, 10 Dec 2026 23:32:35 +0000",
+            "fetched": "2026-12-11T03:57:05+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Foreign Hackers Reportedly Breached U.S. Cyber Command",
+            "description": "<p>Article URL: <a href=\"https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/\">https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50845570\">https://news.ycombinator.com/item?id=50845570</a></p>\n<p>Points: 67</p>\n<p># Comments: 15</p>",
+            "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/",
+            "published": "Thu, 10 Dec 2026 22:24:02 +0000",
+            "fetched": "2026-12-11T03:57:05+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco",
+            "description": "<p>Article URL: <a href=\"https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure\">https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50844617\">https://news.ycombinator.com/item?id=50844617</a></p>\n<p>Points: 0</p>\n<p># Comments: 0</p>",
+            "url": "https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure",
+            "published": "Thu, 10 Dec 2026 21:16:05 +0000",
+            "fetched": "2026-12-11T03:57:05+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+            "description": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister.",
+            "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 11 Dec 2026 00:11:25 GMT",
+            "fetched": "2026-12-11T03:57:05+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+            "description": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
+            "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 11 Dec 2026 00:12:22 GMT",
+            "fetched": "2026-12-11T03:57:05+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67",
+            "description": "Holmes was one of the UK's best-known daytime TV hosts thanks to shows like This Morning and GMTV.",
+            "url": "https://www.bbc.co.uk/news/articles/cy74l0vgjz4o?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 10 Dec 2026 21:08:33 GMT",
+            "fetched": "2026-12-11T03:57:05+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Kenya’s femicide crisis: When home is no longer safe",
+            "description": "Despite legal reforms, rights activists say gaps in protection and justice leave women at risk.",
+            "url": "https://www.aljazeera.com/news/2026/12/11/kenyas-femicide-crisis-when-home-is-no-longer-safe?traffic_source=rss",
+            "published": "Fri, 11 Dec 2026 00:05:14 +0000",
+            "fetched": "2026-12-11T03:57:05+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Iran war live: Tehran closes some schools to save energy as shortages hit",
+            "description": "Tehran closes some schools and universities to save energy as shortages worsen during nine months of war with US.",
+            "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit?traffic_source=rss",
+            "published": "Fri, 11 Dec 2026 00:00:00 +0000",
+            "fetched": "2026-12-11T03:57:05+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Raging floods deluge parts of northeast Afghanistan",
+            "description": "Afghanistan news outlets have published videos showing devastating floods in the northeastern province of Badakhshan.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/raging-floods-deluge-parts-of-northeast-afghanistan?traffic_source=rss",
+            "published": "Thu, 10 Dec 2026 23:47:20 +0000",
+            "fetched": "2026-12-11T03:57:05+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27005",
+            "published": "2026-12-08T12:38:00Z",
+            "fetched": "2026-12-11T03:57:05+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Kaani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26968",
+            "published": "2026-12-08T06:00:00Z",
+            "fetched": "2026-12-11T03:57:05+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire BRR FY 27 Butterfly RX, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27006",
+            "published": "2026-12-07T09:39:00Z",
+            "fetched": "2026-12-11T03:57:05+03:30"
+        }
+    ]
+}
