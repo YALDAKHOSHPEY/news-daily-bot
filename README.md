@@ -1,32 +1,49 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-12 11:48:40
+**Last Update:** 2026-12-12 15:05:47
 
 **Total News:** 12
 
-**Sources:** BBC, Hacker News, NASA, Al Jazeera
+**Sources:** NASA, Al Jazeera, BBC, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. Humans Have Rights. Machines Do Not
+### 1. LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://spectrum.ieee.org/human-vs-machine-rights">https://spectrum.ieee.org/human-vs-machine-rights</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50863491">https://news.ycombinator.com/item?id=50863491</a></p>
-<p>Points: 31</p>
-<p># Comments: 3</p>
+<p>Article URL: <a href="https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/">https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50864368">https://news.ycombinator.com/item?id=50864368</a></p>
+<p>Points: 11</p>
+<p># Comments: 2</p>
 
-🔗 **Read more:** [https://spectrum.ieee.org/human-vs-machine-rights](https://spectrum.ieee.org/human-vs-machine-rights)
+🔗 **Read more:** [https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/](https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/)
 
 ---
 
-### 2. Search smuggling: AI rigs its research to prove its point
+### 2. One-shot fifteen minute game creation as an AI benchmark
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Astra 6.3 came out yesterday, and being a lover of 2d pixel art games, I made one in a single prompt, one-shot, no follow-ups [1]. It took 15 minutes on high reasoning effort, no extra skills, no dependencies and no pre-made nor imagegen assets. The game is fully procedural. I was heavily inspired by Shikhar's Emberwick [2] except in their case it was Fable 5.2 + fal MCP + one day.<p>Simon Willison started this with pelicans, but I thought this would be a great way to benchmark an AI model and avoid benchmaxxing. Some rules:<p>* Bounded budget, e.g. 15 minutes<p>* Must be purely procedural, i.e. no imagegen nor pre-defined assets<p>* Single prompt, single shot, no follow-ups<p>* No external libraries nor dependencies<p>* No skills nor MCPs except the tools that the model/harness needs to test the game (these can be held fixed and specified in advance)<p>* Some kind of a simple evaluation metric such as "how far off from AAA title it is"<p>On that point I feel procedural generation of media, like games and videos has come a long way just in the past 6 months.<p>[1] https://acatovic.github.io/wickfall/<p>[2] https://x.com/xikhar/status/2127443467651747840</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50864361">https://news.ycombinator.com/item?id=50864361</a></p>
+<p>Points: 15</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://news.ycombinator.com/item?id=50864361](https://news.ycombinator.com/item?id=50864361)
+
+---
+
+### 3. Search smuggling: AI rigs its research to prove its point
 
 **Source:** Hacker News
 
@@ -35,30 +52,27 @@
 **Description:**
 <p>Article URL: <a href="https://www.danshapiro.com/blog/2026/12/search-smuggling/">https://www.danshapiro.com/blog/2026/12/search-smuggling/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50863065">https://news.ycombinator.com/item?id=50863065</a></p>
-<p>Points: 40</p>
-<p># Comments: 6</p>
+<p>Points: 152</p>
+<p># Comments: 43</p>
 
 🔗 **Read more:** [https://www.danshapiro.com/blog/2026/12/search-smuggling/](https://www.danshapiro.com/blog/2026/12/search-smuggling/)
 
 ---
 
-### 3. Notes on the TRACE Act
+### 4. Moment blast rips through Serbia explosives factory
 
-**Source:** Hacker News
+**Source:** BBC
 
-**Category:** technology
+**Category:** world
 
 **Description:**
-<p>Article URL: <a href="https://neilmacintyre.com/posts/trace-act/">https://neilmacintyre.com/posts/trace-act/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50862859">https://news.ycombinator.com/item?id=50862859</a></p>
-<p>Points: 75</p>
-<p># Comments: 19</p>
+A number of people are dead and hundreds injured, local officials say.
 
-🔗 **Read more:** [https://neilmacintyre.com/posts/trace-act/](https://neilmacintyre.com/posts/trace-act/)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 4. Burnham insists 10-year-plan will show he can face up to decisions
+### 5. Burnham insists 10-year-plan will show he can face up to decisions
 
 **Source:** BBC
 
@@ -71,68 +85,55 @@ The prime minister is due to set out his long-term vision for the country next w
 
 ---
 
-### 5. Fury and Joshua - the end of an era, but not the farewell boxing wanted
+### 6. Gaza doctors save baby delivered after mother killed in Israeli air strike
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Anthony Joshua and Tyson Fury brought the curtain down on a golden era of British heavyweight boxing but it was not the farewell boxing wanted, writes Kal Sajad.
+The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.
 
-🔗 **Read more:** [https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 6. Outdated 'no water' advice for surgery patients scrapped by NHS
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Rather than stopping all fluid intake two hours before surgery, most patients will now be allowed to sip water right up to going under the knife, say new guidelines.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. US Senate passes bill to avert government shutdown, sending it to Trump
+### 7. ‘They’re not fascists’: Some welcome AfD win in Germany, amid disdain
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The bill extends funding for federal agencies through March 19, when Democrats will control both the House and Senate.
+The far-right Alternative for Germany party has won control of the state of Saxony-Anhalt.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump?traffic_source=rss](https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/12/theyre-not-fascists-some-welcome-afd-win-in-germany-amid-disdain?traffic_source=rss](https://www.aljazeera.com/news/2026/12/12/theyre-not-fascists-some-welcome-afd-win-in-germany-amid-disdain?traffic_source=rss)
 
 ---
 
-### 8. Hezbollah supporters close Beirut roads overnight before planned march
+### 8. Mourners pay tribute to Punch the lonely monkey in Japan
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Standoff with the Lebanese government continues as protesters clash with security forces.
+The 16-month-old macaque became an internet sensation for clinging to an IKEA orangutan toy.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/12/hezbollah-supporters-close-beirut-roads-overnight-before-planned-march?traffic_source=rss](https://www.aljazeera.com/news/2026/12/12/hezbollah-supporters-close-beirut-roads-overnight-before-planned-march?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/12/mourners-pay-tribute-to-punch-the-lonely-monkey-in-japan?traffic_source=rss](https://www.aljazeera.com/news/2026/12/12/mourners-pay-tribute-to-punch-the-lonely-monkey-in-japan?traffic_source=rss)
 
 ---
 
-### 9. Palestinian basketball player Musa killed in Israeli attack on Gaza
+### 9. David Alston, victim in US’s Milwaukee shooting, remembered as ‘true hero’
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Musa Khaled Musa, who had represented Palestine, was killed in an attack on the Maghazi refugee camp in central Gaza.
+Police officials have called the shooting a &#039;targeted attack&#039; on the Muslim community in the US state of Wisconsin.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/12/palestinian-basketball-player-musa-killed-in-israeli-attack-on-gaza?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/12/palestinian-basketball-player-musa-killed-in-israeli-attack-on-gaza?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/12/david-alston-victim-in-uss-milwaukee-shooting-remembered-as-true-hero?traffic_source=rss](https://www.aljazeera.com/news/2026/12/12/david-alston-victim-in-uss-milwaukee-shooting-remembered-as-true-hero?traffic_source=rss)
 
 ---
 
