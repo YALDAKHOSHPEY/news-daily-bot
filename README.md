@@ -1,6 +1,6 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-13 07:01:04
+**Last Update:** 2026-12-13 17:11:06
 
 **Total News:** 12
 
@@ -10,129 +10,129 @@
 
 ## 📰 Latest News
 
-### 1. Where does P-256 live in a passport?
+### 1. As medical bills crush Americans, healthcare CEOs take home $4.3B
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/">https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50872367">https://news.ycombinator.com/item?id=50872367</a></p>
-<p>Points: 4</p>
+<p>Article URL: <a href="https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/">https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50875995">https://news.ycombinator.com/item?id=50875995</a></p>
+<p>Points: 32</p>
 <p># Comments: 0</p>
 
-🔗 **Read more:** [https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/](https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/)
+🔗 **Read more:** [https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/](https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/)
 
 ---
 
-### 2. Seagate has sold out all of next years HDD supply, raising prices to test demand
+### 2. Engineered fabric cools skin by up to 12°C in extreme heat
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage">https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50871734">https://news.ycombinator.com/item?id=50871734</a></p>
-<p>Points: 66</p>
-<p># Comments: 39</p>
+<p>Article URL: <a href="https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat">https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50875205">https://news.ycombinator.com/item?id=50875205</a></p>
+<p>Points: 32</p>
+<p># Comments: 23</p>
 
-🔗 **Read more:** [https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage](https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage)
+🔗 **Read more:** [https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat](https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat)
 
 ---
 
-### 3. S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors
+### 3. Disappearing White Christmas
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/">https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50871717">https://news.ycombinator.com/item?id=50871717</a></p>
-<p>Points: 26</p>
-<p># Comments: 5</p>
+<p>Article URL: <a href="https://www.adriankrebs.ch/blog/white-christmas/">https://www.adriankrebs.ch/blog/white-christmas/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50874752">https://news.ycombinator.com/item?id=50874752</a></p>
+<p>Points: 70</p>
+<p># Comments: 37</p>
 
-🔗 **Read more:** [https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/](https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/)
+🔗 **Read more:** [https://www.adriankrebs.ch/blog/white-christmas/](https://www.adriankrebs.ch/blog/white-christmas/)
 
 ---
 
-### 4. Blast at Serbia explosives factory devastates town, killing 11 and injuring more than 1,700
+### 4. Buckingham Palace issued warning over Andrew bankers’ North Korea links
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.
+The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Burnham says plan will address 'social vandalism' of austerity
+### 5. Serbian town of Baric shows widespread damage after factory explosion
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Ahead of the release of his 10-year plan on Thursday, the prime minister gives some details in an opinion piece.
+Europe correspondent Nick Beake reports from inside Baric a day after a deadly blast killed 13 people.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/crz9dzpv5d8qo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/crz9dzpv5d8qo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'
+### 6. Sensible that BBC is funded by 'everyone', director general says
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.
+The government is due to set out its preferred funding model in a white paper that could overhaul the £180-a year licence fee
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Protests in Israel as Netanyahu rallies supporters against Eisenkot
+### 7. Why Hezbollah explosives case triggered Beirut street protests and crisis
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Thousands of Israelis took to the streets of Tel Aviv to protest Gadi Eisenkot’s government.
+Hezbollah is worried the referral of the case is &#039;existential&#039;, analysts say.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/13/protests-in-israel-as-netanyahu-rallies-supporters-against-eisenkot?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/13/protests-in-israel-as-netanyahu-rallies-supporters-against-eisenkot?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/features/2026/12/13/why-hezbollah-explosives-case-triggered-beirut-street-protests-and-crisis?traffic_source=rss](https://www.aljazeera.com/features/2026/12/13/why-hezbollah-explosives-case-triggered-beirut-street-protests-and-crisis?traffic_source=rss)
 
 ---
 
-### 8. Thousands rally across US in honor of slain Chinese immigrant Jacky Liang
+### 8. How war is reshaping business, trade and the economy in Sudan
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Attendees demand accountability for Jacky Liang Jiecai&#039;s attackers and reforms to better protect immigrant families.
+Companies in Sudan are struggling to do business in a country divided by war.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/13/thousands-rally-across-us-in-honor-of-slain-chinese-immigrant-jacky-liang?traffic_source=rss](https://www.aljazeera.com/news/2026/12/13/thousands-rally-across-us-in-honor-of-slain-chinese-immigrant-jacky-liang?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/13/how-war-is-reshaping-business-trade-and-the-economy-in-sudan?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/13/how-war-is-reshaping-business-trade-and-the-economy-in-sudan?traffic_source=rss)
 
 ---
 
-### 9. Nearly 1,000 Santas take over London streets for charity ride
+### 9. Serbia mourns as factory explosions death toll rises to 13
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Nearly 1,000 people dressed as Santa Claus took to the streets of central London for a festive charity ride.
+Three days of mourning begin after blasts near Belgrade also injure more than 1,700 people.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_nearly-1000-santas-take-over-london-121226?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_nearly-1000-santas-take-over-london-121226?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss](https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss)
 
 ---
 
