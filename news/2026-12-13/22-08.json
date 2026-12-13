@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-13T22:08:13+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Hacker News",
+        "BBC",
+        "Al Jazeera",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "'The era of NDAs is over': Tech companies retrench under pressure",
+            "description": "<p>Article URL: <a href=\"https://www.politico.com/news/2026/12/12/ndas-tech-companies-no-more-01204006\">https://www.politico.com/news/2026/12/12/ndas-tech-companies-no-more-01204006</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50878719\">https://news.ycombinator.com/item?id=50878719</a></p>\n<p>Points: 38</p>\n<p># Comments: 14</p>",
+            "url": "https://www.politico.com/news/2026/12/12/ndas-tech-companies-no-more-01204006",
+            "published": "Sun, 13 Dec 2026 17:06:04 +0000",
+            "fetched": "2026-12-13T22:08:13+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Rust Needs to Decentralize",
+            "description": "<p>Article URL: <a href=\"https://jyn.dev/rust-needs-to-decentralize/\">https://jyn.dev/rust-needs-to-decentralize/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50877748\">https://news.ycombinator.com/item?id=50877748</a></p>\n<p>Points: 13</p>\n<p># Comments: 0</p>",
+            "url": "https://jyn.dev/rust-needs-to-decentralize/",
+            "published": "Sun, 13 Dec 2026 15:46:35 +0000",
+            "fetched": "2026-12-13T22:08:13+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "First Steps on a New Server",
+            "description": "<p>Article URL: <a href=\"https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/\">https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50876802\">https://news.ycombinator.com/item?id=50876802</a></p>\n<p>Points: 206</p>\n<p># Comments: 112</p>",
+            "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+            "published": "Sun, 13 Dec 2026 14:28:14 +0000",
+            "fetched": "2026-12-13T22:08:13+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Widespread damage seen in town of Baric after factory explosion",
+            "description": "Europe correspondent Nick Beake reports from inside Baric a day after a deadly blast killed 13 people.",
+            "url": "https://www.bbc.co.uk/news/videos/crz9dzpv5d8qo?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 13 Dec 2026 12:57:57 GMT",
+            "fetched": "2026-12-13T22:08:13+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Buckingham Palace issued warning over Andrew bankers’ North Korea links",
+            "description": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
+            "url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 13 Dec 2026 06:01:25 GMT",
+            "fetched": "2026-12-13T22:08:13+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Merit in BBC being funded by everyone but council tax idea not 'great', director general says",
+            "description": "The government is due to set out its preferred funding model in a white paper that could overhaul the £180-a year licence fee.",
+            "url": "https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 13 Dec 2026 17:44:26 GMT",
+            "fetched": "2026-12-13T22:08:13+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Aid pours in for survivors of Serbia’s deadly factory blasts",
+            "description": "A sports hall has become the centre of a huge community relief effort after deadly factory blasts near Belgrade.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aid-pours-in-for-survivors-of-serbias-deadly-factory-blasts?traffic_source=rss",
+            "published": "Sun, 13 Dec 2026 18:21:32 +0000",
+            "fetched": "2026-12-13T22:08:13+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Republicans win final two seats in US Congress",
+            "description": "Republicans have secured the final congressional runoffs.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/republicans-win-final-two-seats-in-us-congress?traffic_source=rss",
+            "published": "Sun, 13 Dec 2026 17:29:40 +0000",
+            "fetched": "2026-12-13T22:08:13+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Somalia relaunches national airline after 35-year absence from the skies",
+            "description": "Somalia seeks to boost its economy and strengthen ties with its diaspora as its airline enters a competitive market.",
+            "url": "https://www.aljazeera.com/news/2026/12/13/somalia-relaunches-national-airline-after-35-year-absence-from-the-skies?traffic_source=rss",
+            "published": "Sun, 13 Dec 2026 16:58:28 +0000",
+            "fetched": "2026-12-13T22:08:13+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27005",
+            "published": "2026-12-08T12:38:00Z",
+            "fetched": "2026-12-13T22:08:13+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Kaani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26968",
+            "published": "2026-12-08T06:00:00Z",
+            "fetched": "2026-12-13T22:08:13+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Karangtang Volcano, Indonesia",
+            "description": "Natural event: Volcanoes",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27010",
+            "published": "2026-12-08T00:00:00Z",
+            "fetched": "2026-12-13T22:08:13+03:30"
+        }
+    ]
+}

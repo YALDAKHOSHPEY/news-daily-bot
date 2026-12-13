@@ -1,77 +1,64 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-13 17:11:06
+**Last Update:** 2026-12-13 22:08:13
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, NASA, Hacker News, BBC
+**Sources:** Hacker News, BBC, Al Jazeera, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. As medical bills crush Americans, healthcare CEOs take home $4.3B
+### 1. 'The era of NDAs is over': Tech companies retrench under pressure
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/">https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50875995">https://news.ycombinator.com/item?id=50875995</a></p>
-<p>Points: 32</p>
+<p>Article URL: <a href="https://www.politico.com/news/2026/12/12/ndas-tech-companies-no-more-01204006">https://www.politico.com/news/2026/12/12/ndas-tech-companies-no-more-01204006</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50878719">https://news.ycombinator.com/item?id=50878719</a></p>
+<p>Points: 38</p>
+<p># Comments: 14</p>
+
+🔗 **Read more:** [https://www.politico.com/news/2026/12/12/ndas-tech-companies-no-more-01204006](https://www.politico.com/news/2026/12/12/ndas-tech-companies-no-more-01204006)
+
+---
+
+### 2. Rust Needs to Decentralize
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://jyn.dev/rust-needs-to-decentralize/">https://jyn.dev/rust-needs-to-decentralize/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50877748">https://news.ycombinator.com/item?id=50877748</a></p>
+<p>Points: 13</p>
 <p># Comments: 0</p>
 
-🔗 **Read more:** [https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/](https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/)
+🔗 **Read more:** [https://jyn.dev/rust-needs-to-decentralize/](https://jyn.dev/rust-needs-to-decentralize/)
 
 ---
 
-### 2. Engineered fabric cools skin by up to 12°C in extreme heat
+### 3. First Steps on a New Server
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat">https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50875205">https://news.ycombinator.com/item?id=50875205</a></p>
-<p>Points: 32</p>
-<p># Comments: 23</p>
+<p>Article URL: <a href="https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/">https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50876802">https://news.ycombinator.com/item?id=50876802</a></p>
+<p>Points: 206</p>
+<p># Comments: 112</p>
 
-🔗 **Read more:** [https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat](https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat)
-
----
-
-### 3. Disappearing White Christmas
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.adriankrebs.ch/blog/white-christmas/">https://www.adriankrebs.ch/blog/white-christmas/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50874752">https://news.ycombinator.com/item?id=50874752</a></p>
-<p>Points: 70</p>
-<p># Comments: 37</p>
-
-🔗 **Read more:** [https://www.adriankrebs.ch/blog/white-christmas/](https://www.adriankrebs.ch/blog/white-christmas/)
+🔗 **Read more:** [https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/](https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/)
 
 ---
 
-### 4. Buckingham Palace issued warning over Andrew bankers’ North Korea links
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 5. Serbian town of Baric shows widespread damage after factory explosion
+### 4. Widespread damage seen in town of Baric after factory explosion
 
 **Source:** BBC
 
@@ -84,55 +71,68 @@ Europe correspondent Nick Beake reports from inside Baric a day after a deadly b
 
 ---
 
-### 6. Sensible that BBC is funded by 'everyone', director general says
+### 5. Buckingham Palace issued warning over Andrew bankers’ North Korea links
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The government is due to set out its preferred funding model in a white paper that could overhaul the £180-a year licence fee
+The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 6. Merit in BBC being funded by everyone but council tax idea not 'great', director general says
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+The government is due to set out its preferred funding model in a white paper that could overhaul the £180-a year licence fee.
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Why Hezbollah explosives case triggered Beirut street protests and crisis
+### 7. Aid pours in for survivors of Serbia’s deadly factory blasts
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Hezbollah is worried the referral of the case is &#039;existential&#039;, analysts say.
+A sports hall has become the centre of a huge community relief effort after deadly factory blasts near Belgrade.
 
-🔗 **Read more:** [https://www.aljazeera.com/features/2026/12/13/why-hezbollah-explosives-case-triggered-beirut-street-protests-and-crisis?traffic_source=rss](https://www.aljazeera.com/features/2026/12/13/why-hezbollah-explosives-case-triggered-beirut-street-protests-and-crisis?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/13/aid-pours-in-for-survivors-of-serbias-deadly-factory-blasts?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/13/aid-pours-in-for-survivors-of-serbias-deadly-factory-blasts?traffic_source=rss)
 
 ---
 
-### 8. How war is reshaping business, trade and the economy in Sudan
+### 8. Republicans win final two seats in US Congress
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Companies in Sudan are struggling to do business in a country divided by war.
+Republicans have secured the final congressional runoffs.
 
-🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/13/how-war-is-reshaping-business-trade-and-the-economy-in-sudan?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/13/how-war-is-reshaping-business-trade-and-the-economy-in-sudan?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/13/republicans-win-final-two-seats-in-us-congress?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/13/republicans-win-final-two-seats-in-us-congress?traffic_source=rss)
 
 ---
 
-### 9. Serbia mourns as factory explosions death toll rises to 13
+### 9. Somalia relaunches national airline after 35-year absence from the skies
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Three days of mourning begin after blasts near Belgrade also injure more than 1,700 people.
+Somalia seeks to boost its economy and strengthen ties with its diaspora as its airline enters a competitive market.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss](https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/13/somalia-relaunches-national-airline-after-35-year-absence-from-the-skies?traffic_source=rss](https://www.aljazeera.com/news/2026/12/13/somalia-relaunches-national-airline-after-35-year-absence-from-the-skies?traffic_source=rss)
 
 ---
 
