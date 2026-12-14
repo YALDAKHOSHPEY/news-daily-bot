@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-14T11:52:35+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "NASA",
+        "Hacker News",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Instagram, WhatsApp, Muse, and other Meta products down",
+            "description": "<p>Article URL: <a href=\"https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/\">https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50886001\">https://news.ycombinator.com/item?id=50886001</a></p>\n<p>Points: 67</p>\n<p># Comments: 8</p>",
+            "url": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/",
+            "published": "Mon, 14 Dec 2026 06:06:12 +0000",
+            "fetched": "2026-12-14T11:52:35+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "High Disruption WhatsApp Business API",
+            "description": "<p>Article URL: <a href=\"https://metastatus.com/whatsapp-business-api\">https://metastatus.com/whatsapp-business-api</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50885734\">https://news.ycombinator.com/item?id=50885734</a></p>\n<p>Points: 42</p>\n<p># Comments: 19</p>",
+            "url": "https://metastatus.com/whatsapp-business-api",
+            "published": "Mon, 14 Dec 2026 05:34:22 +0000",
+            "fetched": "2026-12-14T11:52:35+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Young viewers are losing interest in AI-made content",
+            "description": "<p>Article URL: <a href=\"https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/\">https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50883914\">https://news.ycombinator.com/item?id=50883914</a></p>\n<p>Points: 460</p>\n<p># Comments: 538</p>",
+            "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+            "published": "Mon, 14 Dec 2026 01:37:28 +0000",
+            "fetched": "2026-12-14T11:52:35+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Woman raped by strangers after husband drugged her tells BBC it could happen to anyone",
+            "description": "In an exclusive interview with BBC Newsnight, Joanne Young, who was also raped by her husband, says she previously thought her 20-year marriage had been \"happy\".",
+            "url": "https://www.bbc.co.uk/news/articles/c3grek95n90xo?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 14 Dec 2026 06:00:13 GMT",
+            "fetched": "2026-12-14T11:52:35+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Watch Joanne Young in BBC interview: 'I could have died'",
+            "description": "The mother tells BBC Newsnight she never suspected her husband's sexual abuse, and that what happened to her \"could happen to anybody\".",
+            "url": "https://www.bbc.co.uk/news/videos/c6x2ern0j8r9o?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 14 Dec 2026 06:02:20 GMT",
+            "fetched": "2026-12-14T11:52:35+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Burnham will call out Putin if he joins G20 via video",
+            "description": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+            "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 14 Dec 2026 08:13:56 GMT",
+            "fetched": "2026-12-14T11:52:35+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "World chess champion Sindarov given a grand welcome back in Uzbekistan",
+            "description": "After winning the world chess championship, Javokhir Sindarov received a grand welcome in Tashkent.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/world-chess-champion-sindarov-given-a-grand-welcome-back-in-uzbekistan?traffic_source=rss",
+            "published": "Mon, 14 Dec 2026 07:58:46 +0000",
+            "fetched": "2026-12-14T11:52:35+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "‘Killing’ of students in farm marks another grim year for Indian Muslims",
+            "description": "Deaths of two teenagers in Bihar state come amid a rise in anti-Muslim hate crimes and speech since Modi became PM.",
+            "url": "https://www.aljazeera.com/news/2026/12/14/killing-of-students-in-farm-marks-another-grim-year-for-indian-muslims?traffic_source=rss",
+            "published": "Mon, 14 Dec 2026 07:45:38 +0000",
+            "fetched": "2026-12-14T11:52:35+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Mussolini, Lazio & the legacy of fascism",
+            "description": "Game Theory explores why Mussolini’s legacy continues to surface in Italian football",
+            "url": "https://www.aljazeera.com/video/game-theory/2026/12/14/mussolini-lazio-the-legacy-of-fascism?traffic_source=rss",
+            "published": "Mon, 14 Dec 2026 07:33:45 +0000",
+            "fetched": "2026-12-14T11:52:35+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27005",
+            "published": "2026-12-08T12:38:00Z",
+            "fetched": "2026-12-14T11:52:35+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Kaani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26968",
+            "published": "2026-12-08T06:00:00Z",
+            "fetched": "2026-12-14T11:52:35+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Karangtang Volcano, Indonesia",
+            "description": "Natural event: Volcanoes",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27010",
+            "published": "2026-12-08T00:00:00Z",
+            "fetched": "2026-12-14T11:52:35+03:30"
+        }
+    ]
+}

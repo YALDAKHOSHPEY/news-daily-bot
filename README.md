@@ -1,32 +1,48 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-14 08:40:21
+**Last Update:** 2026-12-14 11:52:35
 
 **Total News:** 12
 
-**Sources:** Hacker News, BBC, Al Jazeera, NASA
+**Sources:** Al Jazeera, NASA, Hacker News, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. MIT professors envision a new university to address engineer shortage
+### 1. Instagram, WhatsApp, Muse, and other Meta products down
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.unionleader.com/news/nation-world/mit-professors-envision-a-new-university-to-address-engineer-shortage-f1597b57">https://www.unionleader.com/news/nation-world/mit-professors-envision-a-new-university-to-address-engineer-shortage-f1597b57</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50884989">https://news.ycombinator.com/item?id=50884989</a></p>
-<p>Points: 5</p>
-<p># Comments: 1</p>
+<p>Article URL: <a href="https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/">https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50886001">https://news.ycombinator.com/item?id=50886001</a></p>
+<p>Points: 67</p>
+<p># Comments: 8</p>
 
-🔗 **Read more:** [https://www.unionleader.com/news/nation-world/mit-professors-envision-a-new-university-to-address-engineer-shortage-f1597b57](https://www.unionleader.com/news/nation-world/mit-professors-envision-a-new-university-to-address-engineer-shortage-f1597b57)
+🔗 **Read more:** [https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/](https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/)
 
 ---
 
-### 2. Young viewers are losing interest in AI-made content
+### 2. High Disruption WhatsApp Business API
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://metastatus.com/whatsapp-business-api">https://metastatus.com/whatsapp-business-api</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50885734">https://news.ycombinator.com/item?id=50885734</a></p>
+<p>Points: 42</p>
+<p># Comments: 19</p>
+
+🔗 **Read more:** [https://metastatus.com/whatsapp-business-api](https://metastatus.com/whatsapp-business-api)
+
+---
+
+### 3. Young viewers are losing interest in AI-made content
 
 **Source:** Hacker News
 
@@ -35,30 +51,40 @@
 **Description:**
 <p>Article URL: <a href="https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/">https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50883914">https://news.ycombinator.com/item?id=50883914</a></p>
-<p>Points: 240</p>
-<p># Comments: 250</p>
+<p>Points: 460</p>
+<p># Comments: 538</p>
 
 🔗 **Read more:** [https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/](https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/)
 
 ---
 
-### 3. Photographic VR at 30 FPS on a 90 MHz Pentium in 1994
+### 4. Woman raped by strangers after husband drugged her tells BBC it could happen to anyone
 
-**Source:** Hacker News
+**Source:** BBC
 
-**Category:** technology
+**Category:** world
 
 **Description:**
-<p>Article URL: <a href="https://colo.to/vtv.html">https://colo.to/vtv.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50883499">https://news.ycombinator.com/item?id=50883499</a></p>
-<p>Points: 55</p>
-<p># Comments: 9</p>
+In an exclusive interview with BBC Newsnight, Joanne Young, who was also raped by her husband, says she previously thought her 20-year marriage had been "happy".
 
-🔗 **Read more:** [https://colo.to/vtv.html](https://colo.to/vtv.html)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c3grek95n90xo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c3grek95n90xo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 4. Burnham will call out Putin if he joins G20 via video
+### 5. Watch Joanne Young in BBC interview: 'I could have died'
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+The mother tells BBC Newsnight she never suspected her husband's sexual abuse, and that what happened to her "could happen to anybody".
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c6x2ern0j8r9o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c6x2ern0j8r9o?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 6. Burnham will call out Putin if he joins G20 via video
 
 **Source:** BBC
 
@@ -71,68 +97,42 @@ The prime minister says he will demand an immediate ceasefire in Ukraine in any 
 
 ---
 
-### 5. Survivors to address grooming gangs inquiry as public hearings begin
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-The national inquiry is beginning a week of hearings - but continues to face scepticism from victims not taking part.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 6. BP agrees $3.6bn deal to exit North Sea after 60 years
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. Trump ‘not happy’ with Houthi targeting of Saudi Arabia
+### 7. World chess champion Sindarov given a grand welcome back in Uzbekistan
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-US President Donald Trump said he was ‘not happy’ with Houthi attacks on Saudi Arabia.
+After winning the world chess championship, Javokhir Sindarov received a grand welcome in Tashkent.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-not-happy-with-houthi-targeting-of-saudi-arabia?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-not-happy-with-houthi-targeting-of-saudi-arabia?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/14/world-chess-champion-sindarov-given-a-grand-welcome-back-in-uzbekistan?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/14/world-chess-champion-sindarov-given-a-grand-welcome-back-in-uzbekistan?traffic_source=rss)
 
 ---
 
-### 8. Australia’s Albanese calls for human oversight as AI cyberattacks escalate
+### 8. ‘Killing’ of students in farm marks another grim year for Indian Muslims
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Opposition says Australia is &#039;under cyber siege&#039; as data of millions exposed in tsunami of hacks.
+Deaths of two teenagers in Bihar state come amid a rise in anti-Muslim hate crimes and speech since Modi became PM.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss](https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/14/killing-of-students-in-farm-marks-another-grim-year-for-indian-muslims?traffic_source=rss](https://www.aljazeera.com/news/2026/12/14/killing-of-students-in-farm-marks-another-grim-year-for-indian-muslims?traffic_source=rss)
 
 ---
 
-### 9. Earthquake in northwest China kills at least 39
+### 9. Mussolini, Lazio & the legacy of fascism
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The quake in Gansu kills 37 in the province and two more in the neighbouring region of Ningxia, state media report.
+Game Theory explores why Mussolini’s legacy continues to surface in Italian football
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss](https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/game-theory/2026/12/14/mussolini-lazio-the-legacy-of-fascism?traffic_source=rss](https://www.aljazeera.com/video/game-theory/2026/12/14/mussolini-lazio-the-legacy-of-fascism?traffic_source=rss)
 
 ---
 
