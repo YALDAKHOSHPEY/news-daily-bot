@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-14T08:40:21+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Hacker News",
+        "BBC",
+        "Al Jazeera",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "MIT professors envision a new university to address engineer shortage",
+            "description": "<p>Article URL: <a href=\"https://www.unionleader.com/news/nation-world/mit-professors-envision-a-new-university-to-address-engineer-shortage-f1597b57\">https://www.unionleader.com/news/nation-world/mit-professors-envision-a-new-university-to-address-engineer-shortage-f1597b57</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50884989\">https://news.ycombinator.com/item?id=50884989</a></p>\n<p>Points: 5</p>\n<p># Comments: 1</p>",
+            "url": "https://www.unionleader.com/news/nation-world/mit-professors-envision-a-new-university-to-address-engineer-shortage-f1597b57",
+            "published": "Mon, 14 Dec 2026 03:58:33 +0000",
+            "fetched": "2026-12-14T08:40:21+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Young viewers are losing interest in AI-made content",
+            "description": "<p>Article URL: <a href=\"https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/\">https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50883914\">https://news.ycombinator.com/item?id=50883914</a></p>\n<p>Points: 240</p>\n<p># Comments: 250</p>",
+            "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+            "published": "Mon, 14 Dec 2026 01:37:28 +0000",
+            "fetched": "2026-12-14T08:40:21+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
+            "description": "<p>Article URL: <a href=\"https://colo.to/vtv.html\">https://colo.to/vtv.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50883499\">https://news.ycombinator.com/item?id=50883499</a></p>\n<p>Points: 55</p>\n<p># Comments: 9</p>",
+            "url": "https://colo.to/vtv.html",
+            "published": "Mon, 14 Dec 2026 00:45:48 +0000",
+            "fetched": "2026-12-14T08:40:21+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Burnham will call out Putin if he joins G20 via video",
+            "description": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+            "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 14 Dec 2026 01:18:38 GMT",
+            "fetched": "2026-12-14T08:40:21+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Survivors to address grooming gangs inquiry as public hearings begin",
+            "description": "The national inquiry is beginning a week of hearings - but continues to face scepticism from victims not taking part.",
+            "url": "https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 14 Dec 2026 02:09:48 GMT",
+            "fetched": "2026-12-14T08:40:21+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+            "description": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
+            "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 14 Dec 2026 03:42:45 GMT",
+            "fetched": "2026-12-14T08:40:21+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Trump ‘not happy’ with Houthi targeting of Saudi Arabia",
+            "description": "US President Donald Trump said he was ‘not happy’ with Houthi attacks on Saudi Arabia.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-not-happy-with-houthi-targeting-of-saudi-arabia?traffic_source=rss",
+            "published": "Mon, 14 Dec 2026 03:52:09 +0000",
+            "fetched": "2026-12-14T08:40:21+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Australia’s Albanese calls for human oversight as AI cyberattacks escalate",
+            "description": "Opposition says Australia is &#039;under cyber siege&#039; as data of millions exposed in tsunami of hacks.",
+            "url": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss",
+            "published": "Mon, 14 Dec 2026 03:41:08 +0000",
+            "fetched": "2026-12-14T08:40:21+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Earthquake in northwest China kills at least 39",
+            "description": "The quake in Gansu kills 37 in the province and two more in the neighbouring region of Ningxia, state media report.",
+            "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss",
+            "published": "Mon, 14 Dec 2026 03:02:15 +0000",
+            "fetched": "2026-12-14T08:40:21+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27005",
+            "published": "2026-12-08T12:38:00Z",
+            "fetched": "2026-12-14T08:40:21+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Kaani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26968",
+            "published": "2026-12-08T06:00:00Z",
+            "fetched": "2026-12-14T08:40:21+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Karangtang Volcano, Indonesia",
+            "description": "Natural event: Volcanoes",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27010",
+            "published": "2026-12-08T00:00:00Z",
+            "fetched": "2026-12-14T08:40:21+03:30"
+        }
+    ]
+}
