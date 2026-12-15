@@ -1,177 +1,138 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-15 02:33:11
+**Last Update:** 2026-12-15 09:22:04
 
-**Total News:** 12
+**Total News:** 9
 
-**Sources:** Hacker News, Al Jazeera, BBC, NASA
+**Sources:** BBC, Hacker News, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Unauthorized access to the information system of France's Ministry of Finance
+### 1. Programmable Flow Protection: Filtering custom UDP traffic with verified C
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/">https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50897197">https://news.ycombinator.com/item?id=50897197</a></p>
-<p>Points: 42</p>
-<p># Comments: 6</p>
+<p>Article URL: <a href="https://blog.cloudflare.com/programmable-flow-protection-ga/">https://blog.cloudflare.com/programmable-flow-protection-ga/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50900996">https://news.ycombinator.com/item?id=50900996</a></p>
+<p>Points: 8</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/](https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/)
+🔗 **Read more:** [https://blog.cloudflare.com/programmable-flow-protection-ga/](https://blog.cloudflare.com/programmable-flow-protection-ga/)
 
 ---
 
-### 2. MacBooks can feel what you type: read keystrokes from the built-in motion sensor
+### 2. Kill Your Darlings: Your Network Edge Needs to Go
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/ds-kimi/keytremor">https://github.com/ds-kimi/keytremor</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50896804">https://news.ycombinator.com/item?id=50896804</a></p>
-<p>Points: 99</p>
-<p># Comments: 30</p>
+<p>Article URL: <a href="https://taggart-tech.com/edge/">https://taggart-tech.com/edge/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50899866">https://news.ycombinator.com/item?id=50899866</a></p>
+<p>Points: 54</p>
+<p># Comments: 19</p>
 
-🔗 **Read more:** [https://github.com/ds-kimi/keytremor](https://github.com/ds-kimi/keytremor)
+🔗 **Read more:** [https://taggart-tech.com/edge/](https://taggart-tech.com/edge/)
 
 ---
 
-### 3. Ant Colony Simulation
+### 3. Haiku Activity and Contract Report, November 2026
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://antcolonysimulation.com/">https://antcolonysimulation.com/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50896194">https://news.ycombinator.com/item?id=50896194</a></p>
-<p>Points: 65</p>
-<p># Comments: 20</p>
+<p>Article URL: <a href="https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026">https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50899849">https://news.ycombinator.com/item?id=50899849</a></p>
+<p>Points: 55</p>
+<p># Comments: 19</p>
 
-🔗 **Read more:** [https://antcolonysimulation.com/](https://antcolonysimulation.com/)
+🔗 **Read more:** [https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026](https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026)
 
 ---
 
-### 4. 'We've lived the same stories,' Gisèle Pelicot tells Joanne Young as they meet for the first time
+### 4. Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The two women, brought together in Paris by BBC Newsnight, discuss why they spoke out after being drugged and abused by their husbands without their knowledge.
+Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqrkgv6787k1o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqrkgv6787k1o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. A hug, tears and a message of hope - watch Joanne Young and Gisèle Pelicot's emotional encounter
+### 5. Diplomacy and Trump branding collide at G20 summit
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-BBC Newsnight organised for the two survivors of abuse to meeting and talk in Paris.
+The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cwm25r0z41nyo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cwm25r0z41nyo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'
+### 6. Social care failings in England enough to make blood boil, says government review
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.
+Interim report from Casey Commission reveals devastating failures in England's care system and calls for radical overhaul.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Qatar’s PM says country is committed to being an investor and mediator
+### 7. Colombia plans to extradite four suspects to US over plot against president
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-At the G20 summit, Qatar&#039;s PM affirmed Qatar’s commitment to its role as an international investor and mediator.
+Authorities say the suspects belong to a rebel group Washington designated as a &#039;terrorist organisation&#039; in 2021.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/14/qatars-pm-says-country-is-committed-to-being-an-investor-and-mediator?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/14/qatars-pm-says-country-is-committed-to-being-an-investor-and-mediator?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/15/colombia-plans-to-extradite-four-suspects-to-us-over-plot-against-president?traffic_source=rss](https://www.aljazeera.com/news/2026/12/15/colombia-plans-to-extradite-four-suspects-to-us-over-plot-against-president?traffic_source=rss)
 
 ---
 
-### 8. US lawmakers, advocates push for reforms to prevent military suicides
+### 8. Pakistani Kashmir protest ends, but apparent calm masks lingering tensions
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The US Navy has acknowledged 124 suicide attempts since the Iran war began, spurring questions about mental healthcare.
+Analysts say the latest understanding may have contained unrest without addressing the grievances that drive it.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/14/us-lawmakers-advocates-push-for-reforms-to-prevent-military-suicides?traffic_source=rss](https://www.aljazeera.com/news/2026/12/14/us-lawmakers-advocates-push-for-reforms-to-prevent-military-suicides?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news-analysis/2026/12/15/pakistani-kashmir-protest-ends-but-apparent-calm-masks-lingering-tensions?traffic_source=rss](https://www.aljazeera.com/news-analysis/2026/12/15/pakistani-kashmir-protest-ends-but-apparent-calm-masks-lingering-tensions?traffic_source=rss)
 
 ---
 
-### 9. What are the powers of Israel’s new October 7 commission?
+### 9. India and US sign $500bn trade deal
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The inquiry announced by Prime Minister Gadi Eisenkot&#039;s government is due to have a broad scope and consequences.
+Donald Trump and Narendra Modi have overseen the signing of a major trade deal.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/14/what-are-the-powers-of-israels-new-october-7-commission?traffic_source=rss](https://www.aljazeera.com/news/2026/12/14/what-are-the-powers-of-israels-new-october-7-commission?traffic_source=rss)
-
----
-
-### 10. Tropical Cyclone Yani
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Severe Storms
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088)
-
----
-
-### 11. Wildfire Marsh 2, Yuma, Arizona
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140)
-
----
-
-### 12. Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27141](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27141)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal?traffic_source=rss)
 
 ---
 

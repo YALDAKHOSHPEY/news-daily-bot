@@ -1,0 +1,93 @@
+{
+    "update_time": "2026-12-15T09:22:04+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 9,
+    "sources_used": [
+        "BBC",
+        "Hacker News",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Programmable Flow Protection: Filtering custom UDP traffic with verified C",
+            "description": "<p>Article URL: <a href=\"https://blog.cloudflare.com/programmable-flow-protection-ga/\">https://blog.cloudflare.com/programmable-flow-protection-ga/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50900996\">https://news.ycombinator.com/item?id=50900996</a></p>\n<p>Points: 8</p>\n<p># Comments: 0</p>",
+            "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+            "published": "Tue, 15 Dec 2026 04:34:04 +0000",
+            "fetched": "2026-12-15T09:22:04+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Kill Your Darlings: Your Network Edge Needs to Go",
+            "description": "<p>Article URL: <a href=\"https://taggart-tech.com/edge/\">https://taggart-tech.com/edge/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50899866\">https://news.ycombinator.com/item?id=50899866</a></p>\n<p>Points: 54</p>\n<p># Comments: 19</p>",
+            "url": "https://taggart-tech.com/edge/",
+            "published": "Tue, 15 Dec 2026 01:44:10 +0000",
+            "fetched": "2026-12-15T09:22:04+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Haiku Activity and Contract Report, November 2026",
+            "description": "<p>Article URL: <a href=\"https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026\">https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50899849\">https://news.ycombinator.com/item?id=50899849</a></p>\n<p>Points: 55</p>\n<p># Comments: 19</p>",
+            "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
+            "published": "Tue, 15 Dec 2026 01:41:33 +0000",
+            "fetched": "2026-12-15T09:22:04+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+            "description": "Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event.",
+            "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 15 Dec 2026 04:15:13 GMT",
+            "fetched": "2026-12-15T09:22:04+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Diplomacy and Trump branding collide at G20 summit",
+            "description": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
+            "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 14 Dec 2026 21:38:18 GMT",
+            "fetched": "2026-12-15T09:22:04+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Social care failings in England enough to make blood boil, says government review",
+            "description": "Interim report from Casey Commission reveals devastating failures in England's care system and calls for radical overhaul.",
+            "url": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 15 Dec 2026 00:41:44 GMT",
+            "fetched": "2026-12-15T09:22:04+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Colombia plans to extradite four suspects to US over plot against president",
+            "description": "Authorities say the suspects belong to a rebel group Washington designated as a &#039;terrorist organisation&#039; in 2021.",
+            "url": "https://www.aljazeera.com/news/2026/12/15/colombia-plans-to-extradite-four-suspects-to-us-over-plot-against-president?traffic_source=rss",
+            "published": "Tue, 15 Dec 2026 05:14:38 +0000",
+            "fetched": "2026-12-15T09:22:04+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Pakistani Kashmir protest ends, but apparent calm masks lingering tensions",
+            "description": "Analysts say the latest understanding may have contained unrest without addressing the grievances that drive it.",
+            "url": "https://www.aljazeera.com/news-analysis/2026/12/15/pakistani-kashmir-protest-ends-but-apparent-calm-masks-lingering-tensions?traffic_source=rss",
+            "published": "Tue, 15 Dec 2026 05:07:48 +0000",
+            "fetched": "2026-12-15T09:22:04+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "India and US sign $500bn trade deal",
+            "description": "Donald Trump and Narendra Modi have overseen the signing of a major trade deal.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal?traffic_source=rss",
+            "published": "Tue, 15 Dec 2026 04:58:19 +0000",
+            "fetched": "2026-12-15T09:22:04+03:30"
+        }
+    ]
+}
