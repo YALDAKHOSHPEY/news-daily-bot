@@ -1,138 +1,177 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-15 09:22:04
+**Last Update:** 2026-12-15 20:23:41
 
-**Total News:** 9
+**Total News:** 12
 
-**Sources:** BBC, Hacker News, Al Jazeera
+**Sources:** Al Jazeera, NASA, BBC, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. Programmable Flow Protection: Filtering custom UDP traffic with verified C
+### 1. Amazon is stealing your voice
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://blog.cloudflare.com/programmable-flow-protection-ga/">https://blog.cloudflare.com/programmable-flow-protection-ga/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50900996">https://news.ycombinator.com/item?id=50900996</a></p>
-<p>Points: 8</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/">https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50906896">https://news.ycombinator.com/item?id=50906896</a></p>
+<p>Points: 16</p>
+<p># Comments: 3</p>
 
-🔗 **Read more:** [https://blog.cloudflare.com/programmable-flow-protection-ga/](https://blog.cloudflare.com/programmable-flow-protection-ga/)
+🔗 **Read more:** [https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/](https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/)
 
 ---
 
-### 2. Kill Your Darlings: Your Network Edge Needs to Go
+### 2. Researcher releases iOS zero-day after no response from Apple
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://taggart-tech.com/edge/">https://taggart-tech.com/edge/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50899866">https://news.ycombinator.com/item?id=50899866</a></p>
-<p>Points: 54</p>
-<p># Comments: 19</p>
+<p>Article URL: <a href="https://github.com/lostfnm/hotd0g">https://github.com/lostfnm/hotd0g</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50906571">https://news.ycombinator.com/item?id=50906571</a></p>
+<p>Points: 266</p>
+<p># Comments: 68</p>
 
-🔗 **Read more:** [https://taggart-tech.com/edge/](https://taggart-tech.com/edge/)
+🔗 **Read more:** [https://github.com/lostfnm/hotd0g](https://github.com/lostfnm/hotd0g)
 
 ---
 
-### 3. Haiku Activity and Contract Report, November 2026
+### 3. Spanish court has ordered Proton to comply with LaLiga's request and block sites
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026">https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50899849">https://news.ycombinator.com/item?id=50899849</a></p>
-<p>Points: 55</p>
-<p># Comments: 19</p>
+<p>Article URL: <a href="https://twitter.com/ProtonVPN/status/2132843995231666445">https://twitter.com/ProtonVPN/status/2132843995231666445</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50906352">https://news.ycombinator.com/item?id=50906352</a></p>
+<p>Points: 33</p>
+<p># Comments: 13</p>
 
-🔗 **Read more:** [https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026](https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026)
+🔗 **Read more:** [https://twitter.com/ProtonVPN/status/2132843995231666445](https://twitter.com/ProtonVPN/status/2132843995231666445)
 
 ---
 
-### 4. Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20
+### 4. No 10 launches inquiry after leak of UK ambassador's Trump memo
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event.
+The Times has reported details of a memo sent to Prime Minister Andy Burnham by the Washington ambassador.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Diplomacy and Trump branding collide at G20 summit
+### 5. Millions of drivers face possible payment delays after car finance compensation scheme axed
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.
+An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Social care failings in England enough to make blood boil, says government review
+### 6. 'Pretty brutal' social care system needs radical reform, says Baroness Casey
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Interim report from Casey Commission reveals devastating failures in England's care system and calls for radical overhaul.
+The government has been urged to implement 'radical reform' within England's social care system in the peer's interim independent report.
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Colombia plans to extradite four suspects to US over plot against president
+### 7. Stellantis cuts North American production amid vehicle backlog
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Authorities say the suspects belong to a rebel group Washington designated as a &#039;terrorist organisation&#039; in 2021.
+Production cutbacks will affect plants in Michigan, Ohio, Mexico, and Canada as unsold inventory rises.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/15/colombia-plans-to-extradite-four-suspects-to-us-over-plot-against-president?traffic_source=rss](https://www.aljazeera.com/news/2026/12/15/colombia-plans-to-extradite-four-suspects-to-us-over-plot-against-president?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/15/stellantis-cuts-north-american-production-amid-vehicle-backlog?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/15/stellantis-cuts-north-american-production-amid-vehicle-backlog?traffic_source=rss)
 
 ---
 
-### 8. Pakistani Kashmir protest ends, but apparent calm masks lingering tensions
+### 8. Russia and Ukraine conduct largest prisoner swap of war
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Analysts say the latest understanding may have contained unrest without addressing the grievances that drive it.
+The exchange of 500 prisoners from each side was mediated by the US and the United Arab Emirates.
 
-🔗 **Read more:** [https://www.aljazeera.com/news-analysis/2026/12/15/pakistani-kashmir-protest-ends-but-apparent-calm-masks-lingering-tensions?traffic_source=rss](https://www.aljazeera.com/news-analysis/2026/12/15/pakistani-kashmir-protest-ends-but-apparent-calm-masks-lingering-tensions?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss](https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss)
 
 ---
 
-### 9. India and US sign $500bn trade deal
+### 9. EU and Israel to reset ties as Kallas says new government ‘wants change’
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Donald Trump and Narendra Modi have overseen the signing of a major trade deal.
+Israel&#039;s foreign minister says the Eisenkot government will change policy towards the occupied West Bank.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change?traffic_source=rss](https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change?traffic_source=rss)
+
+---
+
+### 10. Tropical Cyclone Yani
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Severe Storms
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088)
+
+---
+
+### 11. Wildfire Marsh 2, Yuma, Arizona
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140)
+
+---
+
+### 12. Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27141](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27141)
 
 ---
 

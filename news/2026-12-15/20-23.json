@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-15T20:23:41+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "NASA",
+        "BBC",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Amazon is stealing your voice",
+            "description": "<p>Article URL: <a href=\"https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/\">https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50906896\">https://news.ycombinator.com/item?id=50906896</a></p>\n<p>Points: 16</p>\n<p># Comments: 3</p>",
+            "url": "https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/",
+            "published": "Tue, 15 Dec 2026 16:28:08 +0000",
+            "fetched": "2026-12-15T20:23:41+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Researcher releases iOS zero-day after no response from Apple",
+            "description": "<p>Article URL: <a href=\"https://github.com/lostfnm/hotd0g\">https://github.com/lostfnm/hotd0g</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50906571\">https://news.ycombinator.com/item?id=50906571</a></p>\n<p>Points: 266</p>\n<p># Comments: 68</p>",
+            "url": "https://github.com/lostfnm/hotd0g",
+            "published": "Tue, 15 Dec 2026 16:03:32 +0000",
+            "fetched": "2026-12-15T20:23:41+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Spanish court has ordered Proton to comply with LaLiga's request and block sites",
+            "description": "<p>Article URL: <a href=\"https://twitter.com/ProtonVPN/status/2132843995231666445\">https://twitter.com/ProtonVPN/status/2132843995231666445</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50906352\">https://news.ycombinator.com/item?id=50906352</a></p>\n<p>Points: 33</p>\n<p># Comments: 13</p>",
+            "url": "https://twitter.com/ProtonVPN/status/2132843995231666445",
+            "published": "Tue, 15 Dec 2026 15:46:38 +0000",
+            "fetched": "2026-12-15T20:23:41+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
+            "description": "The Times has reported details of a memo sent to Prime Minister Andy Burnham by the Washington ambassador.",
+            "url": "https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 15 Dec 2026 16:53:00 GMT",
+            "fetched": "2026-12-15T20:23:41+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
+            "description": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.",
+            "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 15 Dec 2026 16:46:39 GMT",
+            "fetched": "2026-12-15T20:23:41+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "'Pretty brutal' social care system needs radical reform, says Baroness Casey",
+            "description": "The government has been urged to implement 'radical reform' within England's social care system in the peer's interim independent report.",
+            "url": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 15 Dec 2026 10:02:22 GMT",
+            "fetched": "2026-12-15T20:23:41+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Stellantis cuts North American production amid vehicle backlog",
+            "description": "Production cutbacks will affect plants in Michigan, Ohio, Mexico, and Canada as unsold inventory rises.",
+            "url": "https://www.aljazeera.com/economy/2026/12/15/stellantis-cuts-north-american-production-amid-vehicle-backlog?traffic_source=rss",
+            "published": "Tue, 15 Dec 2026 16:32:22 +0000",
+            "fetched": "2026-12-15T20:23:41+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Russia and Ukraine conduct largest prisoner swap of war",
+            "description": "The exchange of 500 prisoners from each side was mediated by the US and the United Arab Emirates.",
+            "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss",
+            "published": "Tue, 15 Dec 2026 16:18:17 +0000",
+            "fetched": "2026-12-15T20:23:41+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "EU and Israel to reset ties as Kallas says new government ‘wants change’",
+            "description": "Israel&#039;s foreign minister says the Eisenkot government will change policy towards the occupied West Bank.",
+            "url": "https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change?traffic_source=rss",
+            "published": "Tue, 15 Dec 2026 16:12:40 +0000",
+            "fetched": "2026-12-15T20:23:41+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Yani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088",
+            "published": "2026-12-11T18:00:00Z",
+            "fetched": "2026-12-15T20:23:41+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Marsh 2, Yuma, Arizona",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140",
+            "published": "2026-12-11T07:03:00Z",
+            "fetched": "2026-12-15T20:23:41+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27141",
+            "published": "2026-12-10T11:47:00Z",
+            "fetched": "2026-12-15T20:23:41+03:30"
+        }
+    ]
+}
