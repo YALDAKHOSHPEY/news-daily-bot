@@ -1,94 +1,142 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-16 16:28:26
+**Last Update:** 2026-12-16 22:31:48
 
-**Total News:** 9
+**Total News:** 12
 
-**Sources:** Al Jazeera, BBC, NASA
+**Sources:** NASA, Hacker News, BBC, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Katie Razzall: The new £150 fee for the BBC will be a tough sell
+### 1. Claude's Constitution
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.anthropic.com/constitution">https://www.anthropic.com/constitution</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50923923">https://news.ycombinator.com/item?id=50923923</a></p>
+<p>Points: 13</p>
+<p># Comments: 4</p>
+
+🔗 **Read more:** [https://www.anthropic.com/constitution](https://www.anthropic.com/constitution)
+
+---
+
+### 2. You won't find me on LinkedIn anymore
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.shokunin.studio/blog/2026/12/16/you-wont-find-me-on-linkedin-anymore">https://www.shokunin.studio/blog/2026/12/16/you-wont-find-me-on-linkedin-anymore</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50923785">https://news.ycombinator.com/item?id=50923785</a></p>
+<p>Points: 23</p>
+<p># Comments: 8</p>
+
+🔗 **Read more:** [https://www.shokunin.studio/blog/2026/12/16/you-wont-find-me-on-linkedin-anymore](https://www.shokunin.studio/blog/2026/12/16/you-wont-find-me-on-linkedin-anymore)
+
+---
+
+### 3. Hebrew Wikipedia's Erasure of Palestinians
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869">https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50923220">https://news.ycombinator.com/item?id=50923220</a></p>
+<p>Points: 146</p>
+<p># Comments: 7</p>
+
+🔗 **Read more:** [https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869](https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869)
+
+---
+
+### 4. What does the new BBC funding plan mean for you?
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Why the government and the BBC have a mountain to climb to sell the overhauled TV licence fee to the public.
+The proposed changes will come into force at the start of 2028, when the BBC's new Royal Charter begins.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cjx2r3127yr2o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cjx2r3127yr2o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cq33gxxmyev2o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cq33gxxmyev2o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 2. West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women
+### 5. Man who plotted terror attacks jailed for 20 years
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.
+Ilyas Akhtar's preparations had "reached an advanced stage and were near completion", a court hears.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmzx9l2w4920o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmzx9l2w4920o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 3. UK inflation rate holds steady as cheaper fuel offsets higher food costs
+### 6. Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.
+The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 4. ‘Door closed forever’ for players who left IPL and joined rival PSL
+### 7. Conjoined babies die as Israeli restrictions delay Gaza evacuation
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Mitchell Marsh, Marco Jansen and Liam Livingstone face possible bans from Indian cricket, including from future IPL editions.
+Palestinian conjoined twins died in Gaza after Israeli restrictions delayed their transfer abroad for separation surgery
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/16/door-closed-forever-for-players-who-left-ipl-and-joined-rival-psl?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/16/door-closed-forever-for-players-who-left-ipl-and-joined-rival-psl?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/16/aje-onl-nf_conjoined-twins-die-israel-blocks-gaza-evacuation-161226?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/16/aje-onl-nf_conjoined-twins-die-israel-blocks-gaza-evacuation-161226?traffic_source=rss)
 
 ---
 
-### 5. Iran says it has begun to break the US naval blockade: What are its options?
+### 8. Veto, sign or stay silent? Trump faces deadline on new Epstein legislation
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Top security official says orders issued to armed forces to challenge US blockade amid mounting economic challenges.
+A bill that could compel the release of more Epstein documents will automatically become law if Trump does not act.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options?traffic_source=rss](https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/16/veto-sign-or-stay-silent-trump-faces-deadline-on-new-epstein-legislation?traffic_source=rss](https://www.aljazeera.com/news/2026/12/16/veto-sign-or-stay-silent-trump-faces-deadline-on-new-epstein-legislation?traffic_source=rss)
 
 ---
 
-### 6. Tunisia’s revolution: 16 years on, promises remain unfulfilled
+### 9. As costs rise, Britons worry Burnham’s 10-year-plan to focus heavily on AI
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Born in Sidi Bouzid, the Arab Spring transformed the region. But daily life for many Tunisians remains a struggle.
+The PM will reveal his ‘Plan for Britain’ on Thursday.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/16/tunisias-revolution-16-years-on-promises-remain-unfulfilled?traffic_source=rss](https://www.aljazeera.com/news/2026/12/16/tunisias-revolution-16-years-on-promises-remain-unfulfilled?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/16/as-costs-rise-britons-worry-burnhams-10-year-plan-will-focus-on-ai?traffic_source=rss](https://www.aljazeera.com/news/2026/12/16/as-costs-rise-britons-worry-burnhams-10-year-plan-will-focus-on-ai?traffic_source=rss)
 
 ---
 
-### 7. Tropical Cyclone Yani
+### 10. Tropical Cyclone Yani
 
 **Source:** NASA
 
@@ -101,7 +149,7 @@ Natural event: Severe Storms
 
 ---
 
-### 8. Wildfire Marsh 2, Yuma, Arizona
+### 11. Wildfire Marsh 2, Yuma, Arizona
 
 **Source:** NASA
 
@@ -114,7 +162,7 @@ Natural event: Wildfires
 
 ---
 
-### 9. Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington
+### 12. Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington
 
 **Source:** NASA
 

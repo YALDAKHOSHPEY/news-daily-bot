@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-16T22:31:48+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "Hacker News",
+        "BBC",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Claude's Constitution",
+            "description": "<p>Article URL: <a href=\"https://www.anthropic.com/constitution\">https://www.anthropic.com/constitution</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50923923\">https://news.ycombinator.com/item?id=50923923</a></p>\n<p>Points: 13</p>\n<p># Comments: 4</p>",
+            "url": "https://www.anthropic.com/constitution",
+            "published": "Wed, 16 Dec 2026 18:42:37 +0000",
+            "fetched": "2026-12-16T22:31:48+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "You won't find me on LinkedIn anymore",
+            "description": "<p>Article URL: <a href=\"https://www.shokunin.studio/blog/2026/12/16/you-wont-find-me-on-linkedin-anymore\">https://www.shokunin.studio/blog/2026/12/16/you-wont-find-me-on-linkedin-anymore</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50923785\">https://news.ycombinator.com/item?id=50923785</a></p>\n<p>Points: 23</p>\n<p># Comments: 8</p>",
+            "url": "https://www.shokunin.studio/blog/2026/12/16/you-wont-find-me-on-linkedin-anymore",
+            "published": "Wed, 16 Dec 2026 18:32:44 +0000",
+            "fetched": "2026-12-16T22:31:48+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Hebrew Wikipedia's Erasure of Palestinians",
+            "description": "<p>Article URL: <a href=\"https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869\">https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50923220\">https://news.ycombinator.com/item?id=50923220</a></p>\n<p>Points: 146</p>\n<p># Comments: 7</p>",
+            "url": "https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869",
+            "published": "Wed, 16 Dec 2026 17:57:20 +0000",
+            "fetched": "2026-12-16T22:31:48+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "What does the new BBC funding plan mean for you?",
+            "description": "The proposed changes will come into force at the start of 2028, when the BBC's new Royal Charter begins.",
+            "url": "https://www.bbc.co.uk/news/videos/cq33gxxmyev2o?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 16 Dec 2026 16:00:47 GMT",
+            "fetched": "2026-12-16T22:31:48+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Man who plotted terror attacks jailed for 20 years",
+            "description": "Ilyas Akhtar's preparations had \"reached an advanced stage and were near completion\", a court hears.",
+            "url": "https://www.bbc.co.uk/news/articles/cmzx9l2w4920o?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 16 Dec 2026 18:44:57 GMT",
+            "fetched": "2026-12-16T22:31:48+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says",
+            "description": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
+            "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 16 Dec 2026 18:08:21 GMT",
+            "fetched": "2026-12-16T22:31:48+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Conjoined babies die as Israeli restrictions delay Gaza evacuation",
+            "description": "Palestinian conjoined twins died in Gaza after Israeli restrictions delayed their transfer abroad for separation surgery",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/aje-onl-nf_conjoined-twins-die-israel-blocks-gaza-evacuation-161226?traffic_source=rss",
+            "published": "Wed, 16 Dec 2026 18:53:17 +0000",
+            "fetched": "2026-12-16T22:31:48+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Veto, sign or stay silent? Trump faces deadline on new Epstein legislation",
+            "description": "A bill that could compel the release of more Epstein documents will automatically become law if Trump does not act.",
+            "url": "https://www.aljazeera.com/news/2026/12/16/veto-sign-or-stay-silent-trump-faces-deadline-on-new-epstein-legislation?traffic_source=rss",
+            "published": "Wed, 16 Dec 2026 18:46:44 +0000",
+            "fetched": "2026-12-16T22:31:48+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "As costs rise, Britons worry Burnham’s 10-year-plan to focus heavily on AI",
+            "description": "The PM will reveal his ‘Plan for Britain’ on Thursday.",
+            "url": "https://www.aljazeera.com/news/2026/12/16/as-costs-rise-britons-worry-burnhams-10-year-plan-will-focus-on-ai?traffic_source=rss",
+            "published": "Wed, 16 Dec 2026 18:31:27 +0000",
+            "fetched": "2026-12-16T22:31:48+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Yani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088",
+            "published": "2026-12-11T18:00:00Z",
+            "fetched": "2026-12-16T22:31:48+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Marsh 2, Yuma, Arizona",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140",
+            "published": "2026-12-11T07:03:00Z",
+            "fetched": "2026-12-16T22:31:48+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27141",
+            "published": "2026-12-10T11:47:00Z",
+            "fetched": "2026-12-16T22:31:48+03:30"
+        }
+    ]
+}
