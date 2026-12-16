@@ -1,64 +1,77 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-15 20:23:41
+**Last Update:** 2026-12-16 05:13:40
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, NASA, BBC, Hacker News
+**Sources:** NASA, Al Jazeera, Hacker News, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Amazon is stealing your voice
+### 1. A Word on Generative AI
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/">https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50906896">https://news.ycombinator.com/item?id=50906896</a></p>
-<p>Points: 16</p>
-<p># Comments: 3</p>
+<p>Article URL: <a href="https://lowendmac.com/2026/a-word-on-generative-ai/">https://lowendmac.com/2026/a-word-on-generative-ai/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50913309">https://news.ycombinator.com/item?id=50913309</a></p>
+<p>Points: 5</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/](https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/)
+🔗 **Read more:** [https://lowendmac.com/2026/a-word-on-generative-ai/](https://lowendmac.com/2026/a-word-on-generative-ai/)
 
 ---
 
-### 2. Researcher releases iOS zero-day after no response from Apple
+### 2. Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/lostfnm/hotd0g">https://github.com/lostfnm/hotd0g</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50906571">https://news.ycombinator.com/item?id=50906571</a></p>
-<p>Points: 266</p>
-<p># Comments: 68</p>
+<p>Article URL: <a href="https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/">https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50913292">https://news.ycombinator.com/item?id=50913292</a></p>
+<p>Points: 13</p>
+<p># Comments: 4</p>
 
-🔗 **Read more:** [https://github.com/lostfnm/hotd0g](https://github.com/lostfnm/hotd0g)
+🔗 **Read more:** [https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/](https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/)
 
 ---
 
-### 3. Spanish court has ordered Proton to comply with LaLiga's request and block sites
+### 3. An Open Letter and Public Petition to the United States Congress
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://twitter.com/ProtonVPN/status/2132843995231666445">https://twitter.com/ProtonVPN/status/2132843995231666445</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50906352">https://news.ycombinator.com/item?id=50906352</a></p>
-<p>Points: 33</p>
-<p># Comments: 13</p>
+<p>Article URL: <a href="https://openintelligence.foundation/protect-open-models/">https://openintelligence.foundation/protect-open-models/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50913048">https://news.ycombinator.com/item?id=50913048</a></p>
+<p>Points: 186</p>
+<p># Comments: 56</p>
 
-🔗 **Read more:** [https://twitter.com/ProtonVPN/status/2132843995231666445](https://twitter.com/ProtonVPN/status/2132843995231666445)
+🔗 **Read more:** [https://openintelligence.foundation/protect-open-models/](https://openintelligence.foundation/protect-open-models/)
 
 ---
 
-### 4. No 10 launches inquiry after leak of UK ambassador's Trump memo
+### 4. West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 5. No 10 launches inquiry after leak of UK ambassador's Trump memo
 
 **Source:** BBC
 
@@ -71,68 +84,55 @@ The Times has reported details of a memo sent to Prime Minister Andy Burnham by 
 
 ---
 
-### 5. Millions of drivers face possible payment delays after car finance compensation scheme axed
+### 6. Mother of Henry Nowak's killer to be deported on 9 January
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.
+Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 6. 'Pretty brutal' social care system needs radical reform, says Baroness Casey
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-The government has been urged to implement 'radical reform' within England's social care system in the peer's interim independent report.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Stellantis cuts North American production amid vehicle backlog
+### 7. Fighting for home: Palestinian activist Mohsen Mahdawi returns to US court
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Production cutbacks will affect plants in Michigan, Ohio, Mexico, and Canada as unsold inventory rises.
+Mahdawi, a Columbia University student, faces the 2nd US Circuit Court of Appeals as he fights deportation under Trump.
 
-🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/15/stellantis-cuts-north-american-production-amid-vehicle-backlog?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/15/stellantis-cuts-north-american-production-amid-vehicle-backlog?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/16/fighting-for-home-palestinian-activist-mohsen-mahdawi-returns-to-us-court?traffic_source=rss](https://www.aljazeera.com/news/2026/12/16/fighting-for-home-palestinian-activist-mohsen-mahdawi-returns-to-us-court?traffic_source=rss)
 
 ---
 
-### 8. Russia and Ukraine conduct largest prisoner swap of war
+### 8. Former Spanish interior minister sentenced to 12 years in corruption case
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The exchange of 500 prisoners from each side was mediated by the US and the United Arab Emirates.
+Jorge Fernandez Diaz and his deputy were convicted of revealing secrets, a cover-up and embezzling public funds.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss](https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/16/former-spanish-interior-minister-sentenced-to-12-years-in-corruption-case?traffic_source=rss](https://www.aljazeera.com/news/2026/12/16/former-spanish-interior-minister-sentenced-to-12-years-in-corruption-case?traffic_source=rss)
 
 ---
 
-### 9. EU and Israel to reset ties as Kallas says new government ‘wants change’
+### 9. How is Sudan’s war testing regional alliances?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Israel&#039;s foreign minister says the Eisenkot government will change policy towards the occupied West Bank.
+Rising tensions along Sudan’s border with Ethiopia raise questions over Cairo’s military options.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change?traffic_source=rss](https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war?traffic_source=rss](https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war?traffic_source=rss)
 
 ---
 
