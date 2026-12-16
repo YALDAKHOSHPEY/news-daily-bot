@@ -1,64 +1,77 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-16 22:31:48
+**Last Update:** 2026-12-17 01:01:09
 
 **Total News:** 12
 
-**Sources:** NASA, Hacker News, BBC, Al Jazeera
+**Sources:** Hacker News, NASA, Al Jazeera, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Claude's Constitution
+### 1. OpenCode – Degraded Performance
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.anthropic.com/constitution">https://www.anthropic.com/constitution</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50923923">https://news.ycombinator.com/item?id=50923923</a></p>
-<p>Points: 13</p>
-<p># Comments: 4</p>
+<p>Article URL: <a href="https://opencode.ai/status/">https://opencode.ai/status/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50926021">https://news.ycombinator.com/item?id=50926021</a></p>
+<p>Points: 8</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://www.anthropic.com/constitution](https://www.anthropic.com/constitution)
+🔗 **Read more:** [https://opencode.ai/status/](https://opencode.ai/status/)
 
 ---
 
-### 2. You won't find me on LinkedIn anymore
+### 2. Muse Ember 1.1
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.shokunin.studio/blog/2026/12/16/you-wont-find-me-on-linkedin-anymore">https://www.shokunin.studio/blog/2026/12/16/you-wont-find-me-on-linkedin-anymore</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50923785">https://news.ycombinator.com/item?id=50923785</a></p>
+<p>Article URL: <a href="https://dev.meta.ai/models/muse-ember">https://dev.meta.ai/models/muse-ember</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50925648">https://news.ycombinator.com/item?id=50925648</a></p>
 <p>Points: 23</p>
-<p># Comments: 8</p>
+<p># Comments: 11</p>
 
-🔗 **Read more:** [https://www.shokunin.studio/blog/2026/12/16/you-wont-find-me-on-linkedin-anymore](https://www.shokunin.studio/blog/2026/12/16/you-wont-find-me-on-linkedin-anymore)
+🔗 **Read more:** [https://dev.meta.ai/models/muse-ember](https://dev.meta.ai/models/muse-ember)
 
 ---
 
-### 3. Hebrew Wikipedia's Erasure of Palestinians
+### 3. Gemini Live 1 and Gemini Live Duplex 1
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869">https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50923220">https://news.ycombinator.com/item?id=50923220</a></p>
-<p>Points: 146</p>
-<p># Comments: 7</p>
+<p>Article URL: <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50925298">https://news.ycombinator.com/item?id=50925298</a></p>
+<p>Points: 96</p>
+<p># Comments: 33</p>
 
-🔗 **Read more:** [https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869](https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869)
+🔗 **Read more:** [https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/)
 
 ---
 
-### 4. What does the new BBC funding plan mean for you?
+### 4. New BBC licence fee plan for every household set out by culture secretary
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+BBC director general Matt Brittin welcomed the plan saying the BBC now needed to "reinvent" how it delivered for the public.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 5. What does the new BBC funding plan mean for you?
 
 **Source:** BBC
 
@@ -71,7 +84,7 @@ The proposed changes will come into force at the start of 2028, when the BBC's n
 
 ---
 
-### 5. Man who plotted terror attacks jailed for 20 years
+### 6. Man who plotted terror attacks jailed for 20 years
 
 **Source:** BBC
 
@@ -84,55 +97,42 @@ Ilyas Akhtar's preparations had "reached an advanced stage and were near complet
 
 ---
 
-### 6. Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. Conjoined babies die as Israeli restrictions delay Gaza evacuation
+### 7. Pentagon approves first conscientious objector discharge of the Iran war
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Palestinian conjoined twins died in Gaza after Israeli restrictions delayed their transfer abroad for separation surgery
+The Center on Conscience and War says it has advised more than 200 service members since Iran war began.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/16/aje-onl-nf_conjoined-twins-die-israel-blocks-gaza-evacuation-161226?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/16/aje-onl-nf_conjoined-twins-die-israel-blocks-gaza-evacuation-161226?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss](https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss)
 
 ---
 
-### 8. Veto, sign or stay silent? Trump faces deadline on new Epstein legislation
+### 8. US Supreme Court to review DOJ push to shield Trump from defamation verdict
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A bill that could compel the release of more Epstein documents will automatically become law if Trump does not act.
+High court has agreed to hear DOJ bid to scrap $83.3m E Jean Carroll defamation ruling over sexual assault allegations.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/16/veto-sign-or-stay-silent-trump-faces-deadline-on-new-epstein-legislation?traffic_source=rss](https://www.aljazeera.com/news/2026/12/16/veto-sign-or-stay-silent-trump-faces-deadline-on-new-epstein-legislation?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict?traffic_source=rss](https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict?traffic_source=rss)
 
 ---
 
-### 9. As costs rise, Britons worry Burnham’s 10-year-plan to focus heavily on AI
+### 9. Israel world’s second-worst jailer of journalists in 2026, CPJ says
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The PM will reveal his ‘Plan for Britain’ on Thursday.
+Committee to Protect Journalist says 37 journalists, all of them Palestinians, were in Israeli custody in 2026.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/16/as-costs-rise-britons-worry-burnhams-10-year-plan-will-focus-on-ai?traffic_source=rss](https://www.aljazeera.com/news/2026/12/16/as-costs-rise-britons-worry-burnhams-10-year-plan-will-focus-on-ai?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/16/israel-worlds-second-worst-jailer-of-journalists-in-2026-cpj-says?traffic_source=rss](https://www.aljazeera.com/news/2026/12/16/israel-worlds-second-worst-jailer-of-journalists-in-2026-cpj-says?traffic_source=rss)
 
 ---
 
