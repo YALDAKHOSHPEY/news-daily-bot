@@ -1,0 +1,93 @@
+{
+    "update_time": "2026-12-16T11:36:38+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 9,
+    "sources_used": [
+        "BBC",
+        "NASA",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Watch: Burnham on importance of BBC in 'an era of misinformation'",
+            "description": "The UK Prime Minister sat down with political editor Chris Mason to discuss the government's plans to introduce a \"universal fee\" for households to fund the BBC.",
+            "url": "https://www.bbc.co.uk/news/videos/ck879z5r53jeo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 16 Dec 2026 06:05:32 GMT",
+            "fetched": "2026-12-16T11:36:38+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women",
+            "description": "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.",
+            "url": "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 15 Dec 2026 22:00:03 GMT",
+            "fetched": "2026-12-16T11:36:38+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
+            "description": "The Times has reported details of a memo sent to Prime Minister Andy Burnham by the Washington ambassador.",
+            "url": "https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 15 Dec 2026 22:17:57 GMT",
+            "fetched": "2026-12-16T11:36:38+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Genocide is Israel’s crime, not Netanyahu’s alone",
+            "description": "By embracing Eisenkot’s government, world leaders are helping Israel whitewash the genocide in Gaza.",
+            "url": "https://www.aljazeera.com/opinions/2026/12/16/genocide-is-israels-crime-not-netanyahus-alone?traffic_source=rss",
+            "published": "Wed, 16 Dec 2026 08:01:55 +0000",
+            "fetched": "2026-12-16T11:36:38+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Thousands gather in Thailand for Queen Mother Sirikit’s funeral",
+            "description": "Sirikit&#039;s remains will be kept in the same final resting places as her husband - the Grand Palace and two royal temples.",
+            "url": "https://www.aljazeera.com/news/2026/12/16/thousands-gather-in-thailand-for-queen-mother-sirikits-cremation-rites?traffic_source=rss",
+            "published": "Wed, 16 Dec 2026 07:54:11 +0000",
+            "fetched": "2026-12-16T11:36:38+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "How Europe’s Palestine allies have moved to normalise ties with Israel",
+            "description": "Israel’s diplomatic offensive could weaken European efforts to hold it accountable over Gaza.",
+            "url": "https://www.aljazeera.com/news/2026/12/16/how-europes-palestine-allies-have-moved-to-normalise-ties-with-israel?traffic_source=rss",
+            "published": "Wed, 16 Dec 2026 07:52:47 +0000",
+            "fetched": "2026-12-16T11:36:38+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Yani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088",
+            "published": "2026-12-11T18:00:00Z",
+            "fetched": "2026-12-16T11:36:38+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Marsh 2, Yuma, Arizona",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140",
+            "published": "2026-12-11T07:03:00Z",
+            "fetched": "2026-12-16T11:36:38+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27141",
+            "published": "2026-12-10T11:47:00Z",
+            "fetched": "2026-12-16T11:36:38+03:30"
+        }
+    ]
+}

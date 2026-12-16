@@ -1,64 +1,29 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-16 05:13:40
+**Last Update:** 2026-12-16 11:36:38
 
-**Total News:** 12
+**Total News:** 9
 
-**Sources:** NASA, Al Jazeera, Hacker News, BBC
+**Sources:** BBC, NASA, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. A Word on Generative AI
+### 1. Watch: Burnham on importance of BBC in 'an era of misinformation'
 
-**Source:** Hacker News
+**Source:** BBC
 
-**Category:** technology
+**Category:** world
 
 **Description:**
-<p>Article URL: <a href="https://lowendmac.com/2026/a-word-on-generative-ai/">https://lowendmac.com/2026/a-word-on-generative-ai/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50913309">https://news.ycombinator.com/item?id=50913309</a></p>
-<p>Points: 5</p>
-<p># Comments: 0</p>
+The UK Prime Minister sat down with political editor Chris Mason to discuss the government's plans to introduce a "universal fee" for households to fund the BBC.
 
-🔗 **Read more:** [https://lowendmac.com/2026/a-word-on-generative-ai/](https://lowendmac.com/2026/a-word-on-generative-ai/)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/ck879z5r53jeo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/ck879z5r53jeo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 2. Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/">https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50913292">https://news.ycombinator.com/item?id=50913292</a></p>
-<p>Points: 13</p>
-<p># Comments: 4</p>
-
-🔗 **Read more:** [https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/](https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/)
-
----
-
-### 3. An Open Letter and Public Petition to the United States Congress
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://openintelligence.foundation/protect-open-models/">https://openintelligence.foundation/protect-open-models/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50913048">https://news.ycombinator.com/item?id=50913048</a></p>
-<p>Points: 186</p>
-<p># Comments: 56</p>
-
-🔗 **Read more:** [https://openintelligence.foundation/protect-open-models/](https://openintelligence.foundation/protect-open-models/)
-
----
-
-### 4. West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women
+### 2. West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women
 
 **Source:** BBC
 
@@ -71,7 +36,7 @@ The women accuse the billionaire businessman of sexual abuse and predatory behav
 
 ---
 
-### 5. No 10 launches inquiry after leak of UK ambassador's Trump memo
+### 3. No 10 launches inquiry after leak of UK ambassador's Trump memo
 
 **Source:** BBC
 
@@ -84,59 +49,46 @@ The Times has reported details of a memo sent to Prime Minister Andy Burnham by 
 
 ---
 
-### 6. Mother of Henry Nowak's killer to be deported on 9 January
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. Fighting for home: Palestinian activist Mohsen Mahdawi returns to US court
+### 4. Genocide is Israel’s crime, not Netanyahu’s alone
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Mahdawi, a Columbia University student, faces the 2nd US Circuit Court of Appeals as he fights deportation under Trump.
+By embracing Eisenkot’s government, world leaders are helping Israel whitewash the genocide in Gaza.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/16/fighting-for-home-palestinian-activist-mohsen-mahdawi-returns-to-us-court?traffic_source=rss](https://www.aljazeera.com/news/2026/12/16/fighting-for-home-palestinian-activist-mohsen-mahdawi-returns-to-us-court?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/opinions/2026/12/16/genocide-is-israels-crime-not-netanyahus-alone?traffic_source=rss](https://www.aljazeera.com/opinions/2026/12/16/genocide-is-israels-crime-not-netanyahus-alone?traffic_source=rss)
 
 ---
 
-### 8. Former Spanish interior minister sentenced to 12 years in corruption case
+### 5. Thousands gather in Thailand for Queen Mother Sirikit’s funeral
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Jorge Fernandez Diaz and his deputy were convicted of revealing secrets, a cover-up and embezzling public funds.
+Sirikit&#039;s remains will be kept in the same final resting places as her husband - the Grand Palace and two royal temples.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/16/former-spanish-interior-minister-sentenced-to-12-years-in-corruption-case?traffic_source=rss](https://www.aljazeera.com/news/2026/12/16/former-spanish-interior-minister-sentenced-to-12-years-in-corruption-case?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/16/thousands-gather-in-thailand-for-queen-mother-sirikits-cremation-rites?traffic_source=rss](https://www.aljazeera.com/news/2026/12/16/thousands-gather-in-thailand-for-queen-mother-sirikits-cremation-rites?traffic_source=rss)
 
 ---
 
-### 9. How is Sudan’s war testing regional alliances?
+### 6. How Europe’s Palestine allies have moved to normalise ties with Israel
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Rising tensions along Sudan’s border with Ethiopia raise questions over Cairo’s military options.
+Israel’s diplomatic offensive could weaken European efforts to hold it accountable over Gaza.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war?traffic_source=rss](https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/16/how-europes-palestine-allies-have-moved-to-normalise-ties-with-israel?traffic_source=rss](https://www.aljazeera.com/news/2026/12/16/how-europes-palestine-allies-have-moved-to-normalise-ties-with-israel?traffic_source=rss)
 
 ---
 
-### 10. Tropical Cyclone Yani
+### 7. Tropical Cyclone Yani
 
 **Source:** NASA
 
@@ -149,7 +101,7 @@ Natural event: Severe Storms
 
 ---
 
-### 11. Wildfire Marsh 2, Yuma, Arizona
+### 8. Wildfire Marsh 2, Yuma, Arizona
 
 **Source:** NASA
 
@@ -162,7 +114,7 @@ Natural event: Wildfires
 
 ---
 
-### 12. Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington
+### 9. Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington
 
 **Source:** NASA
 
