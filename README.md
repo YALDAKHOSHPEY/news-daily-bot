@@ -1,25 +1,25 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-16 11:36:38
+**Last Update:** 2026-12-16 16:28:26
 
 **Total News:** 9
 
-**Sources:** BBC, NASA, Al Jazeera
+**Sources:** Al Jazeera, BBC, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. Watch: Burnham on importance of BBC in 'an era of misinformation'
+### 1. Katie Razzall: The new £150 fee for the BBC will be a tough sell
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The UK Prime Minister sat down with political editor Chris Mason to discuss the government's plans to introduce a "universal fee" for households to fund the BBC.
+Why the government and the BBC have a mountain to climb to sell the overhauled TV licence fee to the public.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/ck879z5r53jeo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/ck879z5r53jeo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cjx2r3127yr2o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cjx2r3127yr2o?at_medium=RSS&at_campaign=rss)
 
 ---
 
@@ -36,55 +36,55 @@ The women accuse the billionaire businessman of sexual abuse and predatory behav
 
 ---
 
-### 3. No 10 launches inquiry after leak of UK ambassador's Trump memo
+### 3. UK inflation rate holds steady as cheaper fuel offsets higher food costs
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The Times has reported details of a memo sent to Prime Minister Andy Burnham by the Washington ambassador.
+Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 4. Genocide is Israel’s crime, not Netanyahu’s alone
+### 4. ‘Door closed forever’ for players who left IPL and joined rival PSL
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-By embracing Eisenkot’s government, world leaders are helping Israel whitewash the genocide in Gaza.
+Mitchell Marsh, Marco Jansen and Liam Livingstone face possible bans from Indian cricket, including from future IPL editions.
 
-🔗 **Read more:** [https://www.aljazeera.com/opinions/2026/12/16/genocide-is-israels-crime-not-netanyahus-alone?traffic_source=rss](https://www.aljazeera.com/opinions/2026/12/16/genocide-is-israels-crime-not-netanyahus-alone?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/16/door-closed-forever-for-players-who-left-ipl-and-joined-rival-psl?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/16/door-closed-forever-for-players-who-left-ipl-and-joined-rival-psl?traffic_source=rss)
 
 ---
 
-### 5. Thousands gather in Thailand for Queen Mother Sirikit’s funeral
+### 5. Iran says it has begun to break the US naval blockade: What are its options?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Sirikit&#039;s remains will be kept in the same final resting places as her husband - the Grand Palace and two royal temples.
+Top security official says orders issued to armed forces to challenge US blockade amid mounting economic challenges.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/16/thousands-gather-in-thailand-for-queen-mother-sirikits-cremation-rites?traffic_source=rss](https://www.aljazeera.com/news/2026/12/16/thousands-gather-in-thailand-for-queen-mother-sirikits-cremation-rites?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options?traffic_source=rss](https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options?traffic_source=rss)
 
 ---
 
-### 6. How Europe’s Palestine allies have moved to normalise ties with Israel
+### 6. Tunisia’s revolution: 16 years on, promises remain unfulfilled
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Israel’s diplomatic offensive could weaken European efforts to hold it accountable over Gaza.
+Born in Sidi Bouzid, the Arab Spring transformed the region. But daily life for many Tunisians remains a struggle.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/16/how-europes-palestine-allies-have-moved-to-normalise-ties-with-israel?traffic_source=rss](https://www.aljazeera.com/news/2026/12/16/how-europes-palestine-allies-have-moved-to-normalise-ties-with-israel?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/16/tunisias-revolution-16-years-on-promises-remain-unfulfilled?traffic_source=rss](https://www.aljazeera.com/news/2026/12/16/tunisias-revolution-16-years-on-promises-remain-unfulfilled?traffic_source=rss)
 
 ---
 

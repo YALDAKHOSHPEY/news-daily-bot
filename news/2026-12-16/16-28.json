@@ -1,0 +1,93 @@
+{
+    "update_time": "2026-12-16T16:28:26+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 9,
+    "sources_used": [
+        "Al Jazeera",
+        "BBC",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Katie Razzall: The new £150 fee for the BBC will be a tough sell",
+            "description": "Why the government and the BBC have a mountain to climb to sell the overhauled TV licence fee to the public.",
+            "url": "https://www.bbc.co.uk/news/articles/cjx2r3127yr2o?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 16 Dec 2026 10:24:10 GMT",
+            "fetched": "2026-12-16T16:28:26+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women",
+            "description": "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.",
+            "url": "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 15 Dec 2026 22:00:03 GMT",
+            "fetched": "2026-12-16T16:28:26+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+            "description": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
+            "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 16 Dec 2026 09:11:30 GMT",
+            "fetched": "2026-12-16T16:28:26+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "‘Door closed forever’ for players who left IPL and joined rival PSL",
+            "description": "Mitchell Marsh, Marco Jansen and Liam Livingstone face possible bans from Indian cricket, including from future IPL editions.",
+            "url": "https://www.aljazeera.com/sports/2026/12/16/door-closed-forever-for-players-who-left-ipl-and-joined-rival-psl?traffic_source=rss",
+            "published": "Wed, 16 Dec 2026 12:40:50 +0000",
+            "fetched": "2026-12-16T16:28:26+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Iran says it has begun to break the US naval blockade: What are its options?",
+            "description": "Top security official says orders issued to armed forces to challenge US blockade amid mounting economic challenges.",
+            "url": "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options?traffic_source=rss",
+            "published": "Wed, 16 Dec 2026 12:36:18 +0000",
+            "fetched": "2026-12-16T16:28:26+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Tunisia’s revolution: 16 years on, promises remain unfulfilled",
+            "description": "Born in Sidi Bouzid, the Arab Spring transformed the region. But daily life for many Tunisians remains a struggle.",
+            "url": "https://www.aljazeera.com/news/2026/12/16/tunisias-revolution-16-years-on-promises-remain-unfulfilled?traffic_source=rss",
+            "published": "Wed, 16 Dec 2026 12:10:26 +0000",
+            "fetched": "2026-12-16T16:28:26+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Yani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088",
+            "published": "2026-12-11T18:00:00Z",
+            "fetched": "2026-12-16T16:28:26+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Marsh 2, Yuma, Arizona",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140",
+            "published": "2026-12-11T07:03:00Z",
+            "fetched": "2026-12-16T16:28:26+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27141",
+            "published": "2026-12-10T11:47:00Z",
+            "fetched": "2026-12-16T16:28:26+03:30"
+        }
+    ]
+}
