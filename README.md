@@ -1,16 +1,32 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-17 04:28:35
+**Last Update:** 2026-12-17 05:28:19
 
 **Total News:** 12
 
-**Sources:** NASA, Hacker News, Al Jazeera, BBC
+**Sources:** Hacker News, NASA, Al Jazeera, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Linux privilege escalation on every kernel from v4.20
+### 1. PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.pgbouncer.org/changelog.html#pgbouncer-126x">https://www.pgbouncer.org/changelog.html#pgbouncer-126x</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50928992">https://news.ycombinator.com/item?id=50928992</a></p>
+<p>Points: 4</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://www.pgbouncer.org/changelog.html#pgbouncer-126x](https://www.pgbouncer.org/changelog.html#pgbouncer-126x)
+
+---
+
+### 2. Linux privilege escalation on every kernel from v4.20
 
 **Source:** Hacker News
 
@@ -19,43 +35,26 @@
 **Description:**
 <p>Article URL: <a href="https://seclists.org/oss-sec/2026/q4/1214">https://seclists.org/oss-sec/2026/q4/1214</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50928210">https://news.ycombinator.com/item?id=50928210</a></p>
-<p>Points: 4</p>
-<p># Comments: 0</p>
+<p>Points: 67</p>
+<p># Comments: 11</p>
 
 🔗 **Read more:** [https://seclists.org/oss-sec/2026/q4/1214](https://seclists.org/oss-sec/2026/q4/1214)
 
 ---
 
-### 2. CU scientists discover first new land mammal from the US in 8 decades
+### 3. Canada's Bill C-22 has received royal assent
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades">https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50927987">https://news.ycombinator.com/item?id=50927987</a></p>
-<p>Points: 17</p>
-<p># Comments: 1</p>
+<p>Article URL: <a href="https://www.parl.ca/legisinfo/en/bill/45-1/c-22">https://www.parl.ca/legisinfo/en/bill/45-1/c-22</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50928004">https://news.ycombinator.com/item?id=50928004</a></p>
+<p>Points: 37</p>
+<p># Comments: 6</p>
 
-🔗 **Read more:** [https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades](https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades)
-
----
-
-### 3. Canada just passed privacy destroying Bill C-22, and companies are leaving
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track every single person’s location, who they interacted with, and what apps they use, and keep it all for up to 6 months. No judicial authorization is required, and these obligations can be imposed in secret.<p>This comes on the same day the government advises citizens to keep cash and supplies on hand in case AI-driven cyberattacks infiltrate and take out critical businesses and infrastructure. As a response, Canadian VPN provider Windscribe announced they are not complying and pulling out of Canada.<p>The bill was opposed by all opposing parties in Canada’s legislature.<p>https://ccla.org/take-action/civil-liberties-alerts/bill-c-22-lawful-access-threatens-your-privacy-and-security/<p>https://windscribe.com/blog/windscribe-is-leaving-canada/</p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50927980">https://news.ycombinator.com/item?id=50927980</a></p>
-<p>Points: 68</p>
-<p># Comments: 13</p>
-
-🔗 **Read more:** [https://news.ycombinator.com/item?id=50927980](https://news.ycombinator.com/item?id=50927980)
+🔗 **Read more:** [https://www.parl.ca/legisinfo/en/bill/45-1/c-22](https://www.parl.ca/legisinfo/en/bill/45-1/c-22)
 
 ---
 
@@ -98,42 +97,42 @@ The proposed changes will come into force at the start of 2028, when the BBC's n
 
 ---
 
-### 7. Israeli attack on UN troops raises questions over Syria mission
+### 7. Security Council fails to break deadlock over next UN secretary-general
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A deadly Israeli attack on UN peacekeepers in southern Syria has raised questions about the future of their mission.
+Wednesday&#039;s straw poll reflects divisions among the Security Council&#039;s five permanent members.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general?traffic_source=rss](https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general?traffic_source=rss)
 
 ---
 
-### 8. US Supreme Court takes up New Jersey magazine cap in major gun-rights test
+### 8. Argentina suspends 2027 primaries, boosting Milei’s re-election prospects
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Justices of the high court have agreed to review the 10-round magazine limit after an appeals court struck it down.
+Critics say the suspension could help Milei by shielding him from early backlash ahead of the October general election.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/17/us-supreme-court-takes-up-new-jersey-magazine-cap-in-major-gun-rights-test?traffic_source=rss](https://www.aljazeera.com/news/2026/12/17/us-supreme-court-takes-up-new-jersey-magazine-cap-in-major-gun-rights-test?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/17/argentina-suspends-2027-primaries-boosting-mileis-reelection-prospects?traffic_source=rss](https://www.aljazeera.com/news/2026/12/17/argentina-suspends-2027-primaries-boosting-mileis-reelection-prospects?traffic_source=rss)
 
 ---
 
-### 9. Outrage after Israeli strike on UN facility in Syria kills four
+### 9. Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-An Israeli artillery strike on a UN facility in southern Syria has killed four Nepalese peacekeepers.
+Baghdad is strengthening economic ties with the US while seeking to curb the influence of Iran-backed armed groups.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants?traffic_source=rss](https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants?traffic_source=rss)
 
 ---
 
