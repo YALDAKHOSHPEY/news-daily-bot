@@ -1,6 +1,6 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-17 10:59:18
+**Last Update:** 2026-12-17 11:33:09
 
 **Total News:** 12
 
@@ -19,8 +19,8 @@
 **Description:**
 <p>Article URL: <a href="https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/">https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50931374">https://news.ycombinator.com/item?id=50931374</a></p>
-<p>Points: 22</p>
-<p># Comments: 2</p>
+<p>Points: 44</p>
+<p># Comments: 10</p>
 
 🔗 **Read more:** [https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/](https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/)
 
@@ -35,8 +35,8 @@
 **Description:**
 <p>Article URL: <a href="https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/">https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50930674">https://news.ycombinator.com/item?id=50930674</a></p>
-<p>Points: 216</p>
-<p># Comments: 176</p>
+<p>Points: 240</p>
+<p># Comments: 210</p>
 
 🔗 **Read more:** [https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/](https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/)
 
@@ -51,8 +51,8 @@
 **Description:**
 <p>Article URL: <a href="https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635">https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50929378">https://news.ycombinator.com/item?id=50929378</a></p>
-<p>Points: 63</p>
-<p># Comments: 18</p>
+<p>Points: 70</p>
+<p># Comments: 21</p>
 
 🔗 **Read more:** [https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635](https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635)
 
@@ -71,33 +71,59 @@ This year is expected to beat the record average annual temperature for the seco
 
 ---
 
-### 5. Trump vetoes Epstein files bill minutes before deadline
+### 5. Poundland saved in last-minute rescue deal
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The bill would have become a law compelling his administration to release more files connected to the late sex offender.
+The discount retailer is rescued from administration, which had put more than 10,000 jobs at risk.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 6. Trump vetoes Epstein files bill minutes before deadline
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto.
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Britain's tap water is overwhelmingly safe. So why are some people worried?
+### 7. Gaza live: Severe storms continue to batter Gaza amid Israeli blockade
 
-**Source:** BBC
+**Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Concerns about tap water are believed to be fuelling Britain's thirst for bottled. Are they justified?
+Rough weather brings added misery to over 1.4 million Palestinians living in tents or makeshift shelters.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cke89rm31487o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cke89rm31487o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/liveblog/2026/12/17/gaza-live-severe-storms-continue-to-batter-gaza-amid-israeli-blockade?traffic_source=rss](https://www.aljazeera.com/news/liveblog/2026/12/17/gaza-live-severe-storms-continue-to-batter-gaza-amid-israeli-blockade?traffic_source=rss)
 
 ---
 
-### 7. Massive fire engulfs Texas petrochemical plant
+### 8. Death toll rises to 33 in India coal mine explosion
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Families of trapped miners wait anxiously near the site as rescue efforts face significant challenges.
+
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion?traffic_source=rss](https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion?traffic_source=rss)
+
+---
+
+### 9. Massive fire engulfs Texas petrochemical plant
 
 **Source:** Al Jazeera
 
@@ -107,32 +133,6 @@ Concerns about tap water are believed to be fuelling Britain's thirst for bottle
 Thick black smoke billowed over Channelview, Texas, after a fire broke out at a petrochemical plant.
 
 🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/17/massive-fire-engulfs-texas-petrochemical-plant?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/17/massive-fire-engulfs-texas-petrochemical-plant?traffic_source=rss)
-
----
-
-### 8. Pre-schooler tempts fate with 100 kilogram pet python
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-A six-metre-long python named Abo has become an unlikely attraction in a village in Indonesia.
-
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/17/pre-schooler-tempts-fate-with-100-kilogram-pet-python?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/17/pre-schooler-tempts-fate-with-100-kilogram-pet-python?traffic_source=rss)
-
----
-
-### 9. Asian stock markets climb amid renewed faith in AI boom
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-Taiwan leads rally as Asian markets follow gains on Wall Street.
-
-🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/17/asian-stock-markets-climb-amid-renewed-faith-in-ai-boom?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/17/asian-stock-markets-climb-amid-renewed-faith-in-ai-boom?traffic_source=rss)
 
 ---
 
