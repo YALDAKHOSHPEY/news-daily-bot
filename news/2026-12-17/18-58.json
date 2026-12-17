@@ -1,0 +1,112 @@
+{
+    "update_time": "2026-12-17T18:58:59+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 11,
+    "sources_used": [
+        "Al Jazeera",
+        "BBC",
+        "Hacker News",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+            "description": "<p>Article URL: <a href=\"https://opencode.ai/changelog/v2.6.0\">https://opencode.ai/changelog/v2.6.0</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50936753\">https://news.ycombinator.com/item?id=50936753</a></p>\n<p>Points: 5</p>\n<p># Comments: 1</p>",
+            "url": "https://opencode.ai/changelog/v2.6.0",
+            "published": "Thu, 17 Dec 2026 15:01:06 +0000",
+            "fetched": "2026-12-17T18:58:59+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Bill C-22 Creates the Data Target Ottawa's Own Threat Assessment Warns About",
+            "description": "<p>Article URL: <a href=\"https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/\">https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50936494\">https://news.ycombinator.com/item?id=50936494</a></p>\n<p>Points: 9</p>\n<p># Comments: 0</p>",
+            "url": "https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/",
+            "published": "Thu, 17 Dec 2026 14:45:10 +0000",
+            "fetched": "2026-12-17T18:58:59+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Bill C-22's passage is a generational mistake",
+            "description": "<p>Article URL: <a href=\"https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake\">https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50936183\">https://news.ycombinator.com/item?id=50936183</a></p>\n<p>Points: 213</p>\n<p># Comments: 37</p>",
+            "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+            "published": "Thu, 17 Dec 2026 14:24:52 +0000",
+            "fetched": "2026-12-17T18:58:59+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Watch: Key measures in Burnham's 10-year plan",
+            "description": "The BBC's chief political correspondent Henry Zeffman explains what some of the key measures of the 10-year plan are.",
+            "url": "https://www.bbc.co.uk/news/videos/cm4gnnk650xgo?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 17 Dec 2026 14:49:02 GMT",
+            "fetched": "2026-12-17T18:58:59+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Analysis: Burnham's plan felt like the launch of a personal manifesto",
+            "description": "The plan includes an eye-catching pledge to abolish the Lords but little detail on how powers will be devolved from Westminster.",
+            "url": "https://www.bbc.co.uk/news/articles/cmx200le009lo?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 17 Dec 2026 13:23:16 GMT",
+            "fetched": "2026-12-17T18:58:59+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "What's in the prime minister's 10-year plan?",
+            "description": "The prime minister's plan claims to create a \"clear vision\" for the UK, with announcements on housing, transport and water.",
+            "url": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 17 Dec 2026 14:24:29 GMT",
+            "fetched": "2026-12-17T18:58:59+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "EU fines TikTok $2 billion over ‘harmful impact’ on users",
+            "description": "TikTok has been fined a record 1.9 billion euros ($2.1bn) by the European Commission over its “addictive” features.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users?traffic_source=rss",
+            "published": "Thu, 17 Dec 2026 14:57:21 +0000",
+            "fetched": "2026-12-17T18:58:59+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "US Air Force officer first to be discharged for opposing Iran war",
+            "description": "An Air Force officer has become the first known US service member to be honourably discharged for opposing the Iran war.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/us-air-force-officer-first-to-be-discharged-for-opposing-iran-war?traffic_source=rss",
+            "published": "Thu, 17 Dec 2026 14:47:50 +0000",
+            "fetched": "2026-12-17T18:58:59+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Kataib Hezbollah fighters leave central Iraq after order",
+            "description": "Kataib Hezbollah fighters leave central Iraq after order",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/kataib-hezbollah-fighters-leave-central-iraq-after-order?traffic_source=rss",
+            "published": "Thu, 17 Dec 2026 14:31:47 +0000",
+            "fetched": "2026-12-17T18:58:59+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Bertrand",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+            "published": "2026-12-03T06:00:00Z",
+            "fetched": "2026-12-17T18:58:59+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Yani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088",
+            "published": "2026-12-11T18:00:00Z",
+            "fetched": "2026-12-17T18:58:59+03:30"
+        }
+    ]
+}
