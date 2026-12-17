@@ -1,90 +1,77 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-17 18:58:59
+**Last Update:** 2026-12-17 23:20:41
 
-**Total News:** 11
+**Total News:** 12
 
-**Sources:** Al Jazeera, BBC, Hacker News, NASA
+**Sources:** NASA, Hacker News, Al Jazeera, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM
+### 1. macOS Binaries for FFmpeg
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://opencode.ai/changelog/v2.6.0">https://opencode.ai/changelog/v2.6.0</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50936753">https://news.ycombinator.com/item?id=50936753</a></p>
+<p>Article URL: <a href="https://github.com/jauderho/ffmpeg4apple">https://github.com/jauderho/ffmpeg4apple</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50941241">https://news.ycombinator.com/item?id=50941241</a></p>
 <p>Points: 5</p>
 <p># Comments: 1</p>
 
-🔗 **Read more:** [https://opencode.ai/changelog/v2.6.0](https://opencode.ai/changelog/v2.6.0)
+🔗 **Read more:** [https://github.com/jauderho/ffmpeg4apple](https://github.com/jauderho/ffmpeg4apple)
 
 ---
 
-### 2. Bill C-22 Creates the Data Target Ottawa's Own Threat Assessment Warns About
+### 2. Mojo v1.3.0 Release
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/">https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50936494">https://news.ycombinator.com/item?id=50936494</a></p>
-<p>Points: 9</p>
+<p>Article URL: <a href="https://mojolang.org/releases/v1.3.0/">https://mojolang.org/releases/v1.3.0/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50940786">https://news.ycombinator.com/item?id=50940786</a></p>
+<p>Points: 11</p>
 <p># Comments: 0</p>
 
-🔗 **Read more:** [https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/](https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/)
+🔗 **Read more:** [https://mojolang.org/releases/v1.3.0/](https://mojolang.org/releases/v1.3.0/)
 
 ---
 
-### 3. Bill C-22's passage is a generational mistake
+### 3. Mistral 5 Nano and Flash
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake">https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50936183">https://news.ycombinator.com/item?id=50936183</a></p>
-<p>Points: 213</p>
-<p># Comments: 37</p>
+<p>Article URL: <a href="https://mistral.ai/news/mistral-5/">https://mistral.ai/news/mistral-5/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50940325">https://news.ycombinator.com/item?id=50940325</a></p>
+<p>Points: 214</p>
+<p># Comments: 121</p>
 
-🔗 **Read more:** [https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake)
+🔗 **Read more:** [https://mistral.ai/news/mistral-5/](https://mistral.ai/news/mistral-5/)
 
 ---
 
-### 4. Watch: Key measures in Burnham's 10-year plan
+### 4. Watch: Will PM's 10-year plan build more council homes in England?
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The BBC's chief political correspondent Henry Zeffman explains what some of the key measures of the 10-year plan are.
+Prime Minister Andy Burnham has unveiled his 10-year plan, including a scheme to invest £60bn in social and affordable housing over the next decade.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cm4gnnk650xgo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cm4gnnk650xgo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 5. Analysis: Burnham's plan felt like the launch of a personal manifesto
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-The plan includes an eye-catching pledge to abolish the Lords but little detail on how powers will be devolved from Westminster.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmx200le009lo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmx200le009lo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c6z0kkn8e8kmo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c6z0kkn8e8kmo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. What's in the prime minister's 10-year plan?
+### 5. What's in the prime minister's 10-year plan?
 
 **Source:** BBC
 
@@ -97,59 +84,59 @@ The prime minister's plan claims to create a "clear vision" for the UK, with ann
 
 ---
 
-### 7. EU fines TikTok $2 billion over ‘harmful impact’ on users
+### 6. Housing, health and welfare: BBC reporters on what PM's plan means for you
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 7. Iran attacks most tankers in single day since start of war
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-TikTok has been fined a record 1.9 billion euros ($2.1bn) by the European Commission over its “addictive” features.
+Six ​of the eight tankers struck across the Gulf were carrying crude oil.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss](https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss)
 
 ---
 
-### 8. US Air Force officer first to be discharged for opposing Iran war
+### 8. Israeli settlers attempt to burn down mosque in occupied West Bank
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-An Air Force officer has become the first known US service member to be honourably discharged for opposing the Iran war.
+Israeli settlers attack a mosque in the village of Kour in Tulkarem governorate and set fire to a nearby truck.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/17/us-air-force-officer-first-to-be-discharged-for-opposing-iran-war?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/17/us-air-force-officer-first-to-be-discharged-for-opposing-iran-war?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank?traffic_source=rss](https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank?traffic_source=rss)
 
 ---
 
-### 9. Kataib Hezbollah fighters leave central Iraq after order
+### 9. US House votes to approve Chinese car ban, sends to Trump
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Kataib Hezbollah fighters leave central Iraq after order
+The legislation allows the US to extend the ban on Chinese cars indefinitely on national security grounds.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/17/kataib-hezbollah-fighters-leave-central-iraq-after-order?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/17/kataib-hezbollah-fighters-leave-central-iraq-after-order?traffic_source=rss)
-
----
-
-### 10. Tropical Cyclone Bertrand
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Severe Storms
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869)
+🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss)
 
 ---
 
-### 11. Tropical Cyclone Yani
+### 10. Tropical Cyclone Yani
 
 **Source:** NASA
 
@@ -159,6 +146,32 @@ Natural event: Severe Storms
 Natural event: Severe Storms
 
 🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088)
+
+---
+
+### 11. Wildfire Marsh 2, Yuma, Arizona
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140)
+
+---
+
+### 12. Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27141](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27141)
 
 ---
 

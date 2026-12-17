@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-17T23:20:41+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "Hacker News",
+        "Al Jazeera",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "macOS Binaries for FFmpeg",
+            "description": "<p>Article URL: <a href=\"https://github.com/jauderho/ffmpeg4apple\">https://github.com/jauderho/ffmpeg4apple</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50941241\">https://news.ycombinator.com/item?id=50941241</a></p>\n<p>Points: 5</p>\n<p># Comments: 1</p>",
+            "url": "https://github.com/jauderho/ffmpeg4apple",
+            "published": "Thu, 17 Dec 2026 19:32:04 +0000",
+            "fetched": "2026-12-17T23:20:41+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Mojo v1.3.0 Release",
+            "description": "<p>Article URL: <a href=\"https://mojolang.org/releases/v1.3.0/\">https://mojolang.org/releases/v1.3.0/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50940786\">https://news.ycombinator.com/item?id=50940786</a></p>\n<p>Points: 11</p>\n<p># Comments: 0</p>",
+            "url": "https://mojolang.org/releases/v1.3.0/",
+            "published": "Thu, 17 Dec 2026 19:02:31 +0000",
+            "fetched": "2026-12-17T23:20:41+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Mistral 5 Nano and Flash",
+            "description": "<p>Article URL: <a href=\"https://mistral.ai/news/mistral-5/\">https://mistral.ai/news/mistral-5/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50940325\">https://news.ycombinator.com/item?id=50940325</a></p>\n<p>Points: 214</p>\n<p># Comments: 121</p>",
+            "url": "https://mistral.ai/news/mistral-5/",
+            "published": "Thu, 17 Dec 2026 18:33:57 +0000",
+            "fetched": "2026-12-17T23:20:41+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Watch: Will PM's 10-year plan build more council homes in England?",
+            "description": "Prime Minister Andy Burnham has unveiled his 10-year plan, including a scheme to invest £60bn in social and affordable housing over the next decade.",
+            "url": "https://www.bbc.co.uk/news/videos/c6z0kkn8e8kmo?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 17 Dec 2026 18:48:11 GMT",
+            "fetched": "2026-12-17T23:20:41+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "What's in the prime minister's 10-year plan?",
+            "description": "The prime minister's plan claims to create a \"clear vision\" for the UK, with announcements on housing, transport and water.",
+            "url": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 17 Dec 2026 14:24:29 GMT",
+            "fetched": "2026-12-17T23:20:41+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
+            "description": "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.",
+            "url": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 17 Dec 2026 17:26:57 GMT",
+            "fetched": "2026-12-17T23:20:41+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Iran attacks most tankers in single day since start of war",
+            "description": "Six ​of the eight tankers struck across the Gulf were carrying crude oil.",
+            "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
+            "published": "Thu, 17 Dec 2026 19:44:09 +0000",
+            "fetched": "2026-12-17T23:20:41+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Israeli settlers attempt to burn down mosque in occupied West Bank",
+            "description": "Israeli settlers attack a mosque in the village of Kour in Tulkarem governorate and set fire to a nearby truck.",
+            "url": "https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank?traffic_source=rss",
+            "published": "Thu, 17 Dec 2026 19:22:09 +0000",
+            "fetched": "2026-12-17T23:20:41+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "US House votes to approve Chinese car ban, sends to Trump",
+            "description": "The legislation allows the US to extend the ban on Chinese cars indefinitely on national security grounds.",
+            "url": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss",
+            "published": "Thu, 17 Dec 2026 19:16:08 +0000",
+            "fetched": "2026-12-17T23:20:41+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Yani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088",
+            "published": "2026-12-11T18:00:00Z",
+            "fetched": "2026-12-17T23:20:41+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Marsh 2, Yuma, Arizona",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140",
+            "published": "2026-12-11T07:03:00Z",
+            "fetched": "2026-12-17T23:20:41+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27141",
+            "published": "2026-12-10T11:47:00Z",
+            "fetched": "2026-12-17T23:20:41+03:30"
+        }
+    ]
+}
