@@ -1,10 +1,10 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-17 23:20:41
+**Last Update:** 2026-12-17 23:37:44
 
 **Total News:** 12
 
-**Sources:** NASA, Hacker News, Al Jazeera, BBC
+**Sources:** BBC, NASA, Al Jazeera, Hacker News
 
 ---
 
@@ -19,8 +19,8 @@
 **Description:**
 <p>Article URL: <a href="https://github.com/jauderho/ffmpeg4apple">https://github.com/jauderho/ffmpeg4apple</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50941241">https://news.ycombinator.com/item?id=50941241</a></p>
-<p>Points: 5</p>
-<p># Comments: 1</p>
+<p>Points: 8</p>
+<p># Comments: 5</p>
 
 🔗 **Read more:** [https://github.com/jauderho/ffmpeg4apple](https://github.com/jauderho/ffmpeg4apple)
 
@@ -35,8 +35,8 @@
 **Description:**
 <p>Article URL: <a href="https://mojolang.org/releases/v1.3.0/">https://mojolang.org/releases/v1.3.0/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50940786">https://news.ycombinator.com/item?id=50940786</a></p>
-<p>Points: 11</p>
-<p># Comments: 0</p>
+<p>Points: 26</p>
+<p># Comments: 6</p>
 
 🔗 **Read more:** [https://mojolang.org/releases/v1.3.0/](https://mojolang.org/releases/v1.3.0/)
 
@@ -51,8 +51,8 @@
 **Description:**
 <p>Article URL: <a href="https://mistral.ai/news/mistral-5/">https://mistral.ai/news/mistral-5/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50940325">https://news.ycombinator.com/item?id=50940325</a></p>
-<p>Points: 214</p>
-<p># Comments: 121</p>
+<p>Points: 291</p>
+<p># Comments: 140</p>
 
 🔗 **Read more:** [https://mistral.ai/news/mistral-5/](https://mistral.ai/news/mistral-5/)
 
