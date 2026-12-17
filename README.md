@@ -1,77 +1,77 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-17 23:37:44
+**Last Update:** 2026-12-18 03:13:25
 
 **Total News:** 12
 
-**Sources:** BBC, NASA, Al Jazeera, Hacker News
+**Sources:** BBC, Hacker News, NASA, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. macOS Binaries for FFmpeg
+### 1. Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/jauderho/ffmpeg4apple">https://github.com/jauderho/ffmpeg4apple</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50941241">https://news.ycombinator.com/item?id=50941241</a></p>
-<p>Points: 8</p>
-<p># Comments: 5</p>
+<p>Article URL: <a href="https://github.com/FedNazar/KittenRed">https://github.com/FedNazar/KittenRed</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50944081">https://news.ycombinator.com/item?id=50944081</a></p>
+<p>Points: 16</p>
+<p># Comments: 3</p>
 
-🔗 **Read more:** [https://github.com/jauderho/ffmpeg4apple](https://github.com/jauderho/ffmpeg4apple)
+🔗 **Read more:** [https://github.com/FedNazar/KittenRed](https://github.com/FedNazar/KittenRed)
 
 ---
 
-### 2. Mojo v1.3.0 Release
+### 2. Pangram Bounty Claimed
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://mojolang.org/releases/v1.3.0/">https://mojolang.org/releases/v1.3.0/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50940786">https://news.ycombinator.com/item?id=50940786</a></p>
-<p>Points: 26</p>
-<p># Comments: 6</p>
+<p>Article URL: <a href="https://www.pangram.com/blog/false-positive-bounty-update-2026">https://www.pangram.com/blog/false-positive-bounty-update-2026</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50944080">https://news.ycombinator.com/item?id=50944080</a></p>
+<p>Points: 73</p>
+<p># Comments: 20</p>
 
-🔗 **Read more:** [https://mojolang.org/releases/v1.3.0/](https://mojolang.org/releases/v1.3.0/)
+🔗 **Read more:** [https://www.pangram.com/blog/false-positive-bounty-update-2026](https://www.pangram.com/blog/false-positive-bounty-update-2026)
 
 ---
 
-### 3. Mistral 5 Nano and Flash
+### 3. Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://mistral.ai/news/mistral-5/">https://mistral.ai/news/mistral-5/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50940325">https://news.ycombinator.com/item?id=50940325</a></p>
-<p>Points: 291</p>
-<p># Comments: 140</p>
+<p>Article URL: <a href="https://lukstei.com/dsh-plugins/">https://lukstei.com/dsh-plugins/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50943885">https://news.ycombinator.com/item?id=50943885</a></p>
+<p>Points: 11</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://mistral.ai/news/mistral-5/](https://mistral.ai/news/mistral-5/)
+🔗 **Read more:** [https://lukstei.com/dsh-plugins/](https://lukstei.com/dsh-plugins/)
 
 ---
 
-### 4. Watch: Will PM's 10-year plan build more council homes in England?
+### 4. House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Prime Minister Andy Burnham has unveiled his 10-year plan, including a scheme to invest £60bn in social and affordable housing over the next decade.
+The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c6z0kkn8e8kmo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c6z0kkn8e8kmo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. What's in the prime minister's 10-year plan?
+### 5. What's in the prime minister's plan?
 
 **Source:** BBC
 
@@ -84,55 +84,55 @@ The prime minister's plan claims to create a "clear vision" for the UK, with ann
 
 ---
 
-### 6. Housing, health and welfare: BBC reporters on what PM's plan means for you
+### 6. New Epstein files bill becomes law after US Congress overrides Trump veto
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.
+The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal "attack".
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Iran attacks most tankers in single day since start of war
+### 7. Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Six ​of the eight tankers struck across the Gulf were carrying crude oil.
+In an onstage interview, the Canadian leader warned it was possible to see &#039;urban centres and others being shut off&#039;.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss](https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss](https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss)
 
 ---
 
-### 8. Israeli settlers attempt to burn down mosque in occupied West Bank
+### 8. Tunisians march against Saied on Arab Spring’s 16th anniversary
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Israeli settlers attack a mosque in the village of Kour in Tulkarem governorate and set fire to a nearby truck.
+Protests erupted in central Tunis over worsening living conditions and curbed freedoms under President Kais Saied.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank?traffic_source=rss](https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss)
 
 ---
 
-### 9. US House votes to approve Chinese car ban, sends to Trump
+### 9. Al Jazeera film on Hind Rajab’s killing makes Oscars shortlist
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The legislation allows the US to extend the ban on Chinese cars indefinitely on national security grounds.
+A short film about Hind Rajab, a five-year-old girl Palestinian girl killed by Israeli forces in 2024.
 
-🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss)
 
 ---
 

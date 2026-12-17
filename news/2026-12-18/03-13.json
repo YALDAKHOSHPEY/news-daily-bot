@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-18T03:13:25+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "BBC",
+        "Hacker News",
+        "NASA",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+            "description": "<p>Article URL: <a href=\"https://github.com/FedNazar/KittenRed\">https://github.com/FedNazar/KittenRed</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50944081\">https://news.ycombinator.com/item?id=50944081</a></p>\n<p>Points: 16</p>\n<p># Comments: 3</p>",
+            "url": "https://github.com/FedNazar/KittenRed",
+            "published": "Thu, 17 Dec 2026 22:46:15 +0000",
+            "fetched": "2026-12-18T03:13:25+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Pangram Bounty Claimed",
+            "description": "<p>Article URL: <a href=\"https://www.pangram.com/blog/false-positive-bounty-update-2026\">https://www.pangram.com/blog/false-positive-bounty-update-2026</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50944080\">https://news.ycombinator.com/item?id=50944080</a></p>\n<p>Points: 73</p>\n<p># Comments: 20</p>",
+            "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
+            "published": "Thu, 17 Dec 2026 22:46:08 +0000",
+            "fetched": "2026-12-18T03:13:25+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+            "description": "<p>Article URL: <a href=\"https://lukstei.com/dsh-plugins/\">https://lukstei.com/dsh-plugins/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50943885\">https://news.ycombinator.com/item?id=50943885</a></p>\n<p>Points: 11</p>\n<p># Comments: 1</p>",
+            "url": "https://lukstei.com/dsh-plugins/",
+            "published": "Thu, 17 Dec 2026 22:30:17 +0000",
+            "fetched": "2026-12-18T03:13:25+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+            "description": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
+            "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 17 Dec 2026 20:47:12 GMT",
+            "fetched": "2026-12-18T03:13:25+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "What's in the prime minister's plan?",
+            "description": "The prime minister's plan claims to create a \"clear vision\" for the UK, with announcements on housing, transport and water.",
+            "url": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 17 Dec 2026 14:24:29 GMT",
+            "fetched": "2026-12-18T03:13:25+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+            "description": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+            "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 17 Dec 2026 22:21:37 GMT",
+            "fetched": "2026-12-18T03:13:25+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
+            "description": "In an onstage interview, the Canadian leader warned it was possible to see &#039;urban centres and others being shut off&#039;.",
+            "url": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
+            "published": "Thu, 17 Dec 2026 23:28:08 +0000",
+            "fetched": "2026-12-18T03:13:25+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Tunisians march against Saied on Arab Spring’s 16th anniversary",
+            "description": "Protests erupted in central Tunis over worsening living conditions and curbed freedoms under President Kais Saied.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss",
+            "published": "Thu, 17 Dec 2026 22:40:03 +0000",
+            "fetched": "2026-12-18T03:13:25+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Al Jazeera film on Hind Rajab’s killing makes Oscars shortlist",
+            "description": "A short film about Hind Rajab, a five-year-old girl Palestinian girl killed by Israeli forces in 2024.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss",
+            "published": "Thu, 17 Dec 2026 22:31:11 +0000",
+            "fetched": "2026-12-18T03:13:25+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Yani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088",
+            "published": "2026-12-11T18:00:00Z",
+            "fetched": "2026-12-18T03:13:25+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Marsh 2, Yuma, Arizona",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140",
+            "published": "2026-12-11T07:03:00Z",
+            "fetched": "2026-12-18T03:13:25+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27141",
+            "published": "2026-12-10T11:47:00Z",
+            "fetched": "2026-12-18T03:13:25+03:30"
+        }
+    ]
+}
