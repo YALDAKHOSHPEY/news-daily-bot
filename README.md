@@ -1,64 +1,78 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-17 01:01:09
+**Last Update:** 2026-12-17 04:28:35
 
 **Total News:** 12
 
-**Sources:** Hacker News, NASA, Al Jazeera, BBC
+**Sources:** NASA, Hacker News, Al Jazeera, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. OpenCode – Degraded Performance
+### 1. Linux privilege escalation on every kernel from v4.20
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://opencode.ai/status/">https://opencode.ai/status/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50926021">https://news.ycombinator.com/item?id=50926021</a></p>
-<p>Points: 8</p>
+<p>Article URL: <a href="https://seclists.org/oss-sec/2026/q4/1214">https://seclists.org/oss-sec/2026/q4/1214</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50928210">https://news.ycombinator.com/item?id=50928210</a></p>
+<p>Points: 4</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://seclists.org/oss-sec/2026/q4/1214](https://seclists.org/oss-sec/2026/q4/1214)
+
+---
+
+### 2. CU scientists discover first new land mammal from the US in 8 decades
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades">https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50927987">https://news.ycombinator.com/item?id=50927987</a></p>
+<p>Points: 17</p>
 <p># Comments: 1</p>
 
-🔗 **Read more:** [https://opencode.ai/status/](https://opencode.ai/status/)
+🔗 **Read more:** [https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades](https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades)
 
 ---
 
-### 2. Muse Ember 1.1
+### 3. Canada just passed privacy destroying Bill C-22, and companies are leaving
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://dev.meta.ai/models/muse-ember">https://dev.meta.ai/models/muse-ember</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50925648">https://news.ycombinator.com/item?id=50925648</a></p>
-<p>Points: 23</p>
-<p># Comments: 11</p>
+<p>According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track every single person’s location, who they interacted with, and what apps they use, and keep it all for up to 6 months. No judicial authorization is required, and these obligations can be imposed in secret.<p>This comes on the same day the government advises citizens to keep cash and supplies on hand in case AI-driven cyberattacks infiltrate and take out critical businesses and infrastructure. As a response, Canadian VPN provider Windscribe announced they are not complying and pulling out of Canada.<p>The bill was opposed by all opposing parties in Canada’s legislature.<p>https://ccla.org/take-action/civil-liberties-alerts/bill-c-22-lawful-access-threatens-your-privacy-and-security/<p>https://windscribe.com/blog/windscribe-is-leaving-canada/</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50927980">https://news.ycombinator.com/item?id=50927980</a></p>
+<p>Points: 68</p>
+<p># Comments: 13</p>
 
-🔗 **Read more:** [https://dev.meta.ai/models/muse-ember](https://dev.meta.ai/models/muse-ember)
+🔗 **Read more:** [https://news.ycombinator.com/item?id=50927980](https://news.ycombinator.com/item?id=50927980)
 
 ---
 
-### 3. Gemini Live 1 and Gemini Live Duplex 1
+### 4. Burnham to unveil 10-year plan to 'put power back into people's hands'
 
-**Source:** Hacker News
+**Source:** BBC
 
-**Category:** technology
+**Category:** world
 
 **Description:**
-<p>Article URL: <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50925298">https://news.ycombinator.com/item?id=50925298</a></p>
-<p>Points: 96</p>
-<p># Comments: 33</p>
+The prime minister says the blueprint would be "the biggest change to running Britain in our lifetimes".
 
-🔗 **Read more:** [https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 4. New BBC licence fee plan for every household set out by culture secretary
+### 5. New BBC licence fee plan for every household set out by culture secretary
 
 **Source:** BBC
 
@@ -71,7 +85,7 @@ BBC director general Matt Brittin welcomed the plan saying the BBC now needed to
 
 ---
 
-### 5. What does the new BBC funding plan mean for you?
+### 6. What does the new BBC funding plan mean for you?
 
 **Source:** BBC
 
@@ -84,55 +98,42 @@ The proposed changes will come into force at the start of 2028, when the BBC's n
 
 ---
 
-### 6. Man who plotted terror attacks jailed for 20 years
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Ilyas Akhtar's preparations had "reached an advanced stage and were near completion", a court hears.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmzx9l2w4920o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmzx9l2w4920o?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. Pentagon approves first conscientious objector discharge of the Iran war
+### 7. Israeli attack on UN troops raises questions over Syria mission
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The Center on Conscience and War says it has advised more than 200 service members since Iran war began.
+A deadly Israeli attack on UN peacekeepers in southern Syria has raised questions about the future of their mission.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss](https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss)
 
 ---
 
-### 8. US Supreme Court to review DOJ push to shield Trump from defamation verdict
+### 8. US Supreme Court takes up New Jersey magazine cap in major gun-rights test
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-High court has agreed to hear DOJ bid to scrap $83.3m E Jean Carroll defamation ruling over sexual assault allegations.
+Justices of the high court have agreed to review the 10-round magazine limit after an appeals court struck it down.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict?traffic_source=rss](https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/17/us-supreme-court-takes-up-new-jersey-magazine-cap-in-major-gun-rights-test?traffic_source=rss](https://www.aljazeera.com/news/2026/12/17/us-supreme-court-takes-up-new-jersey-magazine-cap-in-major-gun-rights-test?traffic_source=rss)
 
 ---
 
-### 9. Israel world’s second-worst jailer of journalists in 2026, CPJ says
+### 9. Outrage after Israeli strike on UN facility in Syria kills four
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Committee to Protect Journalist says 37 journalists, all of them Palestinians, were in Israeli custody in 2026.
+An Israeli artillery strike on a UN facility in southern Syria has killed four Nepalese peacekeepers.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/16/israel-worlds-second-worst-jailer-of-journalists-in-2026-cpj-says?traffic_source=rss](https://www.aljazeera.com/news/2026/12/16/israel-worlds-second-worst-jailer-of-journalists-in-2026-cpj-says?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss)
 
 ---
 

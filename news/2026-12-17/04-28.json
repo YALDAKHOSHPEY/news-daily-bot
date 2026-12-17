@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-17T04:28:35+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "Hacker News",
+        "Al Jazeera",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Linux privilege escalation on every kernel from v4.20",
+            "description": "<p>Article URL: <a href=\"https://seclists.org/oss-sec/2026/q4/1214\">https://seclists.org/oss-sec/2026/q4/1214</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50928210\">https://news.ycombinator.com/item?id=50928210</a></p>\n<p>Points: 4</p>\n<p># Comments: 0</p>",
+            "url": "https://seclists.org/oss-sec/2026/q4/1214",
+            "published": "Thu, 17 Dec 2026 00:04:32 +0000",
+            "fetched": "2026-12-17T04:28:35+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "CU scientists discover first new land mammal from the US in 8 decades",
+            "description": "<p>Article URL: <a href=\"https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades\">https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50927987\">https://news.ycombinator.com/item?id=50927987</a></p>\n<p>Points: 17</p>\n<p># Comments: 1</p>",
+            "url": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
+            "published": "Wed, 16 Dec 2026 23:45:36 +0000",
+            "fetched": "2026-12-17T04:28:35+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Canada just passed privacy destroying Bill C-22, and companies are leaving",
+            "description": "<p>According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track every single person’s location, who they interacted with, and what apps they use, and keep it all for up to 6 months. No judicial authorization is required, and these obligations can be imposed in secret.<p>This comes on the same day the government advises citizens to keep cash and supplies on hand in case AI-driven cyberattacks infiltrate and take out critical businesses and infrastructure. As a response, Canadian VPN provider Windscribe announced they are not complying and pulling out of Canada.<p>The bill was opposed by all opposing parties in Canada’s legislature.<p>https://ccla.org/take-action/civil-liberties-alerts/bill-c-22-lawful-access-threatens-your-privacy-and-security/<p>https://windscribe.com/blog/windscribe-is-leaving-canada/</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50927980\">https://news.ycombinator.com/item?id=50927980</a></p>\n<p>Points: 68</p>\n<p># Comments: 13</p>",
+            "url": "https://news.ycombinator.com/item?id=50927980",
+            "published": "Wed, 16 Dec 2026 23:44:46 +0000",
+            "fetched": "2026-12-17T04:28:35+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+            "description": "The prime minister says the blueprint would be \"the biggest change to running Britain in our lifetimes\".",
+            "url": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 16 Dec 2026 22:31:12 GMT",
+            "fetched": "2026-12-17T04:28:35+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "New BBC licence fee plan for every household set out by culture secretary",
+            "description": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
+            "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 16 Dec 2026 21:27:42 GMT",
+            "fetched": "2026-12-17T04:28:35+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "What does the new BBC funding plan mean for you?",
+            "description": "The proposed changes will come into force at the start of 2028, when the BBC's new Royal Charter begins.",
+            "url": "https://www.bbc.co.uk/news/videos/cq33gxxmyev2o?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 16 Dec 2026 16:00:47 GMT",
+            "fetched": "2026-12-17T04:28:35+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Israeli attack on UN troops raises questions over Syria mission",
+            "description": "A deadly Israeli attack on UN peacekeepers in southern Syria has raised questions about the future of their mission.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss",
+            "published": "Thu, 17 Dec 2026 00:24:27 +0000",
+            "fetched": "2026-12-17T04:28:35+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "US Supreme Court takes up New Jersey magazine cap in major gun-rights test",
+            "description": "Justices of the high court have agreed to review the 10-round magazine limit after an appeals court struck it down.",
+            "url": "https://www.aljazeera.com/news/2026/12/17/us-supreme-court-takes-up-new-jersey-magazine-cap-in-major-gun-rights-test?traffic_source=rss",
+            "published": "Thu, 17 Dec 2026 00:24:05 +0000",
+            "fetched": "2026-12-17T04:28:35+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Outrage after Israeli strike on UN facility in Syria kills four",
+            "description": "An Israeli artillery strike on a UN facility in southern Syria has killed four Nepalese peacekeepers.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss",
+            "published": "Thu, 17 Dec 2026 00:21:08 +0000",
+            "fetched": "2026-12-17T04:28:35+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Yani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088",
+            "published": "2026-12-11T18:00:00Z",
+            "fetched": "2026-12-17T04:28:35+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Marsh 2, Yuma, Arizona",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140",
+            "published": "2026-12-11T07:03:00Z",
+            "fetched": "2026-12-17T04:28:35+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27141",
+            "published": "2026-12-10T11:47:00Z",
+            "fetched": "2026-12-17T04:28:35+03:30"
+        }
+    ]
+}
