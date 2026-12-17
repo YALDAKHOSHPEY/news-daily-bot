@@ -1,138 +1,138 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-17 05:28:19
+**Last Update:** 2026-12-17 10:59:18
 
 **Total News:** 12
 
-**Sources:** Hacker News, NASA, Al Jazeera, BBC
+**Sources:** NASA, Hacker News, Al Jazeera, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'
+### 1. Reflections on Xkcd's "Internet Friends"
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.pgbouncer.org/changelog.html#pgbouncer-126x">https://www.pgbouncer.org/changelog.html#pgbouncer-126x</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50928992">https://news.ycombinator.com/item?id=50928992</a></p>
-<p>Points: 4</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/">https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50931374">https://news.ycombinator.com/item?id=50931374</a></p>
+<p>Points: 22</p>
+<p># Comments: 2</p>
 
-🔗 **Read more:** [https://www.pgbouncer.org/changelog.html#pgbouncer-126x](https://www.pgbouncer.org/changelog.html#pgbouncer-126x)
+🔗 **Read more:** [https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/](https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/)
 
 ---
 
-### 2. Linux privilege escalation on every kernel from v4.20
+### 2. Condemn Alpöge and Anthropic's anti-scientific behavior
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://seclists.org/oss-sec/2026/q4/1214">https://seclists.org/oss-sec/2026/q4/1214</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50928210">https://news.ycombinator.com/item?id=50928210</a></p>
-<p>Points: 67</p>
-<p># Comments: 11</p>
+<p>Article URL: <a href="https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/">https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50930674">https://news.ycombinator.com/item?id=50930674</a></p>
+<p>Points: 216</p>
+<p># Comments: 176</p>
 
-🔗 **Read more:** [https://seclists.org/oss-sec/2026/q4/1214](https://seclists.org/oss-sec/2026/q4/1214)
+🔗 **Read more:** [https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/](https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/)
 
 ---
 
-### 3. Canada's Bill C-22 has received royal assent
+### 3. A woman buried in France 23k years ago carried Siberian DNA
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.parl.ca/legisinfo/en/bill/45-1/c-22">https://www.parl.ca/legisinfo/en/bill/45-1/c-22</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50928004">https://news.ycombinator.com/item?id=50928004</a></p>
-<p>Points: 37</p>
-<p># Comments: 6</p>
+<p>Article URL: <a href="https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635">https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50929378">https://news.ycombinator.com/item?id=50929378</a></p>
+<p>Points: 63</p>
+<p># Comments: 18</p>
 
-🔗 **Read more:** [https://www.parl.ca/legisinfo/en/bill/45-1/c-22](https://www.parl.ca/legisinfo/en/bill/45-1/c-22)
+🔗 **Read more:** [https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635](https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635)
 
 ---
 
-### 4. Burnham to unveil 10-year plan to 'put power back into people's hands'
+### 4. UK had its warmest year in 2026, Met Office says data will show
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The prime minister says the blueprint would be "the biggest change to running Britain in our lifetimes".
+This year is expected to beat the record average annual temperature for the second year in a row.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. New BBC licence fee plan for every household set out by culture secretary
+### 5. Trump vetoes Epstein files bill minutes before deadline
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-BBC director general Matt Brittin welcomed the plan saying the BBC now needed to "reinvent" how it delivered for the public.
+The bill would have become a law compelling his administration to release more files connected to the late sex offender.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. What does the new BBC funding plan mean for you?
+### 6. Britain's tap water is overwhelmingly safe. So why are some people worried?
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The proposed changes will come into force at the start of 2028, when the BBC's new Royal Charter begins.
+Concerns about tap water are believed to be fuelling Britain's thirst for bottled. Are they justified?
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cq33gxxmyev2o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cq33gxxmyev2o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cke89rm31487o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cke89rm31487o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Security Council fails to break deadlock over next UN secretary-general
+### 7. Massive fire engulfs Texas petrochemical plant
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Wednesday&#039;s straw poll reflects divisions among the Security Council&#039;s five permanent members.
+Thick black smoke billowed over Channelview, Texas, after a fire broke out at a petrochemical plant.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general?traffic_source=rss](https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/17/massive-fire-engulfs-texas-petrochemical-plant?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/17/massive-fire-engulfs-texas-petrochemical-plant?traffic_source=rss)
 
 ---
 
-### 8. Argentina suspends 2027 primaries, boosting Milei’s re-election prospects
+### 8. Pre-schooler tempts fate with 100 kilogram pet python
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Critics say the suspension could help Milei by shielding him from early backlash ahead of the October general election.
+A six-metre-long python named Abo has become an unlikely attraction in a village in Indonesia.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/17/argentina-suspends-2027-primaries-boosting-mileis-reelection-prospects?traffic_source=rss](https://www.aljazeera.com/news/2026/12/17/argentina-suspends-2027-primaries-boosting-mileis-reelection-prospects?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/17/pre-schooler-tempts-fate-with-100-kilogram-pet-python?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/17/pre-schooler-tempts-fate-with-100-kilogram-pet-python?traffic_source=rss)
 
 ---
 
-### 9. Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants
+### 9. Asian stock markets climb amid renewed faith in AI boom
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Baghdad is strengthening economic ties with the US while seeking to curb the influence of Iran-backed armed groups.
+Taiwan leads rally as Asian markets follow gains on Wall Street.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants?traffic_source=rss](https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/17/asian-stock-markets-climb-amid-renewed-faith-in-ai-boom?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/17/asian-stock-markets-climb-amid-renewed-faith-in-ai-boom?traffic_source=rss)
 
 ---
 
