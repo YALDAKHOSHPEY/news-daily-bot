@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-19T03:29:19+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "Al Jazeera",
+        "Hacker News",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Three bugs in Anthropic's verified Rattle parser",
+            "description": "<p>Article URL: <a href=\"https://modulovalue.com/blog/bugs-in-a-verified-parser/\">https://modulovalue.com/blog/bugs-in-a-verified-parser/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50958822\">https://news.ycombinator.com/item?id=50958822</a></p>\n<p>Points: 38</p>\n<p># Comments: 0</p>",
+            "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+            "published": "Fri, 18 Dec 2026 23:17:24 +0000",
+            "fetched": "2026-12-19T03:29:19+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
+            "description": "<p>Article URL: <a href=\"https://arxiv.org/abs/2612.14168\">https://arxiv.org/abs/2612.14168</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50958793\">https://news.ycombinator.com/item?id=50958793</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
+            "url": "https://arxiv.org/abs/2612.14168",
+            "published": "Fri, 18 Dec 2026 23:14:46 +0000",
+            "fetched": "2026-12-19T03:29:19+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Immich v4.0",
+            "description": "<p>Article URL: <a href=\"https://immich.app/blog/v4.0.0-release\">https://immich.app/blog/v4.0.0-release</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50957839\">https://news.ycombinator.com/item?id=50957839</a></p>\n<p>Points: 88</p>\n<p># Comments: 27</p>",
+            "url": "https://immich.app/blog/v4.0.0-release",
+            "published": "Fri, 18 Dec 2026 21:51:46 +0000",
+            "fetched": "2026-12-19T03:29:19+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+            "description": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+            "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 18 Dec 2026 23:54:54 GMT",
+            "fetched": "2026-12-19T03:29:19+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Britain can't be a 'museum state', says Burnham on Lords plans",
+            "description": "The PM tells the BBC his proposals would better represent the whole country - but the Tories say they are a \"distraction\".",
+            "url": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 18 Dec 2026 16:03:19 GMT",
+            "fetched": "2026-12-19T03:29:19+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?",
+            "description": "Andy Burnham faces a huge challenge to get his Lords plan through - a row with the Palace is just the start of it.",
+            "url": "https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 18 Dec 2026 16:36:56 GMT",
+            "fetched": "2026-12-19T03:29:19+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Canada’s commitment to international law stops at Palestine",
+            "description": "A new tribunal report lays bare the extent of Canadian complicity in Israel&#039;s crimes, past and present.",
+            "url": "https://www.aljazeera.com/opinions/2026/12/18/canadas-commitment-to-international-law-stops-at-palestine?traffic_source=rss",
+            "published": "Fri, 18 Dec 2026 23:55:31 +0000",
+            "fetched": "2026-12-19T03:29:19+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Sara Duterte’s impeachment is no victory for Philippine democracy",
+            "description": "The battle for the presidency in 2028 has taken precedence over the fight against corruption.",
+            "url": "https://www.aljazeera.com/opinions/2026/12/18/sara-dutertes-impeachment-is-no-victory-for-philippine-democracy?traffic_source=rss",
+            "published": "Fri, 18 Dec 2026 23:54:45 +0000",
+            "fetched": "2026-12-19T03:29:19+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Drones hit three ships off Romania, leaving one captain missing",
+            "description": "Attacks take place in two waves near the Romanian port of Sulina, close to the Ukrainian border.",
+            "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
+            "published": "Fri, 18 Dec 2026 23:24:58 +0000",
+            "fetched": "2026-12-19T03:29:19+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-19T03:29:19+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-19T03:29:19+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire BRR Brood Pond RX, Matagorda, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27299",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-19T03:29:19+03:30"
+        }
+    ]
+}
