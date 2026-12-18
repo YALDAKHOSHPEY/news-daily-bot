@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-18 03:30:08
+**Last Update:** 2026-12-18 08:03:52
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, Hacker News, BBC, NASA
+**Sources:** NASA, BBC, Al Jazeera, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed
+### 1. Formally Verifying Signal's Security at the Machine-Code Level
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/FedNazar/KittenRed">https://github.com/FedNazar/KittenRed</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50944081">https://news.ycombinator.com/item?id=50944081</a></p>
-<p>Points: 18</p>
-<p># Comments: 5</p>
-
-🔗 **Read more:** [https://github.com/FedNazar/KittenRed](https://github.com/FedNazar/KittenRed)
-
----
-
-### 2. Pangram Bounty Claimed
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.pangram.com/blog/false-positive-bounty-update-2026">https://www.pangram.com/blog/false-positive-bounty-update-2026</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50944080">https://news.ycombinator.com/item?id=50944080</a></p>
-<p>Points: 95</p>
-<p># Comments: 37</p>
-
-🔗 **Read more:** [https://www.pangram.com/blog/false-positive-bounty-update-2026](https://www.pangram.com/blog/false-positive-bounty-update-2026)
-
----
-
-### 3. Show HN: Dotplane, SQL editor with built-in data analysis
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://dotplane.ai/app">https://dotplane.ai/app</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50944071">https://news.ycombinator.com/item?id=50944071</a></p>
-<p>Points: 6</p>
+<p>Article URL: <a href="https://arxiv.org/abs/2612.26424">https://arxiv.org/abs/2612.26424</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50946331">https://news.ycombinator.com/item?id=50946331</a></p>
+<p>Points: 12</p>
 <p># Comments: 0</p>
 
-🔗 **Read more:** [https://dotplane.ai/app](https://dotplane.ai/app)
+🔗 **Read more:** [https://arxiv.org/abs/2612.26424](https://arxiv.org/abs/2612.26424)
+
+---
+
+### 2. Mathocalypse Tracker
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://defensesindepth.bio/mathocalypse-tracker/">https://defensesindepth.bio/mathocalypse-tracker/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50945279">https://news.ycombinator.com/item?id=50945279</a></p>
+<p>Points: 91</p>
+<p># Comments: 73</p>
+
+🔗 **Read more:** [https://defensesindepth.bio/mathocalypse-tracker/](https://defensesindepth.bio/mathocalypse-tracker/)
+
+---
+
+### 3. Π1: Expanding the Horizon of Physical Autonomy
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.pi.website/blog/pi1">https://www.pi.website/blog/pi1</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50945268">https://news.ycombinator.com/item?id=50945268</a></p>
+<p>Points: 66</p>
+<p># Comments: 16</p>
+
+🔗 **Read more:** [https://www.pi.website/blog/pi1](https://www.pi.website/blog/pi1)
 
 ---
 
@@ -97,42 +97,42 @@ The rare rebuke of Trump came hours after he vetoed the bill, arguing it put vic
 
 ---
 
-### 7. Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks
+### 7. Israelis block roads in violent anti-government protests
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-In an onstage interview, the Canadian leader warned it was possible to see &#039;urban centres and others being shut off&#039;.
+Israeli police used water cannons and stun grenades against anti-government protesters blocking roads in Jerusalem.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss](https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/18/israelis-block-roads-in-violent-anti-government-protests?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/18/israelis-block-roads-in-violent-anti-government-protests?traffic_source=rss)
 
 ---
 
-### 8. Tunisians march against Saied on Arab Spring’s 16th anniversary
+### 8. Cuba strengthens defences as US military pressure mounts
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Protests erupted in central Tunis over worsening living conditions and curbed freedoms under President Kais Saied.
+Havana says it has updated plans for possible air strikes as Cuban lawmakers warn against US military intervention.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts?traffic_source=rss](https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts?traffic_source=rss)
 
 ---
 
-### 9. Al Jazeera film on Hind Rajab’s killing makes Oscars shortlist
+### 9. Romania says it foiled multiple Russian-linked sabotage attempts
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A short film about Hind Rajab, a five-year-old girl Palestinian girl killed by Israeli forces in 2024.
+The Defence Ministry says targets included a key NATO airbase, drone and explosives makers, and energy sites.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts?traffic_source=rss](https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts?traffic_source=rss)
 
 ---
 

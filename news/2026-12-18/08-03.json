@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-18T08:03:52+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "BBC",
+        "Al Jazeera",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+            "description": "<p>Article URL: <a href=\"https://arxiv.org/abs/2612.26424\">https://arxiv.org/abs/2612.26424</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50946331\">https://news.ycombinator.com/item?id=50946331</a></p>\n<p>Points: 12</p>\n<p># Comments: 0</p>",
+            "url": "https://arxiv.org/abs/2612.26424",
+            "published": "Fri, 18 Dec 2026 02:53:49 +0000",
+            "fetched": "2026-12-18T08:03:52+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Mathocalypse Tracker",
+            "description": "<p>Article URL: <a href=\"https://defensesindepth.bio/mathocalypse-tracker/\">https://defensesindepth.bio/mathocalypse-tracker/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50945279\">https://news.ycombinator.com/item?id=50945279</a></p>\n<p>Points: 91</p>\n<p># Comments: 73</p>",
+            "url": "https://defensesindepth.bio/mathocalypse-tracker/",
+            "published": "Fri, 18 Dec 2026 00:33:39 +0000",
+            "fetched": "2026-12-18T08:03:52+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Π1: Expanding the Horizon of Physical Autonomy",
+            "description": "<p>Article URL: <a href=\"https://www.pi.website/blog/pi1\">https://www.pi.website/blog/pi1</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50945268\">https://news.ycombinator.com/item?id=50945268</a></p>\n<p>Points: 66</p>\n<p># Comments: 16</p>",
+            "url": "https://www.pi.website/blog/pi1",
+            "published": "Fri, 18 Dec 2026 00:32:18 +0000",
+            "fetched": "2026-12-18T08:03:52+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+            "description": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
+            "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 17 Dec 2026 20:47:12 GMT",
+            "fetched": "2026-12-18T08:03:52+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "What's in the prime minister's plan?",
+            "description": "The prime minister's plan claims to create a \"clear vision\" for the UK, with announcements on housing, transport and water.",
+            "url": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 17 Dec 2026 14:24:29 GMT",
+            "fetched": "2026-12-18T08:03:52+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+            "description": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+            "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 17 Dec 2026 23:57:19 GMT",
+            "fetched": "2026-12-18T08:03:52+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Israelis block roads in violent anti-government protests",
+            "description": "Israeli police used water cannons and stun grenades against anti-government protesters blocking roads in Jerusalem.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israelis-block-roads-in-violent-anti-government-protests?traffic_source=rss",
+            "published": "Fri, 18 Dec 2026 03:53:14 +0000",
+            "fetched": "2026-12-18T08:03:52+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Cuba strengthens defences as US military pressure mounts",
+            "description": "Havana says it has updated plans for possible air strikes as Cuban lawmakers warn against US military intervention.",
+            "url": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts?traffic_source=rss",
+            "published": "Fri, 18 Dec 2026 03:46:28 +0000",
+            "fetched": "2026-12-18T08:03:52+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Romania says it foiled multiple Russian-linked sabotage attempts",
+            "description": "The Defence Ministry says targets included a key NATO airbase, drone and explosives makers, and energy sites.",
+            "url": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts?traffic_source=rss",
+            "published": "Fri, 18 Dec 2026 03:39:16 +0000",
+            "fetched": "2026-12-18T08:03:52+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Yani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088",
+            "published": "2026-12-11T18:00:00Z",
+            "fetched": "2026-12-18T08:03:52+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Marsh 2, Yuma, Arizona",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140",
+            "published": "2026-12-11T07:03:00Z",
+            "fetched": "2026-12-18T08:03:52+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27141",
+            "published": "2026-12-10T11:47:00Z",
+            "fetched": "2026-12-18T08:03:52+03:30"
+        }
+    ]
+}
