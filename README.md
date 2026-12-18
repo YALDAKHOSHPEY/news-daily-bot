@@ -1,16 +1,48 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-18 08:03:52
+**Last Update:** 2026-12-18 09:11:59
 
 **Total News:** 12
 
-**Sources:** NASA, BBC, Al Jazeera, Hacker News
+**Sources:** Al Jazeera, BBC, Hacker News, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. Formally Verifying Signal's Security at the Machine-Code Level
+### 1. The Hacker News community in your city
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://meet.hn">https://meet.hn</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50947153">https://news.ycombinator.com/item?id=50947153</a></p>
+<p>Points: 15</p>
+<p># Comments: 2</p>
+
+🔗 **Read more:** [https://meet.hn](https://meet.hn)
+
+---
+
+### 2. Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.gr.inc/releases/relic">https://www.gr.inc/releases/relic</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50946994">https://news.ycombinator.com/item?id=50946994</a></p>
+<p>Points: 6</p>
+<p># Comments: 2</p>
+
+🔗 **Read more:** [https://www.gr.inc/releases/relic](https://www.gr.inc/releases/relic)
+
+---
+
+### 3. Formally Verifying Signal's Security at the Machine-Code Level
 
 **Source:** Hacker News
 
@@ -19,42 +51,10 @@
 **Description:**
 <p>Article URL: <a href="https://arxiv.org/abs/2612.26424">https://arxiv.org/abs/2612.26424</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50946331">https://news.ycombinator.com/item?id=50946331</a></p>
-<p>Points: 12</p>
-<p># Comments: 0</p>
+<p>Points: 33</p>
+<p># Comments: 7</p>
 
 🔗 **Read more:** [https://arxiv.org/abs/2612.26424](https://arxiv.org/abs/2612.26424)
-
----
-
-### 2. Mathocalypse Tracker
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://defensesindepth.bio/mathocalypse-tracker/">https://defensesindepth.bio/mathocalypse-tracker/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50945279">https://news.ycombinator.com/item?id=50945279</a></p>
-<p>Points: 91</p>
-<p># Comments: 73</p>
-
-🔗 **Read more:** [https://defensesindepth.bio/mathocalypse-tracker/](https://defensesindepth.bio/mathocalypse-tracker/)
-
----
-
-### 3. Π1: Expanding the Horizon of Physical Autonomy
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.pi.website/blog/pi1">https://www.pi.website/blog/pi1</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50945268">https://news.ycombinator.com/item?id=50945268</a></p>
-<p>Points: 66</p>
-<p># Comments: 16</p>
-
-🔗 **Read more:** [https://www.pi.website/blog/pi1](https://www.pi.website/blog/pi1)
 
 ---
 
@@ -97,42 +97,42 @@ The rare rebuke of Trump came hours after he vetoed the bill, arguing it put vic
 
 ---
 
-### 7. Israelis block roads in violent anti-government protests
+### 7. Hundreds left homeless by deadly flooding in Tanzania’s Dar es Salaam
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Israeli police used water cannons and stun grenades against anti-government protesters blocking roads in Jerusalem.
+Heavy rains have killed people and left hundreds homeless in Tanzania’s largest city, Dar es Salaam.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/18/israelis-block-roads-in-violent-anti-government-protests?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/18/israelis-block-roads-in-violent-anti-government-protests?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/18/hundreds-left-homeless-by-deadly-flooding-in-tanzanias-dar-es-salaam?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/18/hundreds-left-homeless-by-deadly-flooding-in-tanzanias-dar-es-salaam?traffic_source=rss)
 
 ---
 
-### 8. Cuba strengthens defences as US military pressure mounts
+### 8. Europe’s far-right movements are gaining power. Can they work together?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Havana says it has updated plans for possible air strikes as Cuban lawmakers warn against US military intervention.
+Far-right leaders gather in Rome but there are splits over Ukraine and EU budget.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts?traffic_source=rss](https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/18/europes-far-right-movements-are-gaining-power-can-they-work-together?traffic_source=rss](https://www.aljazeera.com/news/2026/12/18/europes-far-right-movements-are-gaining-power-can-they-work-together?traffic_source=rss)
 
 ---
 
-### 9. Romania says it foiled multiple Russian-linked sabotage attempts
+### 9. Luigi Mangione to be sentenced for killing US health chief: What to expect
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The Defence Ministry says targets included a key NATO airbase, drone and explosives makers, and energy sites.
+Prosecutors seek life in prison for Mangione, who has admitted to killing UnitedHealthcare CEO Brian Thompson.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts?traffic_source=rss](https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/18/luigi-mangione-to-be-sentenced-for-killing-us-health-chief-what-to-expect?traffic_source=rss](https://www.aljazeera.com/news/2026/12/18/luigi-mangione-to-be-sentenced-for-killing-us-health-chief-what-to-expect?traffic_source=rss)
 
 ---
 

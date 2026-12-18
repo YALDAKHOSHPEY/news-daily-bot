@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-18T09:11:59+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "BBC",
+        "Hacker News",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "The Hacker News community in your city",
+            "description": "<p>Article URL: <a href=\"https://meet.hn\">https://meet.hn</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50947153\">https://news.ycombinator.com/item?id=50947153</a></p>\n<p>Points: 15</p>\n<p># Comments: 2</p>",
+            "url": "https://meet.hn",
+            "published": "Fri, 18 Dec 2026 04:55:30 +0000",
+            "fetched": "2026-12-18T09:11:59+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+            "description": "<p>Article URL: <a href=\"https://www.gr.inc/releases/relic\">https://www.gr.inc/releases/relic</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50946994\">https://news.ycombinator.com/item?id=50946994</a></p>\n<p>Points: 6</p>\n<p># Comments: 2</p>",
+            "url": "https://www.gr.inc/releases/relic",
+            "published": "Fri, 18 Dec 2026 04:32:10 +0000",
+            "fetched": "2026-12-18T09:11:59+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+            "description": "<p>Article URL: <a href=\"https://arxiv.org/abs/2612.26424\">https://arxiv.org/abs/2612.26424</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50946331\">https://news.ycombinator.com/item?id=50946331</a></p>\n<p>Points: 33</p>\n<p># Comments: 7</p>",
+            "url": "https://arxiv.org/abs/2612.26424",
+            "published": "Fri, 18 Dec 2026 02:53:49 +0000",
+            "fetched": "2026-12-18T09:11:59+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+            "description": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
+            "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 17 Dec 2026 20:47:12 GMT",
+            "fetched": "2026-12-18T09:11:59+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "What's in the prime minister's plan?",
+            "description": "The prime minister's plan claims to create a \"clear vision\" for the UK, with announcements on housing, transport and water.",
+            "url": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 17 Dec 2026 14:24:29 GMT",
+            "fetched": "2026-12-18T09:11:59+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+            "description": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+            "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 17 Dec 2026 23:57:19 GMT",
+            "fetched": "2026-12-18T09:11:59+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Hundreds left homeless by deadly flooding in Tanzania’s Dar es Salaam",
+            "description": "Heavy rains have killed people and left hundreds homeless in Tanzania’s largest city, Dar es Salaam.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/hundreds-left-homeless-by-deadly-flooding-in-tanzanias-dar-es-salaam?traffic_source=rss",
+            "published": "Fri, 18 Dec 2026 05:37:03 +0000",
+            "fetched": "2026-12-18T09:11:59+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Europe’s far-right movements are gaining power. Can they work together?",
+            "description": "Far-right leaders gather in Rome but there are splits over Ukraine and EU budget.",
+            "url": "https://www.aljazeera.com/news/2026/12/18/europes-far-right-movements-are-gaining-power-can-they-work-together?traffic_source=rss",
+            "published": "Fri, 18 Dec 2026 05:06:11 +0000",
+            "fetched": "2026-12-18T09:11:59+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Luigi Mangione to be sentenced for killing US health chief: What to expect",
+            "description": "Prosecutors seek life in prison for Mangione, who has admitted to killing UnitedHealthcare CEO Brian Thompson.",
+            "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-to-be-sentenced-for-killing-us-health-chief-what-to-expect?traffic_source=rss",
+            "published": "Fri, 18 Dec 2026 04:54:09 +0000",
+            "fetched": "2026-12-18T09:11:59+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Yani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088",
+            "published": "2026-12-11T18:00:00Z",
+            "fetched": "2026-12-18T09:11:59+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Marsh 2, Yuma, Arizona",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140",
+            "published": "2026-12-11T07:03:00Z",
+            "fetched": "2026-12-18T09:11:59+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27141",
+            "published": "2026-12-10T11:47:00Z",
+            "fetched": "2026-12-18T09:11:59+03:30"
+        }
+    ]
+}
