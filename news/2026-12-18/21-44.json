@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-18T21:44:03+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "BBC",
+        "Hacker News",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Anna's Archive Torrent Swarm Triage",
+            "description": "<p>Article URL: <a href=\"https://project-elyx.github.io/ATor/\">https://project-elyx.github.io/ATor/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50955002\">https://news.ycombinator.com/item?id=50955002</a></p>\n<p>Points: 4</p>\n<p># Comments: 0</p>",
+            "url": "https://project-elyx.github.io/ATor/",
+            "published": "Fri, 18 Dec 2026 18:06:01 +0000",
+            "fetched": "2026-12-18T21:44:03+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "An attack with explosive drones in Colombia on Tuesday left more than 50 injured",
+            "description": "<p>Article URL: <a href=\"https://www.razon.com.mx/mundo/2026/12/15/ataque-con-drones-explosivos-hoy-martes-en-colombia-deja-mas-de-50-heridos/\">https://www.razon.com.mx/mundo/2026/12/15/ataque-con-drones-explosivos-hoy-martes-en-colombia-deja-mas-de-50-heridos/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50954298\">https://news.ycombinator.com/item?id=50954298</a></p>\n<p>Points: 32</p>\n<p># Comments: 19</p>",
+            "url": "https://www.razon.com.mx/mundo/2026/12/15/ataque-con-drones-explosivos-hoy-martes-en-colombia-deja-mas-de-50-heridos/",
+            "published": "Fri, 18 Dec 2026 17:14:45 +0000",
+            "fetched": "2026-12-18T21:44:03+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Ask HN: What is the point of LICENCE in AI age?",
+            "description": "<p>If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding.<p>From a society and legal standpoint, why should anyone respect any licence any more?</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50954030\">https://news.ycombinator.com/item?id=50954030</a></p>\n<p>Points: 29</p>\n<p># Comments: 23</p>",
+            "url": "https://news.ycombinator.com/item?id=50954030",
+            "published": "Fri, 18 Dec 2026 16:59:32 +0000",
+            "fetched": "2026-12-18T21:44:03+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Britain can't be a 'museum state', says Burnham on Lords plans",
+            "description": "The PM tells the BBC his proposals would better represent the whole country - but the Tories say they are a \"distraction\".",
+            "url": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 18 Dec 2026 16:03:19 GMT",
+            "fetched": "2026-12-18T21:44:03+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?",
+            "description": "Andy Burnham faces a huge challenge to get his Lords plan through - a row with the Palace is just the start of it.",
+            "url": "https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 18 Dec 2026 16:36:56 GMT",
+            "fetched": "2026-12-18T21:44:03+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Sir Ranulph Fiennes' wife has power of  attorney suspended over 'welfare concerns'",
+            "description": "Concerns had been raised by relatives about the welfare of the 82-year-old British explorer.",
+            "url": "https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 18 Dec 2026 16:29:25 GMT",
+            "fetched": "2026-12-18T21:44:03+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "US farm bill passes Senate, heads to Trump for signature",
+            "description": "Farm bill passage ends years of gridlock, securing agricultural safety nets and new opportunities for US farmers.",
+            "url": "https://www.aljazeera.com/economy/2026/12/18/us-farm-bill-passes-senate-heads-to-trump-for-signature?traffic_source=rss",
+            "published": "Fri, 18 Dec 2026 17:58:07 +0000",
+            "fetched": "2026-12-18T21:44:03+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Jerusalem Daily: Gaza baby dies from extreme cold",
+            "description": "A 33-day-old Palestinian baby dies from extreme cold in Gaza.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/jerusalem-daily-gaza-baby-dies-from-extreme-cold?traffic_source=rss",
+            "published": "Fri, 18 Dec 2026 17:38:45 +0000",
+            "fetched": "2026-12-18T21:44:03+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Belgian forgery investigators seize thousands of artworks",
+            "description": "Investigation focuses on counterfeits of works by Pablo Picasso, Claude Monet and Salvador Dali, among others.",
+            "url": "https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks?traffic_source=rss",
+            "published": "Fri, 18 Dec 2026 17:04:16 +0000",
+            "fetched": "2026-12-18T21:44:03+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-18T21:44:03+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-18T21:44:03+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire BRR Brood Pond RX, Matagorda, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27299",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-18T21:44:03+03:30"
+        }
+    ]
+}
