@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-18T14:22:35+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "BBC",
+        "Hacker News",
+        "Al Jazeera",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Show HN: Linear Algebra book (with Lean proofs)",
+            "description": "<p>Article URL: <a href=\"https://math3.tamnd.com/read/a1/\">https://math3.tamnd.com/read/a1/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50949129\">https://news.ycombinator.com/item?id=50949129</a></p>\n<p>Points: 9</p>\n<p># Comments: 2</p>",
+            "url": "https://math3.tamnd.com/read/a1/",
+            "published": "Fri, 18 Dec 2026 09:42:33 +0000",
+            "fetched": "2026-12-18T14:22:35+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Show HN: Fredrin.com – The Multiplayer Software Factory",
+            "description": "<p>Article URL: <a href=\"https://www.fredrin.com\">https://www.fredrin.com</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50948678\">https://news.ycombinator.com/item?id=50948678</a></p>\n<p>Points: 17</p>\n<p># Comments: 10</p>",
+            "url": "https://www.fredrin.com",
+            "published": "Fri, 18 Dec 2026 08:48:20 +0000",
+            "fetched": "2026-12-18T14:22:35+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Lies, Damned Lies, and AI Benchmarks",
+            "description": "<p>Article URL: <a href=\"https://hamel.dev/blog/posts/benchmarks/\">https://hamel.dev/blog/posts/benchmarks/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50948647\">https://news.ycombinator.com/item?id=50948647</a></p>\n<p>Points: 46</p>\n<p># Comments: 14</p>",
+            "url": "https://hamel.dev/blog/posts/benchmarks/",
+            "published": "Fri, 18 Dec 2026 08:44:07 +0000",
+            "fetched": "2026-12-18T14:22:35+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Palace statement was 'reasonable', Burnham says",
+            "description": "The prime minister says the statement released by Buckingham Palace following his announcement was \"very reasonable\".",
+            "url": "https://www.bbc.co.uk/news/videos/cx9877qvz432o?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 18 Dec 2026 08:37:28 GMT",
+            "fetched": "2026-12-18T14:22:35+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+            "description": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+            "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 18 Dec 2026 10:44:25 GMT",
+            "fetched": "2026-12-18T14:22:35+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
+            "description": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
+            "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 18 Dec 2026 02:38:57 GMT",
+            "fetched": "2026-12-18T14:22:35+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
+            "description": "A surge in tanker strikes and a US aircraft carrier kept at sea raise questions over how long the US can last.",
+            "url": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss",
+            "published": "Fri, 18 Dec 2026 10:35:35 +0000",
+            "fetched": "2026-12-18T14:22:35+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Ukraine strikes key bridge that connects Russia with Crimea",
+            "description": "Kerch Bridge hit again as Russia says military air defences intercepted 341 Ukrainian drones overnight.",
+            "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
+            "published": "Fri, 18 Dec 2026 10:34:43 +0000",
+            "fetched": "2026-12-18T14:22:35+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "‘I want my brother back’: Families of missing Indian coal miners despair",
+            "description": "Families remain in an agonising vigil behind a security barricade, as the death toll rises to 42 after blast.",
+            "url": "https://www.aljazeera.com/news/2026/12/18/i-want-my-brother-back-families-of-missing-indian-coal-miners-despair?traffic_source=rss",
+            "published": "Fri, 18 Dec 2026 10:32:27 +0000",
+            "fetched": "2026-12-18T14:22:35+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Yani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088",
+            "published": "2026-12-11T18:00:00Z",
+            "fetched": "2026-12-18T14:22:35+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Marsh 2, Yuma, Arizona",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140",
+            "published": "2026-12-11T07:03:00Z",
+            "fetched": "2026-12-18T14:22:35+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27141",
+            "published": "2026-12-10T11:47:00Z",
+            "fetched": "2026-12-18T14:22:35+03:30"
+        }
+    ]
+}

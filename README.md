@@ -1,90 +1,77 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-18 09:11:59
+**Last Update:** 2026-12-18 14:22:35
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, BBC, Hacker News, NASA
+**Sources:** BBC, Hacker News, Al Jazeera, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. The Hacker News community in your city
+### 1. Show HN: Linear Algebra book (with Lean proofs)
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://meet.hn">https://meet.hn</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50947153">https://news.ycombinator.com/item?id=50947153</a></p>
-<p>Points: 15</p>
+<p>Article URL: <a href="https://math3.tamnd.com/read/a1/">https://math3.tamnd.com/read/a1/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50949129">https://news.ycombinator.com/item?id=50949129</a></p>
+<p>Points: 9</p>
 <p># Comments: 2</p>
 
-🔗 **Read more:** [https://meet.hn](https://meet.hn)
+🔗 **Read more:** [https://math3.tamnd.com/read/a1/](https://math3.tamnd.com/read/a1/)
 
 ---
 
-### 2. Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999
+### 2. Show HN: Fredrin.com – The Multiplayer Software Factory
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.gr.inc/releases/relic">https://www.gr.inc/releases/relic</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50946994">https://news.ycombinator.com/item?id=50946994</a></p>
-<p>Points: 6</p>
-<p># Comments: 2</p>
+<p>Article URL: <a href="https://www.fredrin.com">https://www.fredrin.com</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50948678">https://news.ycombinator.com/item?id=50948678</a></p>
+<p>Points: 17</p>
+<p># Comments: 10</p>
 
-🔗 **Read more:** [https://www.gr.inc/releases/relic](https://www.gr.inc/releases/relic)
+🔗 **Read more:** [https://www.fredrin.com](https://www.fredrin.com)
 
 ---
 
-### 3. Formally Verifying Signal's Security at the Machine-Code Level
+### 3. Lies, Damned Lies, and AI Benchmarks
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://arxiv.org/abs/2612.26424">https://arxiv.org/abs/2612.26424</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50946331">https://news.ycombinator.com/item?id=50946331</a></p>
-<p>Points: 33</p>
-<p># Comments: 7</p>
+<p>Article URL: <a href="https://hamel.dev/blog/posts/benchmarks/">https://hamel.dev/blog/posts/benchmarks/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50948647">https://news.ycombinator.com/item?id=50948647</a></p>
+<p>Points: 46</p>
+<p># Comments: 14</p>
 
-🔗 **Read more:** [https://arxiv.org/abs/2612.26424](https://arxiv.org/abs/2612.26424)
+🔗 **Read more:** [https://hamel.dev/blog/posts/benchmarks/](https://hamel.dev/blog/posts/benchmarks/)
 
 ---
 
-### 4. House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details
+### 4. Palace statement was 'reasonable', Burnham says
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.
+The prime minister says the statement released by Buckingham Palace following his announcement was "very reasonable".
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss)
-
----
-
-### 5. What's in the prime minister's plan?
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-The prime minister's plan claims to create a "clear vision" for the UK, with announcements on housing, transport and water.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cx9877qvz432o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cx9877qvz432o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. New Epstein files bill becomes law after US Congress overrides Trump veto
+### 5. Trump says he has 'nothing to hide' after Congress overrides Epstein files veto
 
 **Source:** BBC
 
@@ -97,42 +84,55 @@ The rare rebuke of Trump came hours after he vetoed the bill, arguing it put vic
 
 ---
 
-### 7. Hundreds left homeless by deadly flooding in Tanzania’s Dar es Salaam
+### 6. Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down
 
-**Source:** Al Jazeera
+**Source:** BBC
 
 **Category:** world
 
 **Description:**
-Heavy rains have killed people and left hundreds homeless in Tanzania’s largest city, Dar es Salaam.
+Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/18/hundreds-left-homeless-by-deadly-flooding-in-tanzanias-dar-es-salaam?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/18/hundreds-left-homeless-by-deadly-flooding-in-tanzanias-dar-es-salaam?traffic_source=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 8. Europe’s far-right movements are gaining power. Can they work together?
+### 7. How long can US hold out in Hormuz as Iran pushes back against blockade?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Far-right leaders gather in Rome but there are splits over Ukraine and EU budget.
+A surge in tanker strikes and a US aircraft carrier kept at sea raise questions over how long the US can last.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/18/europes-far-right-movements-are-gaining-power-can-they-work-together?traffic_source=rss](https://www.aljazeera.com/news/2026/12/18/europes-far-right-movements-are-gaining-power-can-they-work-together?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss](https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss)
 
 ---
 
-### 9. Luigi Mangione to be sentenced for killing US health chief: What to expect
+### 8. Ukraine strikes key bridge that connects Russia with Crimea
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Prosecutors seek life in prison for Mangione, who has admitted to killing UnitedHealthcare CEO Brian Thompson.
+Kerch Bridge hit again as Russia says military air defences intercepted 341 Ukrainian drones overnight.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/18/luigi-mangione-to-be-sentenced-for-killing-us-health-chief-what-to-expect?traffic_source=rss](https://www.aljazeera.com/news/2026/12/18/luigi-mangione-to-be-sentenced-for-killing-us-health-chief-what-to-expect?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss](https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss)
+
+---
+
+### 9. ‘I want my brother back’: Families of missing Indian coal miners despair
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Families remain in an agonising vigil behind a security barricade, as the death toll rises to 42 after blast.
+
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/18/i-want-my-brother-back-families-of-missing-indian-coal-miners-despair?traffic_source=rss](https://www.aljazeera.com/news/2026/12/18/i-want-my-brother-back-families-of-missing-indian-coal-miners-despair?traffic_source=rss)
 
 ---
 
