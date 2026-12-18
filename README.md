@@ -1,10 +1,10 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-18 03:13:25
+**Last Update:** 2026-12-18 03:30:08
 
 **Total News:** 12
 
-**Sources:** BBC, Hacker News, NASA, Al Jazeera
+**Sources:** Al Jazeera, Hacker News, BBC, NASA
 
 ---
 
@@ -19,8 +19,8 @@
 **Description:**
 <p>Article URL: <a href="https://github.com/FedNazar/KittenRed">https://github.com/FedNazar/KittenRed</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50944081">https://news.ycombinator.com/item?id=50944081</a></p>
-<p>Points: 16</p>
-<p># Comments: 3</p>
+<p>Points: 18</p>
+<p># Comments: 5</p>
 
 🔗 **Read more:** [https://github.com/FedNazar/KittenRed](https://github.com/FedNazar/KittenRed)
 
@@ -35,26 +35,26 @@
 **Description:**
 <p>Article URL: <a href="https://www.pangram.com/blog/false-positive-bounty-update-2026">https://www.pangram.com/blog/false-positive-bounty-update-2026</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50944080">https://news.ycombinator.com/item?id=50944080</a></p>
-<p>Points: 73</p>
-<p># Comments: 20</p>
+<p>Points: 95</p>
+<p># Comments: 37</p>
 
 🔗 **Read more:** [https://www.pangram.com/blog/false-positive-bounty-update-2026](https://www.pangram.com/blog/false-positive-bounty-update-2026)
 
 ---
 
-### 3. Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows
+### 3. Show HN: Dotplane, SQL editor with built-in data analysis
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://lukstei.com/dsh-plugins/">https://lukstei.com/dsh-plugins/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50943885">https://news.ycombinator.com/item?id=50943885</a></p>
-<p>Points: 11</p>
-<p># Comments: 1</p>
+<p>Article URL: <a href="https://dotplane.ai/app">https://dotplane.ai/app</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50944071">https://news.ycombinator.com/item?id=50944071</a></p>
+<p>Points: 6</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://lukstei.com/dsh-plugins/](https://lukstei.com/dsh-plugins/)
+🔗 **Read more:** [https://dotplane.ai/app](https://dotplane.ai/app)
 
 ---
 
