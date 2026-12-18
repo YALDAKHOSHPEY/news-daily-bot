@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-19T01:45:16+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "Hacker News",
+        "BBC",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "The Issue with Nvidia No One Is Talking About",
+            "description": "<p>Article URL: <a href=\"https://www.meidasplus.com/p/the-issue-with-nvidia-no-one-is-talking\">https://www.meidasplus.com/p/the-issue-with-nvidia-no-one-is-talking</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50957659\">https://news.ycombinator.com/item?id=50957659</a></p>\n<p>Points: 8</p>\n<p># Comments: 1</p>",
+            "url": "https://www.meidasplus.com/p/the-issue-with-nvidia-no-one-is-talking",
+            "published": "Fri, 18 Dec 2026 21:36:10 +0000",
+            "fetched": "2026-12-19T01:45:16+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+            "description": "<p>Article URL: <a href=\"https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/\">https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50957554\">https://news.ycombinator.com/item?id=50957554</a></p>\n<p>Points: 39</p>\n<p># Comments: 0</p>",
+            "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/",
+            "published": "Fri, 18 Dec 2026 21:27:37 +0000",
+            "fetched": "2026-12-19T01:45:16+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Muse Glimmer 30B",
+            "description": "<p>Article URL: <a href=\"https://dev.meta.ai/models/muse-glimmer\">https://dev.meta.ai/models/muse-glimmer</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50957517\">https://news.ycombinator.com/item?id=50957517</a></p>\n<p>Points: 9</p>\n<p># Comments: 1</p>",
+            "url": "https://dev.meta.ai/models/muse-glimmer",
+            "published": "Fri, 18 Dec 2026 21:24:54 +0000",
+            "fetched": "2026-12-19T01:45:16+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Britain can't be a 'museum state', says Burnham on Lords plans",
+            "description": "The PM tells the BBC his proposals would better represent the whole country - but the Tories say they are a \"distraction\".",
+            "url": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 18 Dec 2026 16:03:19 GMT",
+            "fetched": "2026-12-19T01:45:16+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?",
+            "description": "Andy Burnham faces a huge challenge to get his Lords plan through - a row with the Palace is just the start of it.",
+            "url": "https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 18 Dec 2026 16:36:56 GMT",
+            "fetched": "2026-12-19T01:45:16+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Sir Ranulph Fiennes' wife has power of  attorney suspended over 'welfare concerns'",
+            "description": "Concerns had been raised by relatives about the welfare of the 82-year-old British explorer.",
+            "url": "https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 18 Dec 2026 20:19:17 GMT",
+            "fetched": "2026-12-19T01:45:16+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "China launches new remote sensing satellite",
+            "description": "China launched a new remote sensing satellite which will be used primarily for land surveying and crop yield estimation.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/china-launches-new-remote-sensing-satellite?traffic_source=rss",
+            "published": "Fri, 18 Dec 2026 22:02:14 +0000",
+            "fetched": "2026-12-19T01:45:16+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Luigi Mangione sentenced to over 35 years after health exec killing",
+            "description": "The case has fuelled a broader debate over public anger towards the US healthcare industry.",
+            "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
+            "published": "Fri, 18 Dec 2026 21:38:49 +0000",
+            "fetched": "2026-12-19T01:45:16+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "UN approves UNIFIL withdrawal from Lebanon after nearly 50 years",
+            "description": "The UN Security Council has approved a resolution setting out the withdrawal of UNIFIL peacekeepers from Lebanon.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss",
+            "published": "Fri, 18 Dec 2026 21:34:12 +0000",
+            "fetched": "2026-12-19T01:45:16+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-19T01:45:16+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-19T01:45:16+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire BRR Brood Pond RX, Matagorda, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27299",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-19T01:45:16+03:30"
+        }
+    ]
+}
