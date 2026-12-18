@@ -1,32 +1,48 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-18 14:22:35
+**Last Update:** 2026-12-18 16:37:55
 
 **Total News:** 12
 
-**Sources:** BBC, Hacker News, Al Jazeera, NASA
+**Sources:** Al Jazeera, NASA, Hacker News, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Show HN: Linear Algebra book (with Lean proofs)
+### 1. Show HN: Everything Is Shit Now
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://math3.tamnd.com/read/a1/">https://math3.tamnd.com/read/a1/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50949129">https://news.ycombinator.com/item?id=50949129</a></p>
-<p>Points: 9</p>
+<p>Article URL: <a href="https://enshittification.peng.ly/">https://enshittification.peng.ly/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50950460">https://news.ycombinator.com/item?id=50950460</a></p>
+<p>Points: 17</p>
 <p># Comments: 2</p>
 
-🔗 **Read more:** [https://math3.tamnd.com/read/a1/](https://math3.tamnd.com/read/a1/)
+🔗 **Read more:** [https://enshittification.peng.ly/](https://enshittification.peng.ly/)
 
 ---
 
-### 2. Show HN: Fredrin.com – The Multiplayer Software Factory
+### 2. IP address retention by ISPs approved in Germany
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328">https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50950000">https://news.ycombinator.com/item?id=50950000</a></p>
+<p>Points: 143</p>
+<p># Comments: 86</p>
+
+🔗 **Read more:** [https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328](https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328)
+
+---
+
+### 3. Show HN: Fredrin.com – The Multiplayer Software Factory
 
 **Source:** Hacker News
 
@@ -35,26 +51,10 @@
 **Description:**
 <p>Article URL: <a href="https://www.fredrin.com">https://www.fredrin.com</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50948678">https://news.ycombinator.com/item?id=50948678</a></p>
-<p>Points: 17</p>
-<p># Comments: 10</p>
+<p>Points: 28</p>
+<p># Comments: 19</p>
 
 🔗 **Read more:** [https://www.fredrin.com](https://www.fredrin.com)
-
----
-
-### 3. Lies, Damned Lies, and AI Benchmarks
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://hamel.dev/blog/posts/benchmarks/">https://hamel.dev/blog/posts/benchmarks/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50948647">https://news.ycombinator.com/item?id=50948647</a></p>
-<p>Points: 46</p>
-<p># Comments: 14</p>
-
-🔗 **Read more:** [https://hamel.dev/blog/posts/benchmarks/](https://hamel.dev/blog/posts/benchmarks/)
 
 ---
 
@@ -97,42 +97,42 @@ Between a fierce rebuke on a Epstein bill and his commerce secretary being grill
 
 ---
 
-### 7. How long can US hold out in Hormuz as Iran pushes back against blockade?
+### 7. Pochettino seeks ‘whole package’ in January to save Man Utd from relegation
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A surge in tanker strikes and a US aircraft carrier kept at sea raise questions over how long the US can last.
+United face the realistic prospect of slipping to the bottom of the league when they travel to Arsenal on Sunday.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss](https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/18/pochettino-seeks-whole-package-in-january-to-save-man-utd-from-relegation?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/18/pochettino-seeks-whole-package-in-january-to-save-man-utd-from-relegation?traffic_source=rss)
 
 ---
 
-### 8. Ukraine strikes key bridge that connects Russia with Crimea
+### 8. Putin defends war. Days later, Ukraine hits his prized Crimea bridge
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Kerch Bridge hit again as Russia says military air defences intercepted 341 Ukrainian drones overnight.
+Meanwhile, Russian troops appear to be failing to gain territory and losing forward positions.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss](https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield?traffic_source=rss](https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield?traffic_source=rss)
 
 ---
 
-### 9. ‘I want my brother back’: Families of missing Indian coal miners despair
+### 9. Month-old baby girl dies from cold in Gaza amid Israel’s ongoing blockade
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Families remain in an agonising vigil behind a security barricade, as the death toll rises to 42 after blast.
+Raja Abu Hatab is third infant in Gaza to die from extreme cold this winter, as officials warn figure is likely to rise.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/18/i-want-my-brother-back-families-of-missing-indian-coal-miners-despair?traffic_source=rss](https://www.aljazeera.com/news/2026/12/18/i-want-my-brother-back-families-of-missing-indian-coal-miners-despair?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade?traffic_source=rss](https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade?traffic_source=rss)
 
 ---
 

@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-18T16:37:55+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "NASA",
+        "Hacker News",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Show HN: Everything Is Shit Now",
+            "description": "<p>Article URL: <a href=\"https://enshittification.peng.ly/\">https://enshittification.peng.ly/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50950460\">https://news.ycombinator.com/item?id=50950460</a></p>\n<p>Points: 17</p>\n<p># Comments: 2</p>",
+            "url": "https://enshittification.peng.ly/",
+            "published": "Fri, 18 Dec 2026 12:24:05 +0000",
+            "fetched": "2026-12-18T16:37:55+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "IP address retention by ISPs approved in Germany",
+            "description": "<p>Article URL: <a href=\"https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328\">https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50950000\">https://news.ycombinator.com/item?id=50950000</a></p>\n<p>Points: 143</p>\n<p># Comments: 86</p>",
+            "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+            "published": "Fri, 18 Dec 2026 11:30:32 +0000",
+            "fetched": "2026-12-18T16:37:55+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Show HN: Fredrin.com – The Multiplayer Software Factory",
+            "description": "<p>Article URL: <a href=\"https://www.fredrin.com\">https://www.fredrin.com</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50948678\">https://news.ycombinator.com/item?id=50948678</a></p>\n<p>Points: 28</p>\n<p># Comments: 19</p>",
+            "url": "https://www.fredrin.com",
+            "published": "Fri, 18 Dec 2026 08:48:20 +0000",
+            "fetched": "2026-12-18T16:37:55+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Palace statement was 'reasonable', Burnham says",
+            "description": "The prime minister says the statement released by Buckingham Palace following his announcement was \"very reasonable\".",
+            "url": "https://www.bbc.co.uk/news/videos/cx9877qvz432o?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 18 Dec 2026 08:37:28 GMT",
+            "fetched": "2026-12-18T16:37:55+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+            "description": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+            "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 18 Dec 2026 10:44:25 GMT",
+            "fetched": "2026-12-18T16:37:55+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
+            "description": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
+            "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 18 Dec 2026 02:38:57 GMT",
+            "fetched": "2026-12-18T16:37:55+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Pochettino seeks ‘whole package’ in January to save Man Utd from relegation",
+            "description": "United face the realistic prospect of slipping to the bottom of the league when they travel to Arsenal on Sunday.",
+            "url": "https://www.aljazeera.com/sports/2026/12/18/pochettino-seeks-whole-package-in-january-to-save-man-utd-from-relegation?traffic_source=rss",
+            "published": "Fri, 18 Dec 2026 12:31:23 +0000",
+            "fetched": "2026-12-18T16:37:55+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge",
+            "description": "Meanwhile, Russian troops appear to be failing to gain territory and losing forward positions.",
+            "url": "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield?traffic_source=rss",
+            "published": "Fri, 18 Dec 2026 12:30:46 +0000",
+            "fetched": "2026-12-18T16:37:55+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Month-old baby girl dies from cold in Gaza amid Israel’s ongoing blockade",
+            "description": "Raja Abu Hatab is third infant in Gaza to die from extreme cold this winter, as officials warn figure is likely to rise.",
+            "url": "https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade?traffic_source=rss",
+            "published": "Fri, 18 Dec 2026 12:17:57 +0000",
+            "fetched": "2026-12-18T16:37:55+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Yani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088",
+            "published": "2026-12-11T18:00:00Z",
+            "fetched": "2026-12-18T16:37:55+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Marsh 2, Yuma, Arizona",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140",
+            "published": "2026-12-11T07:03:00Z",
+            "fetched": "2026-12-18T16:37:55+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27141",
+            "published": "2026-12-10T11:47:00Z",
+            "fetched": "2026-12-18T16:37:55+03:30"
+        }
+    ]
+}
