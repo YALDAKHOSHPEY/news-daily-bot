@@ -1,0 +1,93 @@
+{
+    "update_time": "2026-12-18T20:03:09+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 9,
+    "sources_used": [
+        "Al Jazeera",
+        "Hacker News",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "GPT‑Live‑1.2 with full-duplex video",
+            "description": "<p>Article URL: <a href=\"https://openai.com/index/introducing-gpt-live-1-2/\">https://openai.com/index/introducing-gpt-live-1-2/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50953208\">https://news.ycombinator.com/item?id=50953208</a></p>\n<p>Points: 46</p>\n<p># Comments: 2</p>",
+            "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+            "published": "Fri, 18 Dec 2026 16:04:39 +0000",
+            "fetched": "2026-12-18T20:03:09+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Nvidia's Smooth Profit Margins Deserve More Scrutiny",
+            "description": "<p>Article URL: <a href=\"https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138\">https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50952722\">https://news.ycombinator.com/item?id=50952722</a></p>\n<p>Points: 17</p>\n<p># Comments: 0</p>",
+            "url": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138",
+            "published": "Fri, 18 Dec 2026 15:26:17 +0000",
+            "fetched": "2026-12-18T20:03:09+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Astra 6.3 solves the mystery of blues guitarist Robert Johnson",
+            "description": "<p>Article URL: <a href=\"https://jessewaites.com/blog/post/robert-johnson\">https://jessewaites.com/blog/post/robert-johnson</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50952582\">https://news.ycombinator.com/item?id=50952582</a></p>\n<p>Points: 59</p>\n<p># Comments: 41</p>",
+            "url": "https://jessewaites.com/blog/post/robert-johnson",
+            "published": "Fri, 18 Dec 2026 15:15:43 +0000",
+            "fetched": "2026-12-18T20:03:09+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Britain can't be a 'museum state', says Burnham on Lords plans",
+            "description": "The PM tells the BBC his proposals would better represent the whole country - but the Tories say they are a \"distraction\".",
+            "url": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 18 Dec 2026 16:03:19 GMT",
+            "fetched": "2026-12-18T20:03:09+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Why has the King got involved in Burnham's Lords plan?",
+            "description": "The prime minister's 10-year plan, announced on Thursday, prompted a rare response from Buckingham Palace.",
+            "url": "https://www.bbc.co.uk/news/videos/cjlyddyg22rxo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 18 Dec 2026 13:00:09 GMT",
+            "fetched": "2026-12-18T20:03:09+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Sir Ranulph Fiennes' wife has power of  attorney suspended over 'welfare concerns'",
+            "description": "Concerns had been raised by relatives about the welfare of the 82-year-old British explorer.",
+            "url": "https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 18 Dec 2026 16:29:25 GMT",
+            "fetched": "2026-12-18T20:03:09+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Argentine lawmaker tears UK flag during Falklands debate",
+            "description": "An Argentine opposition lawmaker and Falklands war veteran, Aldo Leiva, tore up the UK flag in parliament.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/argentine-lawmaker-tears-uk-flag-during-falklands-debate?traffic_source=rss",
+            "published": "Fri, 18 Dec 2026 15:38:16 +0000",
+            "fetched": "2026-12-18T20:03:09+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "WHO chief urges end to conflict complicating Congo’s bid to beat Ebola",
+            "description": "Attacks on health centres and displacement hinder efforts to contain outbreak, which has killed more than 6,600 people.",
+            "url": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola?traffic_source=rss",
+            "published": "Fri, 18 Dec 2026 15:33:47 +0000",
+            "fetched": "2026-12-18T20:03:09+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Boat sinks off Italy’s Lampedusa killing at least 15 migrants",
+            "description": "Dinghy with 49 aboard set off from Libya before hitting rocks off the Italian island.",
+            "url": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss",
+            "published": "Fri, 18 Dec 2026 14:55:45 +0000",
+            "fetched": "2026-12-18T20:03:09+03:30"
+        }
+    ]
+}

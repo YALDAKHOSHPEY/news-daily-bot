@@ -1,177 +1,138 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-18 16:37:55
+**Last Update:** 2026-12-18 20:03:09
 
-**Total News:** 12
+**Total News:** 9
 
-**Sources:** Al Jazeera, NASA, Hacker News, BBC
+**Sources:** Al Jazeera, Hacker News, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Show HN: Everything Is Shit Now
+### 1. GPT‑Live‑1.2 with full-duplex video
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://enshittification.peng.ly/">https://enshittification.peng.ly/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50950460">https://news.ycombinator.com/item?id=50950460</a></p>
-<p>Points: 17</p>
+<p>Article URL: <a href="https://openai.com/index/introducing-gpt-live-1-2/">https://openai.com/index/introducing-gpt-live-1-2/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50953208">https://news.ycombinator.com/item?id=50953208</a></p>
+<p>Points: 46</p>
 <p># Comments: 2</p>
 
-🔗 **Read more:** [https://enshittification.peng.ly/](https://enshittification.peng.ly/)
+🔗 **Read more:** [https://openai.com/index/introducing-gpt-live-1-2/](https://openai.com/index/introducing-gpt-live-1-2/)
 
 ---
 
-### 2. IP address retention by ISPs approved in Germany
+### 2. Nvidia's Smooth Profit Margins Deserve More Scrutiny
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328">https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50950000">https://news.ycombinator.com/item?id=50950000</a></p>
-<p>Points: 143</p>
-<p># Comments: 86</p>
+<p>Article URL: <a href="https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138">https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50952722">https://news.ycombinator.com/item?id=50952722</a></p>
+<p>Points: 17</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328](https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328)
+🔗 **Read more:** [https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138](https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138)
 
 ---
 
-### 3. Show HN: Fredrin.com – The Multiplayer Software Factory
+### 3. Astra 6.3 solves the mystery of blues guitarist Robert Johnson
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.fredrin.com">https://www.fredrin.com</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50948678">https://news.ycombinator.com/item?id=50948678</a></p>
-<p>Points: 28</p>
-<p># Comments: 19</p>
+<p>Article URL: <a href="https://jessewaites.com/blog/post/robert-johnson">https://jessewaites.com/blog/post/robert-johnson</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50952582">https://news.ycombinator.com/item?id=50952582</a></p>
+<p>Points: 59</p>
+<p># Comments: 41</p>
 
-🔗 **Read more:** [https://www.fredrin.com](https://www.fredrin.com)
+🔗 **Read more:** [https://jessewaites.com/blog/post/robert-johnson](https://jessewaites.com/blog/post/robert-johnson)
 
 ---
 
-### 4. Palace statement was 'reasonable', Burnham says
+### 4. Britain can't be a 'museum state', says Burnham on Lords plans
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The prime minister says the statement released by Buckingham Palace following his announcement was "very reasonable".
+The PM tells the BBC his proposals would better represent the whole country - but the Tories say they are a "distraction".
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cx9877qvz432o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cx9877qvz432o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Trump says he has 'nothing to hide' after Congress overrides Epstein files veto
+### 5. Why has the King got involved in Burnham's Lords plan?
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal "attack".
+The prime minister's 10-year plan, announced on Thursday, prompted a rare response from Buckingham Palace.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cjlyddyg22rxo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cjlyddyg22rxo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down
+### 6. Sir Ranulph Fiennes' wife has power of  attorney suspended over 'welfare concerns'
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.
+Concerns had been raised by relatives about the welfare of the 82-year-old British explorer.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Pochettino seeks ‘whole package’ in January to save Man Utd from relegation
+### 7. Argentine lawmaker tears UK flag during Falklands debate
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-United face the realistic prospect of slipping to the bottom of the league when they travel to Arsenal on Sunday.
+An Argentine opposition lawmaker and Falklands war veteran, Aldo Leiva, tore up the UK flag in parliament.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/18/pochettino-seeks-whole-package-in-january-to-save-man-utd-from-relegation?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/18/pochettino-seeks-whole-package-in-january-to-save-man-utd-from-relegation?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/18/argentine-lawmaker-tears-uk-flag-during-falklands-debate?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/18/argentine-lawmaker-tears-uk-flag-during-falklands-debate?traffic_source=rss)
 
 ---
 
-### 8. Putin defends war. Days later, Ukraine hits his prized Crimea bridge
+### 8. WHO chief urges end to conflict complicating Congo’s bid to beat Ebola
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Meanwhile, Russian troops appear to be failing to gain territory and losing forward positions.
+Attacks on health centres and displacement hinder efforts to contain outbreak, which has killed more than 6,600 people.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield?traffic_source=rss](https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola?traffic_source=rss](https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola?traffic_source=rss)
 
 ---
 
-### 9. Month-old baby girl dies from cold in Gaza amid Israel’s ongoing blockade
+### 9. Boat sinks off Italy’s Lampedusa killing at least 15 migrants
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Raja Abu Hatab is third infant in Gaza to die from extreme cold this winter, as officials warn figure is likely to rise.
+Dinghy with 49 aboard set off from Libya before hitting rocks off the Italian island.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade?traffic_source=rss](https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade?traffic_source=rss)
-
----
-
-### 10. Tropical Cyclone Yani
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Severe Storms
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088)
-
----
-
-### 11. Wildfire Marsh 2, Yuma, Arizona
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140)
-
----
-
-### 12. Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27141](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27141)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss](https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss)
 
 ---
 
