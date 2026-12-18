@@ -1,61 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-18 21:44:03
+**Last Update:** 2026-12-19 00:23:14
 
 **Total News:** 12
 
-**Sources:** NASA, BBC, Hacker News, Al Jazeera
+**Sources:** Al Jazeera, NASA, Hacker News, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Anna's Archive Torrent Swarm Triage
+### 1. I resigned from Google today. I ran the AI interpretability team for 3 years
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://project-elyx.github.io/ATor/">https://project-elyx.github.io/ATor/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50955002">https://news.ycombinator.com/item?id=50955002</a></p>
-<p>Points: 4</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://twitter.com/NeelNanda5/status/2134011578966216936">https://twitter.com/NeelNanda5/status/2134011578966216936</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50956920">https://news.ycombinator.com/item?id=50956920</a></p>
+<p>Points: 36</p>
+<p># Comments: 17</p>
 
-🔗 **Read more:** [https://project-elyx.github.io/ATor/](https://project-elyx.github.io/ATor/)
+🔗 **Read more:** [https://twitter.com/NeelNanda5/status/2134011578966216936](https://twitter.com/NeelNanda5/status/2134011578966216936)
 
 ---
 
-### 2. An attack with explosive drones in Colombia on Tuesday left more than 50 injured
+### 2. Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.razon.com.mx/mundo/2026/12/15/ataque-con-drones-explosivos-hoy-martes-en-colombia-deja-mas-de-50-heridos/">https://www.razon.com.mx/mundo/2026/12/15/ataque-con-drones-explosivos-hoy-martes-en-colombia-deja-mas-de-50-heridos/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50954298">https://news.ycombinator.com/item?id=50954298</a></p>
-<p>Points: 32</p>
-<p># Comments: 19</p>
+<p>Article URL: <a href="https://github.com/V3sr/chonk.cpp">https://github.com/V3sr/chonk.cpp</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50956530">https://news.ycombinator.com/item?id=50956530</a></p>
+<p>Points: 22</p>
+<p># Comments: 6</p>
 
-🔗 **Read more:** [https://www.razon.com.mx/mundo/2026/12/15/ataque-con-drones-explosivos-hoy-martes-en-colombia-deja-mas-de-50-heridos/](https://www.razon.com.mx/mundo/2026/12/15/ataque-con-drones-explosivos-hoy-martes-en-colombia-deja-mas-de-50-heridos/)
+🔗 **Read more:** [https://github.com/V3sr/chonk.cpp](https://github.com/V3sr/chonk.cpp)
 
 ---
 
-### 3. Ask HN: What is the point of LICENCE in AI age?
+### 3. M 7.1 – East of Hokkaido, Japan
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding.<p>From a society and legal standpoint, why should anyone respect any licence any more?</p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50954030">https://news.ycombinator.com/item?id=50954030</a></p>
-<p>Points: 29</p>
-<p># Comments: 23</p>
+<p>Article URL: <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive">https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50955630">https://news.ycombinator.com/item?id=50955630</a></p>
+<p>Points: 109</p>
+<p># Comments: 20</p>
 
-🔗 **Read more:** [https://news.ycombinator.com/item?id=50954030](https://news.ycombinator.com/item?id=50954030)
+🔗 **Read more:** [https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive)
 
 ---
 
@@ -98,42 +97,42 @@ Concerns had been raised by relatives about the welfare of the 82-year-old Briti
 
 ---
 
-### 7. US farm bill passes Senate, heads to Trump for signature
+### 7. How tricky will it be to scrap the House of Lords?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Farm bill passage ends years of gridlock, securing agricultural safety nets and new opportunities for US farmers.
+UK PM Andy Burnham&#039;s surprise announcement raises rare royal reaction to political question.
 
-🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/18/us-farm-bill-passes-senate-heads-to-trump-for-signature?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/18/us-farm-bill-passes-senate-heads-to-trump-for-signature?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/inside-story/2026/12/18/how-tricky-will-it-be-to-scrap-the-house-of-lords?traffic_source=rss](https://www.aljazeera.com/video/inside-story/2026/12/18/how-tricky-will-it-be-to-scrap-the-house-of-lords?traffic_source=rss)
 
 ---
 
-### 8. Jerusalem Daily: Gaza baby dies from extreme cold
+### 8. Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A 33-day-old Palestinian baby dies from extreme cold in Gaza.
+Israeli Prime Minister Gadi Eisenkot says Israeli troops will stay in Gaza.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/18/jerusalem-daily-gaza-baby-dies-from-extreme-cold?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/18/jerusalem-daily-gaza-baby-dies-from-extreme-cold?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss)
 
 ---
 
-### 9. Belgian forgery investigators seize thousands of artworks
+### 9. Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Investigation focuses on counterfeits of works by Pablo Picasso, Claude Monet and Salvador Dali, among others.
+PM says deal will help avert a security vacuum, but rues lack of permanent ceasefire agreement from Israel.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks?traffic_source=rss](https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss](https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss)
 
 ---
 

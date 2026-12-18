@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-19T00:23:14+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "NASA",
+        "Hacker News",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+            "description": "<p>Article URL: <a href=\"https://twitter.com/NeelNanda5/status/2134011578966216936\">https://twitter.com/NeelNanda5/status/2134011578966216936</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50956920\">https://news.ycombinator.com/item?id=50956920</a></p>\n<p>Points: 36</p>\n<p># Comments: 17</p>",
+            "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+            "published": "Fri, 18 Dec 2026 20:30:37 +0000",
+            "fetched": "2026-12-19T00:23:14+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+            "description": "<p>Article URL: <a href=\"https://github.com/V3sr/chonk.cpp\">https://github.com/V3sr/chonk.cpp</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50956530\">https://news.ycombinator.com/item?id=50956530</a></p>\n<p>Points: 22</p>\n<p># Comments: 6</p>",
+            "url": "https://github.com/V3sr/chonk.cpp",
+            "published": "Fri, 18 Dec 2026 19:57:18 +0000",
+            "fetched": "2026-12-19T00:23:14+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "M 7.1 – East of Hokkaido, Japan",
+            "description": "<p>Article URL: <a href=\"https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive\">https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50955630\">https://news.ycombinator.com/item?id=50955630</a></p>\n<p>Points: 109</p>\n<p># Comments: 20</p>",
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+            "published": "Fri, 18 Dec 2026 18:48:12 +0000",
+            "fetched": "2026-12-19T00:23:14+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Britain can't be a 'museum state', says Burnham on Lords plans",
+            "description": "The PM tells the BBC his proposals would better represent the whole country - but the Tories say they are a \"distraction\".",
+            "url": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 18 Dec 2026 16:03:19 GMT",
+            "fetched": "2026-12-19T00:23:14+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?",
+            "description": "Andy Burnham faces a huge challenge to get his Lords plan through - a row with the Palace is just the start of it.",
+            "url": "https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 18 Dec 2026 16:36:56 GMT",
+            "fetched": "2026-12-19T00:23:14+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Sir Ranulph Fiennes' wife has power of  attorney suspended over 'welfare concerns'",
+            "description": "Concerns had been raised by relatives about the welfare of the 82-year-old British explorer.",
+            "url": "https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 18 Dec 2026 20:19:17 GMT",
+            "fetched": "2026-12-19T00:23:14+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "How tricky will it be to scrap the House of Lords?",
+            "description": "UK PM Andy Burnham&#039;s surprise announcement raises rare royal reaction to political question.",
+            "url": "https://www.aljazeera.com/video/inside-story/2026/12/18/how-tricky-will-it-be-to-scrap-the-house-of-lords?traffic_source=rss",
+            "published": "Fri, 18 Dec 2026 20:08:53 +0000",
+            "fetched": "2026-12-19T00:23:14+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
+            "description": "Israeli Prime Minister Gadi Eisenkot says Israeli troops will stay in Gaza.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
+            "published": "Fri, 18 Dec 2026 20:06:49 +0000",
+            "fetched": "2026-12-19T00:23:14+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
+            "description": "PM says deal will help avert a security vacuum, but rues lack of permanent ceasefire agreement from Israel.",
+            "url": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
+            "published": "Fri, 18 Dec 2026 20:06:01 +0000",
+            "fetched": "2026-12-19T00:23:14+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-19T00:23:14+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-19T00:23:14+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire BRR Brood Pond RX, Matagorda, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27299",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-19T00:23:14+03:30"
+        }
+    ]
+}
