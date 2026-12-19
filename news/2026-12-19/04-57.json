@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-19T04:57:53+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "Hacker News",
+        "Al Jazeera",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Three bugs in Anthropic's verified Rattle parser",
+            "description": "<p>Article URL: <a href=\"https://modulovalue.com/blog/bugs-in-a-verified-parser/\">https://modulovalue.com/blog/bugs-in-a-verified-parser/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50958822\">https://news.ycombinator.com/item?id=50958822</a></p>\n<p>Points: 208</p>\n<p># Comments: 50</p>",
+            "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+            "published": "Fri, 18 Dec 2026 23:17:24 +0000",
+            "fetched": "2026-12-19T04:57:53+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
+            "description": "<p>Article URL: <a href=\"https://arxiv.org/abs/2612.14168\">https://arxiv.org/abs/2612.14168</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50958793\">https://news.ycombinator.com/item?id=50958793</a></p>\n<p>Points: 17</p>\n<p># Comments: 2</p>",
+            "url": "https://arxiv.org/abs/2612.14168",
+            "published": "Fri, 18 Dec 2026 23:14:46 +0000",
+            "fetched": "2026-12-19T04:57:53+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+            "description": "<p>Article URL: <a href=\"https://arxiv.org/abs/2612.28930\">https://arxiv.org/abs/2612.28930</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50958326\">https://news.ycombinator.com/item?id=50958326</a></p>\n<p>Points: 29</p>\n<p># Comments: 1</p>",
+            "url": "https://arxiv.org/abs/2612.28930",
+            "published": "Fri, 18 Dec 2026 22:32:29 +0000",
+            "fetched": "2026-12-19T04:57:53+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+            "description": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+            "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 18 Dec 2026 23:54:54 GMT",
+            "fetched": "2026-12-19T04:57:53+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Married at First Sight UK cast members urge Ofcom to investigate show",
+            "description": "The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny.",
+            "url": "https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 19 Dec 2026 00:27:37 GMT",
+            "fetched": "2026-12-19T04:57:53+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Britain can't be a 'museum state', says Burnham on Lords plans",
+            "description": "The PM tells the BBC his proposals would better represent the whole country - but the Tories say they are a \"distraction\".",
+            "url": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 18 Dec 2026 16:03:19 GMT",
+            "fetched": "2026-12-19T04:57:53+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Death toll from mudslide in Peruvian Andes rises to 21",
+            "description": "Rescue teams are searching for 11 people still missing after a torrent of mud and rock swept through Huancavelica.",
+            "url": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss",
+            "published": "Sat, 19 Dec 2026 01:08:07 +0000",
+            "fetched": "2026-12-19T04:57:53+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Trump threatens to pull US troops in meeting with South Korean leader",
+            "description": "Trump threatens to pull US troops in meeting with South Korean leader",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
+            "published": "Sat, 19 Dec 2026 00:52:41 +0000",
+            "fetched": "2026-12-19T04:57:53+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Chile firefighters, forestry workers get long jail terms for fatal arson",
+            "description": "Defendants receive 21 to 38 years in prison for starting wildfires that killed 138 people in 2024.",
+            "url": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss",
+            "published": "Sat, 19 Dec 2026 00:43:17 +0000",
+            "fetched": "2026-12-19T04:57:53+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-19T04:57:53+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-19T04:57:53+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire BRR Brood Pond RX, Matagorda, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27299",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-19T04:57:53+03:30"
+        }
+    ]
+}

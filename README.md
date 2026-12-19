@@ -1,10 +1,10 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-19 03:29:19
+**Last Update:** 2026-12-19 04:57:53
 
 **Total News:** 12
 
-**Sources:** NASA, Al Jazeera, Hacker News, BBC
+**Sources:** NASA, Hacker News, Al Jazeera, BBC
 
 ---
 
@@ -19,8 +19,8 @@
 **Description:**
 <p>Article URL: <a href="https://modulovalue.com/blog/bugs-in-a-verified-parser/">https://modulovalue.com/blog/bugs-in-a-verified-parser/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50958822">https://news.ycombinator.com/item?id=50958822</a></p>
-<p>Points: 38</p>
-<p># Comments: 0</p>
+<p>Points: 208</p>
+<p># Comments: 50</p>
 
 🔗 **Read more:** [https://modulovalue.com/blog/bugs-in-a-verified-parser/](https://modulovalue.com/blog/bugs-in-a-verified-parser/)
 
@@ -35,26 +35,26 @@
 **Description:**
 <p>Article URL: <a href="https://arxiv.org/abs/2612.14168">https://arxiv.org/abs/2612.14168</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50958793">https://news.ycombinator.com/item?id=50958793</a></p>
-<p>Points: 3</p>
-<p># Comments: 0</p>
+<p>Points: 17</p>
+<p># Comments: 2</p>
 
 🔗 **Read more:** [https://arxiv.org/abs/2612.14168](https://arxiv.org/abs/2612.14168)
 
 ---
 
-### 3. Immich v4.0
+### 3. Next-token prediction in 0.76 milliseconds on a single CPU core
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://immich.app/blog/v4.0.0-release">https://immich.app/blog/v4.0.0-release</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50957839">https://news.ycombinator.com/item?id=50957839</a></p>
-<p>Points: 88</p>
-<p># Comments: 27</p>
+<p>Article URL: <a href="https://arxiv.org/abs/2612.28930">https://arxiv.org/abs/2612.28930</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50958326">https://news.ycombinator.com/item?id=50958326</a></p>
+<p>Points: 29</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://immich.app/blog/v4.0.0-release](https://immich.app/blog/v4.0.0-release)
+🔗 **Read more:** [https://arxiv.org/abs/2612.28930](https://arxiv.org/abs/2612.28930)
 
 ---
 
@@ -71,7 +71,20 @@ Before the sentence, Brian Thompson's family offered tearful testimony and Mangi
 
 ---
 
-### 5. Britain can't be a 'museum state', says Burnham on Lords plans
+### 5. Married at First Sight UK cast members urge Ofcom to investigate show
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 6. Britain can't be a 'museum state', says Burnham on Lords plans
 
 **Source:** BBC
 
@@ -84,55 +97,42 @@ The PM tells the BBC his proposals would better represent the whole country - bu
 
 ---
 
-### 6. Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Andy Burnham faces a huge challenge to get his Lords plan through - a row with the Palace is just the start of it.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. Canada’s commitment to international law stops at Palestine
+### 7. Death toll from mudslide in Peruvian Andes rises to 21
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A new tribunal report lays bare the extent of Canadian complicity in Israel&#039;s crimes, past and present.
+Rescue teams are searching for 11 people still missing after a torrent of mud and rock swept through Huancavelica.
 
-🔗 **Read more:** [https://www.aljazeera.com/opinions/2026/12/18/canadas-commitment-to-international-law-stops-at-palestine?traffic_source=rss](https://www.aljazeera.com/opinions/2026/12/18/canadas-commitment-to-international-law-stops-at-palestine?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss](https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss)
 
 ---
 
-### 8. Sara Duterte’s impeachment is no victory for Philippine democracy
+### 8. Trump threatens to pull US troops in meeting with South Korean leader
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The battle for the presidency in 2028 has taken precedence over the fight against corruption.
+Trump threatens to pull US troops in meeting with South Korean leader
 
-🔗 **Read more:** [https://www.aljazeera.com/opinions/2026/12/18/sara-dutertes-impeachment-is-no-victory-for-philippine-democracy?traffic_source=rss](https://www.aljazeera.com/opinions/2026/12/18/sara-dutertes-impeachment-is-no-victory-for-philippine-democracy?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss)
 
 ---
 
-### 9. Drones hit three ships off Romania, leaving one captain missing
+### 9. Chile firefighters, forestry workers get long jail terms for fatal arson
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Attacks take place in two waves near the Romanian port of Sulina, close to the Ukrainian border.
+Defendants receive 21 to 38 years in prison for starting wildfires that killed 138 people in 2024.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss](https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss](https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss)
 
 ---
 
