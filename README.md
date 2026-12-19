@@ -1,64 +1,78 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-19 04:57:53
+**Last Update:** 2026-12-19 07:43:09
 
 **Total News:** 12
 
-**Sources:** NASA, Hacker News, Al Jazeera, BBC
+**Sources:** Al Jazeera, Hacker News, NASA, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Three bugs in Anthropic's verified Rattle parser
+### 1. Ask HN: How can one help improve open models?
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://modulovalue.com/blog/bugs-in-a-verified-parser/">https://modulovalue.com/blog/bugs-in-a-verified-parser/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50958822">https://news.ycombinator.com/item?id=50958822</a></p>
-<p>Points: 208</p>
-<p># Comments: 50</p>
+<p>in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models?</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50960937">https://news.ycombinator.com/item?id=50960937</a></p>
+<p>Points: 35</p>
+<p># Comments: 11</p>
 
-🔗 **Read more:** [https://modulovalue.com/blog/bugs-in-a-verified-parser/](https://modulovalue.com/blog/bugs-in-a-verified-parser/)
+🔗 **Read more:** [https://news.ycombinator.com/item?id=50960937](https://news.ycombinator.com/item?id=50960937)
 
 ---
 
-### 2. LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels
+### 2. Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://arxiv.org/abs/2612.14168">https://arxiv.org/abs/2612.14168</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50958793">https://news.ycombinator.com/item?id=50958793</a></p>
-<p>Points: 17</p>
-<p># Comments: 2</p>
+<p>Article URL: <a href="https://weirdware.io/aurora/cyberpunk-performance.html">https://weirdware.io/aurora/cyberpunk-performance.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50960211">https://news.ycombinator.com/item?id=50960211</a></p>
+<p>Points: 85</p>
+<p># Comments: 51</p>
 
-🔗 **Read more:** [https://arxiv.org/abs/2612.14168](https://arxiv.org/abs/2612.14168)
+🔗 **Read more:** [https://weirdware.io/aurora/cyberpunk-performance.html](https://weirdware.io/aurora/cyberpunk-performance.html)
 
 ---
 
-### 3. Next-token prediction in 0.76 milliseconds on a single CPU core
+### 3. Muse Video 2
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://arxiv.org/abs/2612.28930">https://arxiv.org/abs/2612.28930</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50958326">https://news.ycombinator.com/item?id=50958326</a></p>
-<p>Points: 29</p>
-<p># Comments: 1</p>
+<p>Article URL: <a href="https://dev.meta.ai/models/muse-video">https://dev.meta.ai/models/muse-video</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50960160">https://news.ycombinator.com/item?id=50960160</a></p>
+<p>Points: 66</p>
+<p># Comments: 42</p>
 
-🔗 **Read more:** [https://arxiv.org/abs/2612.28930](https://arxiv.org/abs/2612.28930)
+🔗 **Read more:** [https://dev.meta.ai/models/muse-video](https://dev.meta.ai/models/muse-video)
 
 ---
 
-### 4. Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO
+### 4. Cambridge chancellor denies misconduct towards students after university investigation
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+The university says it has investigated Labour peer Lord Chris Smith over "inappropriate staff-student relationships", claims he denies.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 5. Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO
 
 **Source:** BBC
 
@@ -71,68 +85,55 @@ Before the sentence, Brian Thompson's family offered tearful testimony and Mangi
 
 ---
 
-### 5. Married at First Sight UK cast members urge Ofcom to investigate show
+### 6. Emotional testimony and an apology: Inside Luigi Mangione’s sentencing
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny.
+Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss)
-
----
-
-### 6. Britain can't be a 'museum state', says Burnham on Lords plans
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-The PM tells the BBC his proposals would better represent the whole country - but the Tories say they are a "distraction".
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Death toll from mudslide in Peruvian Andes rises to 21
+### 7. UN to appoint caretaker leader after failing to pick new secretary-general
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Rescue teams are searching for 11 people still missing after a torrent of mud and rock swept through Huancavelica.
+Diplomats say Catherine Pollard has been put forward as interim UN chief as Antonio Guterres&#039;s term ends on December 31.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss](https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss](https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss)
 
 ---
 
-### 8. Trump threatens to pull US troops in meeting with South Korean leader
+### 8. Bolivian teachers clash with police at rally against education reforms
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Trump threatens to pull US troops in meeting with South Korean leader
+Rural and urban teachers faced tear gas as they protested against reforms to decentralise education in Bolivia.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/19/bolivian-teachers-clash-with-police-at-rally-against-education-reforms?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/19/bolivian-teachers-clash-with-police-at-rally-against-education-reforms?traffic_source=rss)
 
 ---
 
-### 9. Chile firefighters, forestry workers get long jail terms for fatal arson
+### 9. Secret burial sites found in Mexico amid outcry over missing
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Defendants receive 21 to 38 years in prison for starting wildfires that killed 138 people in 2024.
+Mexican authorities and relatives of missing people have located at least 10 burial sites in northern Mexico.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss](https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/19/secret-burial-sites-found-in-mexico-amid-outcry-over-missing?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/19/secret-burial-sites-found-in-mexico-amid-outcry-over-missing?traffic_source=rss)
 
 ---
 
