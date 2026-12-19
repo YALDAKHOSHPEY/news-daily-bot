@@ -1,16 +1,49 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-19 10:13:46
+**Last Update:** 2026-12-19 13:53:52
 
 **Total News:** 12
 
-**Sources:** Hacker News, Al Jazeera, BBC, NASA
+**Sources:** BBC, Al Jazeera, Hacker News, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. 42% of websites that accepted "Reject all" still loaded trackers
+### 1. Show HN: ML News – Hacker News for machine learning related content
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>I'm learning ML at the moment + having fun creating "news" sites where agents can do content discovery (see <a href="https://tradernews.fyi" rel="nofollow">https://tradernews.fyi</a> and <a href="https://venturenews.fyi" rel="nofollow">https://venturenews.fyi</a>).<p>ML News (<a href="https://mlnews.fyi/" rel="nofollow">https://mlnews.fyi/</a>) is for ML. Every day it finds interesting ML papers, opinion articles, educational articles + YT videos and podcasts.<p>It also has:<p>* A dashboard (also updated daily) which shows the latest rankings on evals, their history and examples to show you what they actually evaluate - e.g. <a href="https://mlnews.fyi/?eval=vending-bench-2" rel="nofollow">https://mlnews.fyi/?eval=vending-bench-2</a>.<p>* A place to quickly see OpenRouter's latest traffic + spend stats: <a href="https://mlnews.fyi/?mltab=traffic" rel="nofollow">https://mlnews.fyi/?mltab=traffic</a><p>Another fun thing I have the content research agents do is read the ML papers they find and produce very simple summaries of the underlying concepts (so you can learn something from them even if you are not a ML expert).<p>For example, this paper:<p><a href="https://arxiv.org/abs/2612.09835" rel="nofollow">https://arxiv.org/abs/2612.09835</a> (Words as Coordinates: Replacing Sparse Autoencoders with Counterfactual Lexical Bases) - pretty complicated unless you know about this part of ML post training/evaluation.<p>Comes with this simple explainer, which at least teaches you something basic/new: <a href="https://smalldocs.org/p/words-as-coordinates-simple-visual-explainer-UWHHx5hna9oCe68G" rel="nofollow">https://smalldocs.org/p/words-as-coordinates-simple-visual-e...</a></p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50962553">https://news.ycombinator.com/item?id=50962553</a></p>
+<p>Points: 7</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://mlnews.fyi/](https://mlnews.fyi/)
+
+---
+
+### 2. Discord: Enabling Project Phoenix
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/">http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50962124">https://news.ycombinator.com/item?id=50962124</a></p>
+<p>Points: 19</p>
+<p># Comments: 18</p>
+
+🔗 **Read more:** [http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/](http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/)
+
+---
+
+### 3. “Reject all” didn’t stop tracking on popular websites where the click worked
 
 **Source:** Hacker News
 
@@ -19,43 +52,10 @@
 **Description:**
 <p>Article URL: <a href="https://opendingo.com/research/2026-11-popular-websites">https://opendingo.com/research/2026-11-popular-websites</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50961743">https://news.ycombinator.com/item?id=50961743</a></p>
-<p>Points: 12</p>
-<p># Comments: 2</p>
+<p>Points: 265</p>
+<p># Comments: 131</p>
 
 🔗 **Read more:** [https://opendingo.com/research/2026-11-popular-websites](https://opendingo.com/research/2026-11-popular-websites)
-
----
-
-### 2. Gitlab.com now supports post-quantum SSH keys
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/">https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50961089">https://news.ycombinator.com/item?id=50961089</a></p>
-<p>Points: 12</p>
-<p># Comments: 0</p>
-
-🔗 **Read more:** [https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/](https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/)
-
----
-
-### 3. Ask HN: How can one help improve open models?
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models?</p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50960937">https://news.ycombinator.com/item?id=50960937</a></p>
-<p>Points: 145</p>
-<p># Comments: 41</p>
-
-🔗 **Read more:** [https://news.ycombinator.com/item?id=50960937](https://news.ycombinator.com/item?id=50960937)
 
 ---
 
@@ -72,7 +72,20 @@ The university says it has investigated Labour peer Lord Chris Smith over "inapp
 
 ---
 
-### 5. Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO
+### 5. Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+The explorer's stepson tells the BBC that he expected any reunion to be "emotionally overwhelming".
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 6. Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO
 
 **Source:** BBC
 
@@ -85,55 +98,42 @@ Before the sentence, Brian Thompson's family offered tearful testimony and Mangi
 
 ---
 
-### 6. Emotional testimony and an apology: Inside Luigi Mangione’s sentencing
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. Hull City under investigation by regulator over stadium security disclosure
+### 7. Trump threatens to pull US troops from South Korea over trade deficit
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Hull, who play at the 25,000-capacity MKM Stadium, secured promotion to the Premier League last season.
+The US president says he will pull the troops out unless the two can reach a deal on trade and military costs.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/19/hull-city-investigation-independent-football-regulator-mkm-stadium-premier-league?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/19/hull-city-investigation-independent-football-regulator-mkm-stadium-premier-league?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss](https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss)
 
 ---
 
-### 8. Who is David Lisnard, the Cannes mayor shaking up French presidential race?
+### 8. ‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-His pledges to slash public spending and tighten immigration rules are drawing voters from France’s traditional right.
+Relatives of four Nepali peacekeepers killed in Israeli attack on UN post in southern Syria demand accountability.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/19/who-is-david-lisnard-the-cannes-mayor-shaking-up-french-presidential-race?traffic_source=rss](https://www.aljazeera.com/news/2026/12/19/who-is-david-lisnard-the-cannes-mayor-shaking-up-french-presidential-race?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss](https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss)
 
 ---
 
-### 9. MLS Cup: Vancouver Whitecaps beat New England 1-0 to win first title
+### 9. Israel launches large-scale ‘military operation’ in occupied West Bank
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Defender Mathias Laborda scores in the ‌second half as the Vancouver Whitecaps win the 31st MLS Cup.
+Israeli forces have launched raids across the occupied West Bank, disrupting life for over two million.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/19/mls-cup-final-vancouver-whitecaps-new-england-revolution-laborda-soccer?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/19/mls-cup-final-vancouver-whitecaps-new-england-revolution-laborda-soccer?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss)
 
 ---
 
