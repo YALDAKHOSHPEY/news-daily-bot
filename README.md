@@ -1,16 +1,32 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-20 01:02:25
+**Last Update:** 2026-12-20 02:09:05
 
 **Total News:** 12
 
-**Sources:** BBC, NASA, Hacker News, Al Jazeera
+**Sources:** Hacker News, BBC, NASA, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. License plate cameras appear to violate Pennsylvania law against surveillance
+### 1. Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html">https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50969462">https://news.ycombinator.com/item?id=50969462</a></p>
+<p>Points: 23</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html](https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html)
+
+---
+
+### 2. License plate cameras appear to violate Pennsylvania law against surveillance
 
 **Source:** Hacker News
 
@@ -19,14 +35,14 @@
 **Description:**
 <p>Article URL: <a href="https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/">https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50969015">https://news.ycombinator.com/item?id=50969015</a></p>
-<p>Points: 68</p>
-<p># Comments: 17</p>
+<p>Points: 93</p>
+<p># Comments: 21</p>
 
 🔗 **Read more:** [https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/](https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/)
 
 ---
 
-### 2. Tell HN: LinkedIn is resorting to fraud to sell premium
+### 3. Tell HN: LinkedIn is resorting to fraud to sell premium
 
 **Source:** Hacker News
 
@@ -37,27 +53,10 @@
 Finally called my credit card company and told them to start the chargeback process for fraud and shared evidence with them.<p>Eventually LinkedIn support got back and after trying to upsell a couple more times, gave up and offered me a refund.<p>LinkedIn never used to be this scummy, just sharing as a warning for anyone who might be considering getting the premium.</p>
 <hr />
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50968901">https://news.ycombinator.com/item?id=50968901</a></p>
-<p>Points: 164</p>
-<p># Comments: 25</p>
+<p>Points: 273</p>
+<p># Comments: 44</p>
 
 🔗 **Read more:** [https://news.ycombinator.com/item?id=50968901](https://news.ycombinator.com/item?id=50968901)
-
----
-
-### 3. Tell HN: Opus 5.5 refuses to work on any "biology-adjacent" code
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.<p>I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well.<p>The quality deteriorated massively couple days ago though. Opus 5.5 just refuses to touch any of my code with a stick. I only get a message saying the safeguards flagged my session and:<p>> Details: [bio]<p>There's no reason to flag the work from the biosafety perspective, of course. I'm simply analyzing steady-state data from healthy donors. I've also seen Opus 5.5 fail trying to research a grant proposal for me where I was asking for compute resources for developing a very generic bioinformatics tool.<p>What's surprising is that Fable 5.2 continues to work (for now).<p>There's no moral of the story, I've got zero loyalty to any of the AI providers and know they can stop working at any time.<p>tl;dr Opus 5.5 refuses to work on any of my "machine learning for biology" code.</p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50968353">https://news.ycombinator.com/item?id=50968353</a></p>
-<p>Points: 595</p>
-<p># Comments: 224</p>
-
-🔗 **Read more:** [https://news.ycombinator.com/item?id=50968353](https://news.ycombinator.com/item?id=50968353)
 
 ---
 
@@ -87,55 +86,55 @@ Thomas Massie had accused Donald Trump of resisting allowing files relating to J
 
 ---
 
-### 6. Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling
+### 6. Strictly Come Dancing crowns its latest winner
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The explorer's stepson tells the BBC that he expected any reunion to be "emotionally overwhelming".
+The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise
+### 7. Arsenal vs Manchester United: Premier League – teams, prediction, lineups
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Miguel Diaz-Canel says Havana does not seek war with the US but will defend itself.
+Man United could spend Christmas at the bottom of the EPL table, but Arsenal manager says rivals will not be relegated.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss](https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss)
 
 ---
 
-### 8. Israel imposes sweeping movement restrictions across West Bank
+### 8. Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Israel has launched a major military operation in the occupied West Bank, closing more than 50 checkpoints.
+Security forces in Bangladesh clashed with supporters of ousted leader Sheikh Hasina at a protest.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss)
 
 ---
 
-### 9. Spain’s rail operator hit by cyberattack, compromising personal data
+### 9. Police fire tear gas as anti-government protests sweep France
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Renfe hasn&#039;t confirmed how many customers have been affected but has asked website users to take precautions.
+Police fired tear gas and arrested hundreds as anti-government protests swept across France.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss](https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss)
 
 ---
 
