@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-19 19:08:45
+**Last Update:** 2026-12-19 21:15:14
 
 **Total News:** 12
 
-**Sources:** BBC, Al Jazeera, NASA, Hacker News
+**Sources:** BBC, Hacker News, NASA, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Anthropic is becoming one of the greatest threats to scientific freedom
+### 1. Google releases an open-source tool that reduces coding agent token usage
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://twitter.com/mark_k/status/2134189805395120497">https://twitter.com/mark_k/status/2134189805395120497</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50965083">https://news.ycombinator.com/item?id=50965083</a></p>
-<p>Points: 139</p>
-<p># Comments: 47</p>
+<p>Article URL: <a href="https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner">https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50967147">https://news.ycombinator.com/item?id=50967147</a></p>
+<p>Points: 6</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://twitter.com/mark_k/status/2134189805395120497](https://twitter.com/mark_k/status/2134189805395120497)
+🔗 **Read more:** [https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner](https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner)
 
 ---
 
-### 2. Former employees say OpenAI and Anthropic prioritized winning over safety
+### 2. Low Tech Webring Directory
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety">https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50964854">https://news.ycombinator.com/item?id=50964854</a></p>
-<p>Points: 69</p>
-<p># Comments: 55</p>
+<p>Article URL: <a href="https://emreed.net/LowTech_Directory">https://emreed.net/LowTech_Directory</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50966622">https://news.ycombinator.com/item?id=50966622</a></p>
+<p>Points: 24</p>
+<p># Comments: 3</p>
 
-🔗 **Read more:** [https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety](https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety)
+🔗 **Read more:** [https://emreed.net/LowTech_Directory](https://emreed.net/LowTech_Directory)
 
 ---
 
-### 3. The Wastefulness of Tech
+### 3. Mitnc – MIT for everyone except Anthropic license
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/">https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50964784">https://news.ycombinator.com/item?id=50964784</a></p>
-<p>Points: 180</p>
-<p># Comments: 100</p>
+<p>Article URL: <a href="https://github.com/the-shop/mitnc">https://github.com/the-shop/mitnc</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50966598">https://news.ycombinator.com/item?id=50966598</a></p>
+<p>Points: 353</p>
+<p># Comments: 115</p>
 
-🔗 **Read more:** [https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/](https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/)
+🔗 **Read more:** [https://github.com/the-shop/mitnc](https://github.com/the-shop/mitnc)
 
 ---
 
@@ -65,7 +65,7 @@
 **Category:** world
 
 **Description:**
-Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine.
+Concern has been growing across Europe over Russian moves against countries backing Ukraine.
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss)
 
@@ -84,55 +84,55 @@ The university says it has investigated Labour peer Lord Chris Smith over "inapp
 
 ---
 
-### 6. Glasgow carnival ride accident 'was like watching a car crash'
+### 6. Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-A 44-year-old woman remains in hospital with life-threatening injuries after an accident on a ride at the Irn-Bru Carnival in Glasgow.
+The explorer's stepson tells the BBC that he expected any reunion to be "emotionally overwhelming".
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Liverpool vs Tottenham Hotspur LIVE: Premier League
+### 7. Gas station explosion injures several and destroys cars in Nigeria
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Follow updates from the Premier League clash, including the build-up, analysis and live text commentary of the game.
+An explosion and fire started in NIPCO gas station in Lagos on Saturday, injuring three people and damaging vehicles.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/liveblog/2026/12/19/liverpool-vs-tottenham-hotspur-live-premier-league?traffic_source=rss](https://www.aljazeera.com/sports/liveblog/2026/12/19/liverpool-vs-tottenham-hotspur-live-premier-league?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss)
 
 ---
 
-### 8. Mahjong revival: Why young Americans are trading phones for tiles
+### 8. Gaza family mourns mother and daughter killed in Israeli strike
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Young players are filling mahjong tables across the US, saying it’s a great excuse to look up and talk.
+A 15-year-old Palestinian girl and her mother were killed in an Israeli strike on their home in Gaza.
 
-🔗 **Read more:** [https://www.aljazeera.com/features/longform/2026/12/19/mahjong-revival-why-young-americans-are-trading-phones-for-tiles?traffic_source=rss](https://www.aljazeera.com/features/longform/2026/12/19/mahjong-revival-why-young-americans-are-trading-phones-for-tiles?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss)
 
 ---
 
-### 9. Russian strike kills a child in Ukraine’s Zaporizhzhia
+### 9. Saudi-led strikes hit Sanaa as Houthis target Saudi power stations
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Russian strike kills a child in Ukraine’s Zaporizhzhia
+Saudi-led airstrikes hit sites in Yemen’s capital, Sanaa, including gas facilities, according to Houthi media.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss)
 
 ---
 

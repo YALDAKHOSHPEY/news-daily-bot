@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-19T21:15:14+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "BBC",
+        "Hacker News",
+        "NASA",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Google releases an open-source tool that reduces coding agent token usage",
+            "description": "<p>Article URL: <a href=\"https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner\">https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50967147\">https://news.ycombinator.com/item?id=50967147</a></p>\n<p>Points: 6</p>\n<p># Comments: 1</p>",
+            "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+            "published": "Sat, 19 Dec 2026 16:58:16 +0000",
+            "fetched": "2026-12-19T21:15:14+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Low Tech Webring Directory",
+            "description": "<p>Article URL: <a href=\"https://emreed.net/LowTech_Directory\">https://emreed.net/LowTech_Directory</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50966622\">https://news.ycombinator.com/item?id=50966622</a></p>\n<p>Points: 24</p>\n<p># Comments: 3</p>",
+            "url": "https://emreed.net/LowTech_Directory",
+            "published": "Sat, 19 Dec 2026 16:16:56 +0000",
+            "fetched": "2026-12-19T21:15:14+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Mitnc – MIT for everyone except Anthropic license",
+            "description": "<p>Article URL: <a href=\"https://github.com/the-shop/mitnc\">https://github.com/the-shop/mitnc</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50966598\">https://news.ycombinator.com/item?id=50966598</a></p>\n<p>Points: 353</p>\n<p># Comments: 115</p>",
+            "url": "https://github.com/the-shop/mitnc",
+            "published": "Sat, 19 Dec 2026 16:14:51 +0000",
+            "fetched": "2026-12-19T21:15:14+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+            "description": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+            "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 19 Dec 2026 17:22:40 GMT",
+            "fetched": "2026-12-19T21:15:14+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Cambridge chancellor denies misconduct towards students after university investigation",
+            "description": "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies.",
+            "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 19 Dec 2026 14:49:15 GMT",
+            "fetched": "2026-12-19T21:15:14+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
+            "description": "The explorer's stepson tells the BBC that he expected any reunion to be \"emotionally overwhelming\".",
+            "url": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 19 Dec 2026 10:21:20 GMT",
+            "fetched": "2026-12-19T21:15:14+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Gas station explosion injures several and destroys cars in Nigeria",
+            "description": "An explosion and fire started in NIPCO gas station in Lagos on Saturday, injuring three people and damaging vehicles.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss",
+            "published": "Sat, 19 Dec 2026 17:22:24 +0000",
+            "fetched": "2026-12-19T21:15:14+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Gaza family mourns mother and daughter killed in Israeli strike",
+            "description": "A 15-year-old Palestinian girl and her mother were killed in an Israeli strike on their home in Gaza.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
+            "published": "Sat, 19 Dec 2026 17:20:20 +0000",
+            "fetched": "2026-12-19T21:15:14+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
+            "description": "Saudi-led airstrikes hit sites in Yemen’s capital, Sanaa, including gas facilities, according to Houthi media.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
+            "published": "Sat, 19 Dec 2026 17:19:35 +0000",
+            "fetched": "2026-12-19T21:15:14+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-19T21:15:14+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-19T21:15:14+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire BRR Brood Pond RX, Matagorda, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27299",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-19T21:15:14+03:30"
+        }
+    ]
+}
