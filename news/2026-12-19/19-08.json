@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-19T19:08:45+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "BBC",
+        "Al Jazeera",
+        "NASA",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+            "description": "<p>Article URL: <a href=\"https://twitter.com/mark_k/status/2134189805395120497\">https://twitter.com/mark_k/status/2134189805395120497</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50965083\">https://news.ycombinator.com/item?id=50965083</a></p>\n<p>Points: 139</p>\n<p># Comments: 47</p>",
+            "url": "https://twitter.com/mark_k/status/2134189805395120497",
+            "published": "Sat, 19 Dec 2026 14:06:24 +0000",
+            "fetched": "2026-12-19T19:08:45+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+            "description": "<p>Article URL: <a href=\"https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety\">https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50964854\">https://news.ycombinator.com/item?id=50964854</a></p>\n<p>Points: 69</p>\n<p># Comments: 55</p>",
+            "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+            "published": "Sat, 19 Dec 2026 13:39:22 +0000",
+            "fetched": "2026-12-19T19:08:45+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "The Wastefulness of Tech",
+            "description": "<p>Article URL: <a href=\"https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/\">https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50964784\">https://news.ycombinator.com/item?id=50964784</a></p>\n<p>Points: 180</p>\n<p># Comments: 100</p>",
+            "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+            "published": "Sat, 19 Dec 2026 13:30:02 +0000",
+            "fetched": "2026-12-19T19:08:45+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+            "description": "Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine.",
+            "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 19 Dec 2026 15:05:05 GMT",
+            "fetched": "2026-12-19T19:08:45+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Cambridge chancellor denies misconduct towards students after university investigation",
+            "description": "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies.",
+            "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 19 Dec 2026 14:49:15 GMT",
+            "fetched": "2026-12-19T19:08:45+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Glasgow carnival ride accident 'was like watching a car crash'",
+            "description": "A 44-year-old woman remains in hospital with life-threatening injuries after an accident on a ride at the Irn-Bru Carnival in Glasgow.",
+            "url": "https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 19 Dec 2026 12:59:24 GMT",
+            "fetched": "2026-12-19T19:08:45+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Liverpool vs Tottenham Hotspur LIVE: Premier League",
+            "description": "Follow updates from the Premier League clash, including the build-up, analysis and live text commentary of the game.",
+            "url": "https://www.aljazeera.com/sports/liveblog/2026/12/19/liverpool-vs-tottenham-hotspur-live-premier-league?traffic_source=rss",
+            "published": "Sat, 19 Dec 2026 14:30:00 +0000",
+            "fetched": "2026-12-19T19:08:45+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Mahjong revival: Why young Americans are trading phones for tiles",
+            "description": "Young players are filling mahjong tables across the US, saying it’s a great excuse to look up and talk.",
+            "url": "https://www.aljazeera.com/features/longform/2026/12/19/mahjong-revival-why-young-americans-are-trading-phones-for-tiles?traffic_source=rss",
+            "published": "Sat, 19 Dec 2026 14:28:08 +0000",
+            "fetched": "2026-12-19T19:08:45+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
+            "description": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
+            "published": "Sat, 19 Dec 2026 14:07:34 +0000",
+            "fetched": "2026-12-19T19:08:45+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-19T19:08:45+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-19T19:08:45+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire BRR Brood Pond RX, Matagorda, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27299",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-19T19:08:45+03:30"
+        }
+    ]
+}
