@@ -1,16 +1,48 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-19 07:43:09
+**Last Update:** 2026-12-19 10:13:46
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, Hacker News, NASA, BBC
+**Sources:** Hacker News, Al Jazeera, BBC, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. Ask HN: How can one help improve open models?
+### 1. 42% of websites that accepted "Reject all" still loaded trackers
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://opendingo.com/research/2026-11-popular-websites">https://opendingo.com/research/2026-11-popular-websites</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50961743">https://news.ycombinator.com/item?id=50961743</a></p>
+<p>Points: 12</p>
+<p># Comments: 2</p>
+
+🔗 **Read more:** [https://opendingo.com/research/2026-11-popular-websites](https://opendingo.com/research/2026-11-popular-websites)
+
+---
+
+### 2. Gitlab.com now supports post-quantum SSH keys
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/">https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50961089">https://news.ycombinator.com/item?id=50961089</a></p>
+<p>Points: 12</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/](https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/)
+
+---
+
+### 3. Ask HN: How can one help improve open models?
 
 **Source:** Hacker News
 
@@ -20,42 +52,10 @@
 <p>in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models?</p>
 <hr />
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50960937">https://news.ycombinator.com/item?id=50960937</a></p>
-<p>Points: 35</p>
-<p># Comments: 11</p>
+<p>Points: 145</p>
+<p># Comments: 41</p>
 
 🔗 **Read more:** [https://news.ycombinator.com/item?id=50960937](https://news.ycombinator.com/item?id=50960937)
-
----
-
-### 2. Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://weirdware.io/aurora/cyberpunk-performance.html">https://weirdware.io/aurora/cyberpunk-performance.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50960211">https://news.ycombinator.com/item?id=50960211</a></p>
-<p>Points: 85</p>
-<p># Comments: 51</p>
-
-🔗 **Read more:** [https://weirdware.io/aurora/cyberpunk-performance.html](https://weirdware.io/aurora/cyberpunk-performance.html)
-
----
-
-### 3. Muse Video 2
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://dev.meta.ai/models/muse-video">https://dev.meta.ai/models/muse-video</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50960160">https://news.ycombinator.com/item?id=50960160</a></p>
-<p>Points: 66</p>
-<p># Comments: 42</p>
-
-🔗 **Read more:** [https://dev.meta.ai/models/muse-video](https://dev.meta.ai/models/muse-video)
 
 ---
 
@@ -98,42 +98,42 @@ Luigi Mangione was sentenced to more than 35 years in prison after admitting to 
 
 ---
 
-### 7. UN to appoint caretaker leader after failing to pick new secretary-general
+### 7. Hull City under investigation by regulator over stadium security disclosure
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Diplomats say Catherine Pollard has been put forward as interim UN chief as Antonio Guterres&#039;s term ends on December 31.
+Hull, who play at the 25,000-capacity MKM Stadium, secured promotion to the Premier League last season.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss](https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/19/hull-city-investigation-independent-football-regulator-mkm-stadium-premier-league?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/19/hull-city-investigation-independent-football-regulator-mkm-stadium-premier-league?traffic_source=rss)
 
 ---
 
-### 8. Bolivian teachers clash with police at rally against education reforms
+### 8. Who is David Lisnard, the Cannes mayor shaking up French presidential race?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Rural and urban teachers faced tear gas as they protested against reforms to decentralise education in Bolivia.
+His pledges to slash public spending and tighten immigration rules are drawing voters from France’s traditional right.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/19/bolivian-teachers-clash-with-police-at-rally-against-education-reforms?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/19/bolivian-teachers-clash-with-police-at-rally-against-education-reforms?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/19/who-is-david-lisnard-the-cannes-mayor-shaking-up-french-presidential-race?traffic_source=rss](https://www.aljazeera.com/news/2026/12/19/who-is-david-lisnard-the-cannes-mayor-shaking-up-french-presidential-race?traffic_source=rss)
 
 ---
 
-### 9. Secret burial sites found in Mexico amid outcry over missing
+### 9. MLS Cup: Vancouver Whitecaps beat New England 1-0 to win first title
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Mexican authorities and relatives of missing people have located at least 10 burial sites in northern Mexico.
+Defender Mathias Laborda scores in the ‌second half as the Vancouver Whitecaps win the 31st MLS Cup.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/19/secret-burial-sites-found-in-mexico-amid-outcry-over-missing?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/19/secret-burial-sites-found-in-mexico-amid-outcry-over-missing?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/19/mls-cup-final-vancouver-whitecaps-new-england-revolution-laborda-soccer?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/19/mls-cup-final-vancouver-whitecaps-new-england-revolution-laborda-soccer?traffic_source=rss)
 
 ---
 
