@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-20 21:34:44
+**Last Update:** 2026-12-20 22:10:35
 
 **Total News:** 12
 
-**Sources:** NASA, Hacker News, BBC, Al Jazeera
+**Sources:** Hacker News, BBC, NASA, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Eating blueberries increases blood flow to brain regions linked to cognition
+### 1. 3FS: High Performance Distributed Filesystem
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html">https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50978800">https://news.ycombinator.com/item?id=50978800</a></p>
+<p>Article URL: <a href="https://github.com/deepseek-ai/3fs">https://github.com/deepseek-ai/3fs</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50979897">https://news.ycombinator.com/item?id=50979897</a></p>
+<p>Points: 5</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://github.com/deepseek-ai/3fs](https://github.com/deepseek-ai/3fs)
+
+---
+
+### 2. Luxir: Open-source, Full-text, vector and faceted search with analytics engine
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://luxir.org/">https://luxir.org/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50979538">https://news.ycombinator.com/item?id=50979538</a></p>
+<p>Points: 5</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://luxir.org/](https://luxir.org/)
+
+---
+
+### 3. Lode Runner 2099 (now with online vs/coop play)
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://loderunner2099.techpique.com">https://loderunner2099.techpique.com</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50979374">https://news.ycombinator.com/item?id=50979374</a></p>
 <p>Points: 3</p>
 <p># Comments: 0</p>
 
-🔗 **Read more:** [https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html](https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html)
-
----
-
-### 2. It's already too late
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html">https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50978627">https://news.ycombinator.com/item?id=50978627</a></p>
-<p>Points: 282</p>
-<p># Comments: 233</p>
-
-🔗 **Read more:** [https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html](https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html)
-
----
-
-### 3. The free-energy principle: a unified brain theory? (2010) [pdf]
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf">https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50977830">https://news.ycombinator.com/item?id=50977830</a></p>
-<p>Points: 26</p>
-<p># Comments: 2</p>
-
-🔗 **Read more:** [https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf](https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf)
+🔗 **Read more:** [https://loderunner2099.techpique.com](https://loderunner2099.techpique.com)
 
 ---
 
@@ -97,7 +97,33 @@ The Conservatives had called for an investigation after an unnamed government so
 
 ---
 
-### 7. Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk
+### 7. Jerusalem Daily: Israeli protests against Eisenkot government intensify
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Protests in Israel against the new government intensify, with over 7,000 protestors blocking Tel Aviv’s Ayalon highway.
+
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss)
+
+---
+
+### 8. Chile suspends Anglo American copper mine after toxic river spill
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Chile ordered Anglo American&#039;s Los Bronces copper mine to suspend its operations after it polluted the Mapocho river.
+
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss)
+
+---
+
+### 9. Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk
 
 **Source:** Al Jazeera
 
@@ -107,32 +133,6 @@ The Conservatives had called for an investigation after an unnamed government so
 US Senate approves FISA renewal, extending spy powers amid heated debates over privacy and national security concerns.
 
 🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss](https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss)
-
----
-
-### 8. Cuba ‘ready for dialogue’, ambassador to UN says
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-The remarks come as speculation grows Washington is planning a military operation to overthrow Cuban government.
-
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says?traffic_source=rss](https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says?traffic_source=rss)
-
----
-
-### 9. WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-The WHO chief calls for a ceasefire during his visit to an Ebola-hit district in eastern DRC.
-
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss)
 
 ---
 
