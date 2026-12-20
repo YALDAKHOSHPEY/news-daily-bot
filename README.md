@@ -1,10 +1,10 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-20 04:44:12
+**Last Update:** 2026-12-20 05:03:08
 
-**Total News:** 12
+**Total News:** 9
 
-**Sources:** Hacker News, BBC, NASA, Al Jazeera
+**Sources:** Al Jazeera, BBC, Hacker News
 
 ---
 
@@ -19,7 +19,7 @@
 **Description:**
 <p>Article URL: <a href="https://mrbruh.com/zoom/#exploitation">https://mrbruh.com/zoom/#exploitation</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50971585">https://news.ycombinator.com/item?id=50971585</a></p>
-<p>Points: 6</p>
+<p>Points: 10</p>
 <p># Comments: 1</p>
 
 🔗 **Read more:** [https://mrbruh.com/zoom/#exploitation](https://mrbruh.com/zoom/#exploitation)
@@ -35,8 +35,8 @@
 **Description:**
 <p>Article URL: <a href="https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html">https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50971112">https://news.ycombinator.com/item?id=50971112</a></p>
-<p>Points: 310</p>
-<p># Comments: 158</p>
+<p>Points: 367</p>
+<p># Comments: 186</p>
 
 🔗 **Read more:** [https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html)
 
@@ -51,7 +51,7 @@
 **Description:**
 <p>Article URL: <a href="https://sshu.sh/">https://sshu.sh/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50970919">https://news.ycombinator.com/item?id=50970919</a></p>
-<p>Points: 20</p>
+<p>Points: 23</p>
 <p># Comments: 8</p>
 
 🔗 **Read more:** [https://sshu.sh/](https://sshu.sh/)
@@ -97,20 +97,7 @@ Thomas Massie had accused Donald Trump of resisting allowing files relating to J
 
 ---
 
-### 7. Why are US servicemen leaving the military?
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-A US Airforce pilot, Alejandro Muniz, quit over the war on Iran and he’s far from alone.
-
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss)
-
----
-
-### 8. Iraqi militias protest government disarmament order
+### 7. Iraqi militias protest government disarmament order
 
 **Source:** Al Jazeera
 
@@ -123,7 +110,7 @@ Supporters of Iraq’s Kataib Hezbollah rallied in Basra after the government is
 
 ---
 
-### 9. Jordan to execute three men for deadly church attack, state media say
+### 8. Jordan to execute three men for deadly church attack, state media say
 
 **Source:** Al Jazeera
 
@@ -136,42 +123,16 @@ The men, two Jordanian brothers and their brother-in-law, were sentenced to deat
 
 ---
 
-### 10. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
+### 9. Cuban president warns of ‘Hell on Earth’ if US invades
 
-**Source:** NASA
+**Source:** Al Jazeera
 
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297)
-
----
-
-### 11. Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas
-
-**Source:** NASA
-
-**Category:** nature
+**Category:** world
 
 **Description:**
-Natural event: Wildfires
+Cuban President Miguel Diaz-Canel says warns that there will be ‘Hell on Earth’ if anyone attacks the island nation.
 
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298)
-
----
-
-### 12. Prescribed Fire BRR Brood Pond RX, Matagorda, Texas
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27299](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27299)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss)
 
 ---
 
