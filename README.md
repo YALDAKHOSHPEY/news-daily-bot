@@ -1,6 +1,6 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-20 02:09:05
+**Last Update:** 2026-12-20 04:44:12
 
 **Total News:** 12
 
@@ -10,70 +10,81 @@
 
 ## 📰 Latest News
 
-### 1. Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel
+### 1. Finding a zero-day RCE in Zoom's custom video codec
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html">https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50969462">https://news.ycombinator.com/item?id=50969462</a></p>
-<p>Points: 23</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://mrbruh.com/zoom/#exploitation">https://mrbruh.com/zoom/#exploitation</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50971585">https://news.ycombinator.com/item?id=50971585</a></p>
+<p>Points: 6</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html](https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html)
+🔗 **Read more:** [https://mrbruh.com/zoom/#exploitation](https://mrbruh.com/zoom/#exploitation)
 
 ---
 
-### 2. License plate cameras appear to violate Pennsylvania law against surveillance
+### 2. Don't pay Claude API rates
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/">https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50969015">https://news.ycombinator.com/item?id=50969015</a></p>
-<p>Points: 93</p>
-<p># Comments: 21</p>
+<p>Article URL: <a href="https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html">https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50971112">https://news.ycombinator.com/item?id=50971112</a></p>
+<p>Points: 310</p>
+<p># Comments: 158</p>
 
-🔗 **Read more:** [https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/](https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/)
+🔗 **Read more:** [https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html)
 
 ---
 
-### 3. Tell HN: LinkedIn is resorting to fraud to sell premium
+### 3. SSHush – a policy-aware SSH agent
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>I offer "services" - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It's arbitrary. You can have multiple service offerings. And for each of these, people can "request" services. This goes into a request queue that you can view.<p>Previously, you could see who requested which service in this queue. Recently, LinkedIn made this list available for only premium users. However, you still get notifications with the name of the person and what service they requested from you. Once this person sends a request for a service, you no longer can contact them directly and need a premium subscription to do so. All this makes sense from their POV to prevent people from bypassing a premium subscription.<p>However, I took the bait after I had received a number of requests in the last 1 week alone, some connections looked genuinely useful and lived in my area. The second I paid for the subscription, my requests list vanished. These weren't requests from people stagnant there for days or weeks, I subscribed in like 10 minutes of that notification. My requests list was empty and LinkedIn pretended nobody had sent me a request, even. At first, I gave them the benefit of doubt and thought it was a bug. So, I researched and found out that this is not just a bug, but a known sales tactic. Premium has many offerings, and if you don't opt in for their highest premium package (which I did) it won't show you the list. I tried downgrading/upgrading different plans and it didn't change my requests list at all.<p>Finally someone on Reddit mentioned it's the same old dating site tactic - Pretend to show you blurred faces of users that don't exist to get you to upgrade.<p>I was extremely pissed off, so I cancelled my subscription instantly as this was just fraud. What they told me, sold me was not what I got. I never got the list I was promised.<p>So, I tried to open a support ticket. No response. I tried their chat support. It's AI and refuses to escalate to a real human member. I tried to seek a refund, it threw an error and asked me to call customer service.
-Finally called my credit card company and told them to start the chargeback process for fraud and shared evidence with them.<p>Eventually LinkedIn support got back and after trying to upsell a couple more times, gave up and offered me a refund.<p>LinkedIn never used to be this scummy, just sharing as a warning for anyone who might be considering getting the premium.</p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50968901">https://news.ycombinator.com/item?id=50968901</a></p>
-<p>Points: 273</p>
-<p># Comments: 44</p>
+<p>Article URL: <a href="https://sshu.sh/">https://sshu.sh/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50970919">https://news.ycombinator.com/item?id=50970919</a></p>
+<p>Points: 20</p>
+<p># Comments: 8</p>
 
-🔗 **Read more:** [https://news.ycombinator.com/item?id=50968901](https://news.ycombinator.com/item?id=50968901)
+🔗 **Read more:** [https://sshu.sh/](https://sshu.sh/)
 
 ---
 
-### 4. Romania accuses Russia of attacking three cargo ships in Nato country's waters
+### 4. Briefings against King over Lords plan must stop, says No 10
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Concern has been growing across Europe over Russian moves against countries backing Ukraine.
+The Conservatives had called for an investigation after an unnamed government source criticised the monarch.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. First Lady Melania Trump calls Republican's Epstein allegations 'lies'
+### 5. Police officers injured as Israel anti-government protests turn violent
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 6. First Lady Melania Trump calls Republican's Epstein allegations 'lies'
 
 **Source:** BBC
 
@@ -86,55 +97,42 @@ Thomas Massie had accused Donald Trump of resisting allowing files relating to J
 
 ---
 
-### 6. Strictly Come Dancing crowns its latest winner
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. Arsenal vs Manchester United: Premier League – teams, prediction, lineups
+### 7. Why are US servicemen leaving the military?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Man United could spend Christmas at the bottom of the EPL table, but Arsenal manager says rivals will not be relegated.
+A US Airforce pilot, Alejandro Muniz, quit over the war on Iran and he’s far from alone.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss)
 
 ---
 
-### 8. Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests
+### 8. Iraqi militias protest government disarmament order
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Security forces in Bangladesh clashed with supporters of ousted leader Sheikh Hasina at a protest.
+Supporters of Iraq’s Kataib Hezbollah rallied in Basra after the government issued a disarmament order.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss)
 
 ---
 
-### 9. Police fire tear gas as anti-government protests sweep France
+### 9. Jordan to execute three men for deadly church attack, state media say
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Police fired tear gas and arrested hundreds as anti-government protests swept across France.
+The men, two Jordanian brothers and their brother-in-law, were sentenced to death in November.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss](https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss)
 
 ---
 
