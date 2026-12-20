@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-20T21:34:44+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "Hacker News",
+        "BBC",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
+            "description": "<p>Article URL: <a href=\"https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html\">https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50978800\">https://news.ycombinator.com/item?id=50978800</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
+            "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
+            "published": "Sun, 20 Dec 2026 16:57:50 +0000",
+            "fetched": "2026-12-20T21:34:44+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "It's already too late",
+            "description": "<p>Article URL: <a href=\"https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html\">https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50978627\">https://news.ycombinator.com/item?id=50978627</a></p>\n<p>Points: 282</p>\n<p># Comments: 233</p>",
+            "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+            "published": "Sun, 20 Dec 2026 16:41:00 +0000",
+            "fetched": "2026-12-20T21:34:44+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+            "description": "<p>Article URL: <a href=\"https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf\">https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50977830\">https://news.ycombinator.com/item?id=50977830</a></p>\n<p>Points: 26</p>\n<p># Comments: 2</p>",
+            "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
+            "published": "Sun, 20 Dec 2026 15:23:44 +0000",
+            "fetched": "2026-12-20T21:34:44+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+            "description": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+            "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 20 Dec 2026 17:57:08 GMT",
+            "fetched": "2026-12-20T21:34:44+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Watch: BBC reports from Hezbollah protest in Beirut",
+            "description": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
+            "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 20 Dec 2026 16:23:27 GMT",
+            "fetched": "2026-12-20T21:34:44+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Briefings against King over Lords plan must stop, says No 10",
+            "description": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch.",
+            "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 20 Dec 2026 16:20:24 GMT",
+            "fetched": "2026-12-20T21:34:44+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
+            "description": "US Senate approves FISA renewal, extending spy powers amid heated debates over privacy and national security concerns.",
+            "url": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss",
+            "published": "Sun, 20 Dec 2026 17:55:17 +0000",
+            "fetched": "2026-12-20T21:34:44+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Cuba ‘ready for dialogue’, ambassador to UN says",
+            "description": "The remarks come as speculation grows Washington is planning a military operation to overthrow Cuban government.",
+            "url": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says?traffic_source=rss",
+            "published": "Sun, 20 Dec 2026 17:46:07 +0000",
+            "fetched": "2026-12-20T21:34:44+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
+            "description": "The WHO chief calls for a ceasefire during his visit to an Ebola-hit district in eastern DRC.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss",
+            "published": "Sun, 20 Dec 2026 17:39:17 +0000",
+            "fetched": "2026-12-20T21:34:44+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-20T21:34:44+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-20T21:34:44+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire BRR Brood Pond RX, Matagorda, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27299",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-20T21:34:44+03:30"
+        }
+    ]
+}

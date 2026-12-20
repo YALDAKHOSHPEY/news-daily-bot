@@ -1,64 +1,90 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-20 17:26:05
+**Last Update:** 2026-12-20 21:34:44
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, NASA, Hacker News, BBC
+**Sources:** NASA, Hacker News, BBC, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Block Anthropic traffic from your websites
+### 1. Eating blueberries increases blood flow to brain regions linked to cognition
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/LEXUGE/robotic">https://github.com/LEXUGE/robotic</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50976255">https://news.ycombinator.com/item?id=50976255</a></p>
-<p>Points: 261</p>
-<p># Comments: 135</p>
+<p>Article URL: <a href="https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html">https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50978800">https://news.ycombinator.com/item?id=50978800</a></p>
+<p>Points: 3</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://github.com/LEXUGE/robotic](https://github.com/LEXUGE/robotic)
+🔗 **Read more:** [https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html](https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html)
 
 ---
 
-### 2. Cloudflare blocks users who try to avoid being fingerprinted
+### 2. It's already too late
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg">https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50975635">https://news.ycombinator.com/item?id=50975635</a></p>
-<p>Points: 166</p>
-<p># Comments: 98</p>
+<p>Article URL: <a href="https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html">https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50978627">https://news.ycombinator.com/item?id=50978627</a></p>
+<p>Points: 282</p>
+<p># Comments: 233</p>
 
-🔗 **Read more:** [https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg](https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg)
+🔗 **Read more:** [https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html](https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html)
 
 ---
 
-### 3. US found forever chemicals, sewage sludge in milk, beef; downplayed risk
+### 3. The free-energy principle: a unified brain theory? (2010) [pdf]
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388">https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50975457">https://news.ycombinator.com/item?id=50975457</a></p>
-<p>Points: 99</p>
-<p># Comments: 39</p>
+<p>Article URL: <a href="https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf">https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50977830">https://news.ycombinator.com/item?id=50977830</a></p>
+<p>Points: 26</p>
+<p># Comments: 2</p>
 
-🔗 **Read more:** [https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388](https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388)
+🔗 **Read more:** [https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf](https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf)
 
 ---
 
-### 4. Briefings against King over Lords plan must stop, says No 10
+### 4. Tens of thousands of Hezbollah supporters stage mass protest in central Beirut
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 5. Watch: BBC reports from Hezbollah protest in Beirut
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 6. Briefings against King over Lords plan must stop, says No 10
 
 **Source:** BBC
 
@@ -71,68 +97,42 @@ The Conservatives had called for an investigation after an unnamed government so
 
 ---
 
-### 5. Israeli PM Eisenkot says government 'will not surrender' as protests turn violent
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss)
-
----
-
-### 6. 'Get yourself up here!': Vance calls out heckler after being booed during speech
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. Arsenal vs Manchester United LIVE: Premier League
+### 7. Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Follow updates, with live buildup and team news coverage from our text commentary stream as Bruno Fernandes headlines.
+US Senate approves FISA renewal, extending spy powers amid heated debates over privacy and national security concerns.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/liveblog/2026/12/20/arsenal-vs-manchester-united-live-english-premier-league?traffic_source=rss](https://www.aljazeera.com/sports/liveblog/2026/12/20/arsenal-vs-manchester-united-live-english-premier-league?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss](https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss)
 
 ---
 
-### 8. Trump admin moves to deport Somali refugees: Why has it raised alarm?
+### 8. Cuba ‘ready for dialogue’, ambassador to UN says
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The move could affect more than 4,400 Somalis who entered the country as refugees, according to the White House.
+The remarks come as speculation grows Washington is planning a military operation to overthrow Cuban government.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm?traffic_source=rss](https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says?traffic_source=rss](https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says?traffic_source=rss)
 
 ---
 
-### 9. Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again
+### 9. WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Zelenskyy says Russia struck targets in seven regions overnight, including the railway in the southern city of Nikopol.
+The WHO chief calls for a ceasefire during his visit to an Ebola-hit district in eastern DRC.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss](https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss)
 
 ---
 
