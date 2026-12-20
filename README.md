@@ -1,64 +1,16 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-20 22:10:35
+**Last Update:** 2026-12-21 01:30:20
 
-**Total News:** 12
+**Total News:** 9
 
-**Sources:** Hacker News, BBC, NASA, Al Jazeera
+**Sources:** NASA, Al Jazeera, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. 3FS: High Performance Distributed Filesystem
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://github.com/deepseek-ai/3fs">https://github.com/deepseek-ai/3fs</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50979897">https://news.ycombinator.com/item?id=50979897</a></p>
-<p>Points: 5</p>
-<p># Comments: 0</p>
-
-🔗 **Read more:** [https://github.com/deepseek-ai/3fs](https://github.com/deepseek-ai/3fs)
-
----
-
-### 2. Luxir: Open-source, Full-text, vector and faceted search with analytics engine
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://luxir.org/">https://luxir.org/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50979538">https://news.ycombinator.com/item?id=50979538</a></p>
-<p>Points: 5</p>
-<p># Comments: 0</p>
-
-🔗 **Read more:** [https://luxir.org/](https://luxir.org/)
-
----
-
-### 3. Lode Runner 2099 (now with online vs/coop play)
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://loderunner2099.techpique.com">https://loderunner2099.techpique.com</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50979374">https://news.ycombinator.com/item?id=50979374</a></p>
-<p>Points: 3</p>
-<p># Comments: 0</p>
-
-🔗 **Read more:** [https://loderunner2099.techpique.com](https://loderunner2099.techpique.com)
-
----
-
-### 4. Tens of thousands of Hezbollah supporters stage mass protest in central Beirut
+### 1. Tens of thousands of Hezbollah supporters stage mass protest in central Beirut
 
 **Source:** BBC
 
@@ -71,7 +23,7 @@ The protest by the armed group's supporters comes amid the worst confrontation w
 
 ---
 
-### 5. Watch: BBC reports from Hezbollah protest in Beirut
+### 2. Watch: BBC reports from Hezbollah protest in Beirut
 
 **Source:** BBC
 
@@ -84,7 +36,7 @@ More than 150,000 Hezbollah supporters took part in the protest, AFP news agency
 
 ---
 
-### 6. Briefings against King over Lords plan must stop, says No 10
+### 3. Briefings against King over Lords plan must stop, says No 10
 
 **Source:** BBC
 
@@ -97,81 +49,81 @@ The Conservatives had called for an investigation after an unnamed government so
 
 ---
 
-### 7. Jerusalem Daily: Israeli protests against Eisenkot government intensify
+### 4. What will the end of the UN mission in Lebanon mean?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Protests in Israel against the new government intensify, with over 7,000 protestors blocking Tel Aviv’s Ayalon highway.
+United Nations peacekeepers are to leave Lebanon in a phased withdrawal, but the UN mission in Syria has been extended.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss](https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss)
 
 ---
 
-### 8. Chile suspends Anglo American copper mine after toxic river spill
+### 5. Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Chile ordered Anglo American&#039;s Los Bronces copper mine to suspend its operations after it polluted the Mapocho river.
+Jerusalem&#039;s Latin Patriarch Cardinal Pizzaballa led Gaza&#039;s pre-Christmas Mass.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss)
 
 ---
 
-### 9. Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk
+### 6. Local New York governments sue Trump over Lake Ontario name change
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-US Senate approves FISA renewal, extending spy powers amid heated debates over privacy and national security concerns.
+The lake lies along the US-Canada border and its Indigenous name predates both countries by more than a century.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss](https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss](https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss)
 
 ---
 
-### 10. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
+### 7. Iceberg B22A
 
 **Source:** NASA
 
 **Category:** nature
 
 **Description:**
-Natural event: Wildfires
+Natural event: Sea and Lake Ice
 
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297)
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_2736](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_2736)
 
 ---
 
-### 11. Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas
+### 8. Iceberg A76C
 
 **Source:** NASA
 
 **Category:** nature
 
 **Description:**
-Natural event: Wildfires
+Natural event: Sea and Lake Ice
 
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298)
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_5359](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_5359)
 
 ---
 
-### 12. Prescribed Fire BRR Brood Pond RX, Matagorda, Texas
+### 9. Iceberg D32
 
 **Source:** NASA
 
 **Category:** nature
 
 **Description:**
-Natural event: Wildfires
+Natural event: Sea and Lake Ice
 
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27299](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27299)
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6288](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6288)
 
 ---
 
