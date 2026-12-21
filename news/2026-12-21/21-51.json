@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-21T21:51:42+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Hacker News",
+        "NASA",
+        "Al Jazeera",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Ask HN: So, where is all the improvement?",
+            "description": "<p>Good coding AI has been around for a little more than a year. In my company, we've been using it day in day out since Claude code came out. We fixed a lot of bugs, refactored many processes, created a lot of new tools, redesigned a lot of old ones. Things have changed significantly for our users.<p>So the question is: why is nothing else changing at all?<p>In the wild, we mostly see things ported to Rust, and vibe coded games that really aren't that great. In the meantime, none of the products I use have changed at all. At best, there is a \"ask AI\" button that's been added, at worst, it's the same buggy app I've been using for years.<p>I kind of get why my banking apps are still horrible, banks are very cautious because security is critical. But everything else? I can't come up with any big tech company product that has been significantly improved in the last year.<p>I can think of a few reasons for that:<p>1. Maybe companies have a lot in the pipes and we're not yet seeing what new stuff is going to come out.<p>2. Legacy compatibility is slowing everything down as in: \"we'd like to change the app, but this requires migrating the DB, and we're too scared to do that\".<p>Or maybe I'm just blind to new features. But mostly I think the main reason is:<p>3. Why should anyone change a product that works?<p>And I think that kind of changes the paradigm about how I think about products. Coding was never the bottleneck. Aversion to change and lack of good ideas are.<p>That begs the question: Is everything THAT solved that we actually don't want to make things that are already stable any better? Or are we stuck in local minima and too stupid to figure the way out?<p>What does everybody think?</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50993690\">https://news.ycombinator.com/item?id=50993690</a></p>\n<p>Points: 9</p>\n<p># Comments: 7</p>",
+            "url": "https://news.ycombinator.com/item?id=50993690",
+            "published": "Mon, 21 Dec 2026 17:27:26 +0000",
+            "fetched": "2026-12-21T21:51:42+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Pi Roam",
+            "description": "<p>Article URL: <a href=\"https://pi.dev/roam\">https://pi.dev/roam</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50993391\">https://news.ycombinator.com/item?id=50993391</a></p>\n<p>Points: 204</p>\n<p># Comments: 68</p>",
+            "url": "https://pi.dev/roam",
+            "published": "Mon, 21 Dec 2026 17:05:56 +0000",
+            "fetched": "2026-12-21T21:51:42+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Japan favoured by AI models when tested on open-ended cultural questions",
+            "description": "<p>Article URL: <a href=\"https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds\">https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50993159\">https://news.ycombinator.com/item?id=50993159</a></p>\n<p>Points: 43</p>\n<p># Comments: 26</p>",
+            "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
+            "published": "Mon, 21 Dec 2026 16:49:21 +0000",
+            "fetched": "2026-12-21T21:51:42+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "'There is hope and there is a life after this' - Joanne Young speaks after sentencing",
+            "description": "Joanne Young speaks outside court after her husband and four other men were sentenced for the drugging and raping her.",
+            "url": "https://www.bbc.co.uk/news/videos/cmwyy3znn471o?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 21 Dec 2026 17:07:34 GMT",
+            "fetched": "2026-12-21T21:51:42+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "PM vows to take action after anonymous briefings against the King",
+            "description": "Over the weekend an unnamed government figure criticised the King for intervening on plans to scrap the House of Lords.",
+            "url": "https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 21 Dec 2026 12:58:47 GMT",
+            "fetched": "2026-12-21T21:51:42+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'",
+            "description": "Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.",
+            "url": "https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 21 Dec 2026 18:17:47 GMT",
+            "fetched": "2026-12-21T21:51:42+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Sudan gold mine collapse kills at least 30 people",
+            "description": "The Sudanese ⁠Mineral Resources Company says deadly incident occurred after a ladder inside the shaft broke.",
+            "url": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss",
+            "published": "Mon, 21 Dec 2026 17:32:06 +0000",
+            "fetched": "2026-12-21T21:51:42+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Russia accused of involvement in deadly Serbia factory blasts",
+            "description": "US intelligence reportedly links Russia’s military intelligence agency to deadly blasts in Serbia.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
+            "published": "Mon, 21 Dec 2026 17:08:05 +0000",
+            "fetched": "2026-12-21T21:51:42+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Rory Stewart: The United States may no longer be on our side",
+            "description": "UK political pundit Rory Stewart says middle powers must understand that the US could no longer be on their side.",
+            "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/21/rory-stewart-the-united-states-may-no-longer-be-on-our-side?traffic_source=rss",
+            "published": "Mon, 21 Dec 2026 17:00:00 +0000",
+            "fetched": "2026-12-21T21:51:42+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-21T21:51:42+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-21T21:51:42+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire BRR Brood Pond RX, Matagorda, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27299",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-21T21:51:42+03:30"
+        }
+    ]
+}
