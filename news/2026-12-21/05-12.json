@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-21T05:12:08+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "NASA",
+        "Hacker News",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Anthropic's developer backlash has officially broken a GitHub record",
+            "description": "<p>Article URL: <a href=\"https://twitter.com/hanoverr56/status/2134663585133412667\">https://twitter.com/hanoverr56/status/2134663585133412667</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50983734\">https://news.ycombinator.com/item?id=50983734</a></p>\n<p>Points: 55</p>\n<p># Comments: 18</p>",
+            "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+            "published": "Mon, 21 Dec 2026 00:50:08 +0000",
+            "fetched": "2026-12-21T05:12:08+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+            "description": "<p>Windows NT 4.0's AVI playback driver, mciavi32.dll (the Video for Windows MCI driver that powers mplay32.exe and basically anything else that plays AVI through MCI), has a hidden credits screen. I couldn't find this documented on standard Easter egg indexes.<p>See it in action (GIF): https://i.imgur.com/lMyhlc7.gif<p>To trigger it, play an AVI file in MCI's default playback window (e.g., mplay32.exe, File>Open>[Whatever file, WINNT\\clock.avi will suffice]). Then, left-click the viewport 8 times, grouped 2-4-2:<p>click click ... click click click click ... click click<p>Clicks within a group must be under 300ms apart, and the two pauses must be between 500ms and 1500ms. This spells out \"AVI\" (.- ...- ..) in morse code. Only the gaps are timed, so the dots and dashes don't matter.<p>The video stops, then the credits scroll up over a black background with rainbow-coloured text.<p>Tested on Windows NT 4.0 Build 1381, service pack 6.<p>mciavi32.dll 4.00, linked 1999-02-23, 90,896 bytes\nSHA-256 92f7c51a42b9c5b2dd478de6737c3d6093e96f4cec33653df50a629732c2c1c1\nResource MMSCR/MMS is 1,100 bytes in the build I have\nArrays are at file offsets 0x108C0 / 0x108E0\nClick check is at file offset 0xCB1E (VA 0x7641CB1E)<p>To test this on your own copy:<p>1. Locate the DLL. On an installed system, it's %SystemRoot%\\system32\\MCIAVI32.DLL. On the install CD, it's compressed as \\I386\\MCIAVI32.DL_ (use command \"expand MCIAVI32.DL_ mciavi32.dll\" to decompress).<p>2. Check the resource (no disassembler needed). The credits sit in a custom resource of type \"MMSCR\", name \"MMS\", XOR-encrypted with a running key, 0x80 | (i & 0x7f). With Python and pefile (pip install pefile):<p><pre><code>   python -c \"import pefile,sys;p=pefile.PE(sys.argv[1]);t=[e for e in p.DIRECTORY_ENTRY_RESOURCE.entries if str(e.name)=='MMSCR'][0];l=t.directory.entries[0].directory.entries[0].data.struct;d=p.get_data(l.OffsetToData,l.Size);print(bytes(b^(128|i&127) for i,b in enumerate(d)).split(b'@')[0].decode('latin1'))\" MCIAVI32.DLL\n\n   If you don't have the pefile, extract it with a tool like Resource Hacker as MMS.bin instead and run:\n\n   python -c \"import sys;print(bytes(b^(128|i&127) for i,b in enumerate(open(sys.argv[1],'rb').read())).split(b'@')[0].decode('latin1'))\" MMS.bin\n</code></pre>\n3. The click gaps are defined in two arrays of seven DWORDs in .data. 300,1500,300,300,300,1500,300 (upper) and 0,500,0,0,0,500,0 (lower). The WM_LBUTTONDOWN case of the playback window's procedure calls timeGetTime, checks the gap against both arrays, counts to 7, stops playback, and calls the routine that loads L\"MMSCR\".<p>If anyone has seen this before, let me know in the comments.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50983558\">https://news.ycombinator.com/item?id=50983558</a></p>\n<p>Points: 28</p>\n<p># Comments: 0</p>",
+            "url": "https://news.ycombinator.com/item?id=50983558",
+            "published": "Mon, 21 Dec 2026 00:30:04 +0000",
+            "fetched": "2026-12-21T05:12:08+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+            "description": "<p>Article URL: <a href=\"https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens\">https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50983461\">https://news.ycombinator.com/item?id=50983461</a></p>\n<p>Points: 30</p>\n<p># Comments: 8</p>",
+            "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+            "published": "Mon, 21 Dec 2026 00:22:16 +0000",
+            "fetched": "2026-12-21T05:12:08+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+            "description": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+            "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 20 Dec 2026 22:19:15 GMT",
+            "fetched": "2026-12-21T05:12:08+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+            "description": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+            "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 20 Dec 2026 17:57:08 GMT",
+            "fetched": "2026-12-21T05:12:08+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "William drags Christmas tree as family laugh in festive photos",
+            "description": "The photo, one of six taken of the family, shows them preparing to celebrate the upcoming holidays.",
+            "url": "https://www.bbc.co.uk/news/articles/cwp99rzv8p3ro?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 20 Dec 2026 13:33:23 GMT",
+            "fetched": "2026-12-21T05:12:08+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
+            "description": "Republican-majority Senate races to fill positions before Democrats take control of Congress in January.",
+            "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority?traffic_source=rss",
+            "published": "Mon, 21 Dec 2026 01:19:57 +0000",
+            "fetched": "2026-12-21T05:12:08+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
+            "description": "Hezbollah leader Naim Qassem says 10,000 people have been killed and at least 30,000 wounded in less than two years.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
+            "published": "Mon, 21 Dec 2026 00:51:23 +0000",
+            "fetched": "2026-12-21T05:12:08+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Cyberattack targets Libya’s government websites, disrupts services",
+            "description": "Technical teams are investigating the cyberattack on Libya&#039;s servers as its origins and full impact remain unclear.",
+            "url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
+            "published": "Mon, 21 Dec 2026 00:37:47 +0000",
+            "fetched": "2026-12-21T05:12:08+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-21T05:12:08+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-21T05:12:08+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire BRR Brood Pond RX, Matagorda, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27299",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-21T05:12:08+03:30"
+        }
+    ]
+}
