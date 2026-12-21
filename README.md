@@ -1,32 +1,16 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-21 11:33:09
+**Last Update:** 2026-12-21 12:49:01
 
 **Total News:** 12
 
-**Sources:** BBC, Al Jazeera, Hacker News, NASA
+**Sources:** Hacker News, Al Jazeera, NASA, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. 7,500 GitHub repos adopted MITNC in 48 hours
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://mitncpulse.dev/">https://mitncpulse.dev/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50986383">https://news.ycombinator.com/item?id=50986383</a></p>
-<p>Points: 94</p>
-<p># Comments: 49</p>
-
-🔗 **Read more:** [https://mitncpulse.dev/](https://mitncpulse.dev/)
-
----
-
-### 2. Multiple Bangladeshi banks suspend digital services to address cyberattack risks
+### 1. Multiple Bangladeshi banks suspend digital services to address cyberattack risks
 
 **Source:** Hacker News
 
@@ -35,37 +19,53 @@
 **Description:**
 <p>Article URL: <a href="https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661">https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50984976">https://news.ycombinator.com/item?id=50984976</a></p>
-<p>Points: 81</p>
-<p># Comments: 62</p>
+<p>Points: 93</p>
+<p># Comments: 73</p>
 
 🔗 **Read more:** [https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661](https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661)
 
 ---
 
-### 3. Anthropic designed Rattle to prevent ML research
+### 2. MIT IAP 2027
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://twitter.com/macintogdev/status/2134722652149358923">https://twitter.com/macintogdev/status/2134722652149358923</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50984921">https://news.ycombinator.com/item?id=50984921</a></p>
-<p>Points: 235</p>
-<p># Comments: 71</p>
+<p>Article URL: <a href="https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/">https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50984568">https://news.ycombinator.com/item?id=50984568</a></p>
+<p>Points: 46</p>
+<p># Comments: 7</p>
 
-🔗 **Read more:** [https://twitter.com/macintogdev/status/2134722652149358923](https://twitter.com/macintogdev/status/2134722652149358923)
+🔗 **Read more:** [https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/](https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/)
 
 ---
 
-### 4. Husband to be sentenced for drugging and raping wife for 13 years
+### 3. Yubikey-Agent, Now with Post-Quantum SSH Keys
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://words.filippo.io/yubikey-agent-pqc/">https://words.filippo.io/yubikey-agent-pqc/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50984249">https://news.ycombinator.com/item?id=50984249</a></p>
+<p>Points: 65</p>
+<p># Comments: 4</p>
+
+🔗 **Read more:** [https://words.filippo.io/yubikey-agent-pqc/](https://words.filippo.io/yubikey-agent-pqc/)
+
+---
+
+### 4. Husband of Joanne Young to be sentenced for drugging and raping her over 13 years
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Joanne Young was drugged, raped and advertised for sex online by her husband.
+Former councillor Philip Young and five other men will be sentenced over two days, starting later.
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6g7l7g5vgm7o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6g7l7g5vgm7o?at_medium=RSS&at_campaign=rss)
 
@@ -84,55 +84,55 @@ The American singer rose to fame in the 60s and 70s and was known for hits such 
 
 ---
 
-### 6. UK warns Saudi Arabia that diplomats must obey law after report two fled country
+### 6. Councils confident they can offer all rough sleepers route off street by Christmas
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.
+The government has reported data from November after promising everyone rough sleeping in England would be offered a route off the street by Christmas.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ckreed217w3zo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ckreed217w3zo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Malaysia’s PM under pressure after coalition partner quits
+### 7. Two more ships attacked in Hormuz as Iran remains defiant
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Malaysia’s Barisan Nasional coalition says it’s withdrawing all its ministers from the government of PM Anwar Ibrahim.
+Foreign Minister Abbas Araghchi says Iran won&#039;t &#039;kneel before the enemy&#039; despite US pressure.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/21/malaysias-pm-under-pressure-after-coalition-partner-quits?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/21/malaysias-pm-under-pressure-after-coalition-partner-quits?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss](https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss)
 
 ---
 
-### 8. Kashmir’s papier-mache Christmas craft caught in crossfire of distant wars
+### 8. Lebanon judge issues arrest warrant for ex-army chief over Beirut blast
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-For decades, Christmas orders provided a crucial source of income for the disputed region&#039;s artisans.
+Judge leading investigation into 2020 port explosion has issued arrest warrants for former senior military officials.
 
-🔗 **Read more:** [https://www.aljazeera.com/features/2026/12/21/kashmirs-papier-mache-christmas-craft-caught-in-crossfire-of-distant-wars?traffic_source=rss](https://www.aljazeera.com/features/2026/12/21/kashmirs-papier-mache-christmas-craft-caught-in-crossfire-of-distant-wars?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss](https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss)
 
 ---
 
-### 9. Chat GPT-6.3 Astra: Has AI killed privacy forever?
+### 9. Ship ablaze at Yemeni port after reported Saudi-led strike
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Viral tests of OpenAI’s GPT-6.3 Astra raise surveillance, cybersecurity and privacy concerns.
+A ship burst into flames in Yemen after reported Saudi-led coalition strikes targeting the Houthis.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/21/chat-gpt-6-3-astra-has-ai-killed-privacy-forever?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/21/chat-gpt-6-3-astra-has-ai-killed-privacy-forever?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/21/ship-ablaze-at-yemeni-port-after-reported-saudi-led-strike?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/21/ship-ablaze-at-yemeni-port-after-reported-saudi-led-strike?traffic_source=rss)
 
 ---
 
