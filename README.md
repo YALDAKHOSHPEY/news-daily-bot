@@ -1,64 +1,16 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-23 01:13:52
+**Last Update:** 2026-12-23 01:45:04
 
-**Total News:** 12
+**Total News:** 9
 
-**Sources:** NASA, Hacker News, BBC, Al Jazeera
+**Sources:** BBC, NASA, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. The NSF wants to fast-track PhDs
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12">https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51014014">https://news.ycombinator.com/item?id=51014014</a></p>
-<p>Points: 7</p>
-<p># Comments: 0</p>
-
-🔗 **Read more:** [https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12](https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12)
-
----
-
-### 2. Making AI represent knowledge more accurately using less space
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://arxiv.org/abs/2612.32595">https://arxiv.org/abs/2612.32595</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51013783">https://news.ycombinator.com/item?id=51013783</a></p>
-<p>Points: 10</p>
-<p># Comments: 0</p>
-
-🔗 **Read more:** [https://arxiv.org/abs/2612.32595](https://arxiv.org/abs/2612.32595)
-
----
-
-### 3. BookedOS: Community Driven Android E-Ink Experience
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://bookedos.dev/">https://bookedos.dev/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51013634">https://news.ycombinator.com/item?id=51013634</a></p>
-<p>Points: 11</p>
-<p># Comments: 0</p>
-
-🔗 **Read more:** [https://bookedos.dev/](https://bookedos.dev/)
-
----
-
-### 4. Police hunt seventh suspect in Joanne Young case
+### 1. Police hunt seventh suspect in Joanne Young case
 
 **Source:** BBC
 
@@ -71,7 +23,7 @@ Police are still trying to identify an unknown seventh suspect as part of their 
 
 ---
 
-### 5. What we know about Ukraine's new ballistic missile
+### 2. What we know about Ukraine's new ballistic missile
 
 **Source:** BBC
 
@@ -84,59 +36,59 @@ President Zelensky claims a ballistic missile developed in the country hit a Rus
 
 ---
 
-### 6. Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire
+### 3. Man's trial gives rare glimpse into Andrew Mountbatten-Windsor's world
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.
+Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicted for threatening him.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqrkkd74gl1yo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqrkkd74gl1yo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Are Hezbollah protests an existential fight?
+### 4. More than 70 quarantined in Swiss border city after measles outbreak
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-“Hezbollah has made it existential”. Tensions between Hezbollah and the Lebanese state are escalating again.
+More than 350 people across Switzerland, France and Germany traced after three cases were identified in Basel last week.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss](https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss)
 
 ---
 
-### 8. Blackouts and high prices dim Christmas in Cuba
+### 5. Maradona’s medical team sentenced over football legend’s death
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Residents in Cuba say soaring prices and blackouts are making it harder to celebrate Christmas.
+A court in Argentina has sentenced three members of Diego Maradona’s medical team to prison over his death in 2020.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/22/blackouts-and-high-prices-dim-christmas-in-cuba?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/22/blackouts-and-high-prices-dim-christmas-in-cuba?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss)
 
 ---
 
-### 9. Ethiopia seeks $22.5bn compensation from Egypt over Nile projects
+### 6. Father tries to build a life in Spain after Israel killed his wife and son
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Ethiopia is demanding more than $22.5bn from Egypt, accusing Cairo of obstructing over 23 water projects.
+Mohamed al-Kurdi is a father who lost his wife and son to Israel’s genocidal war. He is now in Spain with his daughter.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/22/ethiopia-seeks-22-5bn-compensation-from-egypt-over-nile-projects?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/22/ethiopia-seeks-22-5bn-compensation-from-egypt-over-nile-projects?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss)
 
 ---
 
-### 10. Tropical Cyclone 08P
+### 7. Tropical Cyclone 08P
 
 **Source:** NASA
 
@@ -149,7 +101,7 @@ Natural event: Severe Storms
 
 ---
 
-### 11. Prescribed Fire Rx Newton 0510, Newton, Texas
+### 8. Prescribed Fire Rx Newton 0510, Newton, Texas
 
 **Source:** NASA
 
@@ -162,7 +114,7 @@ Natural event: Wildfires
 
 ---
 
-### 12. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
+### 9. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
 
 **Source:** NASA
 
