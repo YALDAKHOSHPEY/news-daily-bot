@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-22T11:40:27+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Hacker News",
+        "Al Jazeera",
+        "NASA",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "I'm canceling my Anthropic Max subscription",
+            "description": "<p>In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51002983\">https://news.ycombinator.com/item?id=51002983</a></p>\n<p>Points: 47</p>\n<p># Comments: 7</p>",
+            "url": "https://news.ycombinator.com/item?id=51002983",
+            "published": "Tue, 22 Dec 2026 07:34:38 +0000",
+            "fetched": "2026-12-22T11:40:27+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Ask HN: Where did you move to from Claude Code",
+            "description": "<p>For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results.<p>With the recent guardrails changes, I no longer trust the model to write secure code.<p>Where did you move your agentic coding to? Do you pay subscription or per token? What harness do you use?<p>Thanks!</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51002896\">https://news.ycombinator.com/item?id=51002896</a></p>\n<p>Points: 70</p>\n<p># Comments: 33</p>",
+            "url": "https://news.ycombinator.com/item?id=51002896",
+            "published": "Tue, 22 Dec 2026 07:21:28 +0000",
+            "fetched": "2026-12-22T11:40:27+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+            "description": "<p>Article URL: <a href=\"https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27\">https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51002442\">https://news.ycombinator.com/item?id=51002442</a></p>\n<p>Points: 316</p>\n<p># Comments: 94</p>",
+            "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+            "published": "Tue, 22 Dec 2026 06:05:14 +0000",
+            "fetched": "2026-12-22T11:40:27+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+            "description": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+            "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 22 Dec 2026 06:54:51 GMT",
+            "fetched": "2026-12-22T11:40:27+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Ex-husband jailed for life for Joanne Young rape and abuse",
+            "description": "Philip Young is handed a minimum 25-year term for drugging and raping his now ex-wife and four other men are jailed for their involvement.",
+            "url": "https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 21 Dec 2026 19:25:27 GMT",
+            "fetched": "2026-12-22T11:40:27+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Routine baby checks carried out by less qualified staff in parts of England, analysis finds",
+            "description": "Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.",
+            "url": "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 22 Dec 2026 00:08:36 GMT",
+            "fetched": "2026-12-22T11:40:27+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "MERS cases confirmed in China: Here’s what you need to know",
+            "description": "Three people infected with MERS in Urumqi, but the UN health agency has advised against travel restrictions on China.",
+            "url": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss",
+            "published": "Tue, 22 Dec 2026 07:55:59 +0000",
+            "fetched": "2026-12-22T11:40:27+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Famine to hit several areas of South Sudan imminently, experts warn",
+            "description": "Famine Review Committee expects it to occur in three largely opposition-held counties of Jonglei State.",
+            "url": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn?traffic_source=rss",
+            "published": "Tue, 22 Dec 2026 07:43:20 +0000",
+            "fetched": "2026-12-22T11:40:27+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "As the AfD enters power, some in eastern Germany organise to resist",
+            "description": "After a far-right triumph in east Germany, local politicians and activists resist by building on community engagement.",
+            "url": "https://www.aljazeera.com/news/2026/12/22/as-the-afd-enters-power-some-in-eastern-germany-organise-to-resist?traffic_source=rss",
+            "published": "Tue, 22 Dec 2026 07:05:48 +0000",
+            "fetched": "2026-12-22T11:40:27+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-22T11:40:27+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-22T11:40:27+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-22T11:40:27+03:30"
+        }
+    ]
+}

@@ -1,86 +1,88 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-22 05:10:56
+**Last Update:** 2026-12-22 11:40:27
 
 **Total News:** 12
 
-**Sources:** BBC, Al Jazeera, Hacker News, NASA
+**Sources:** Hacker News, Al Jazeera, NASA, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Cwaude's Constitution
+### 1. I'm canceling my Anthropic Max subscription
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://anthwopic.com/constitution-2026">https://anthwopic.com/constitution-2026</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51000311">https://news.ycombinator.com/item?id=51000311</a></p>
-<p>Points: 10</p>
-<p># Comments: 0</p>
+<p>In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue.</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51002983">https://news.ycombinator.com/item?id=51002983</a></p>
+<p>Points: 47</p>
+<p># Comments: 7</p>
 
-🔗 **Read more:** [https://anthwopic.com/constitution-2026](https://anthwopic.com/constitution-2026)
+🔗 **Read more:** [https://news.ycombinator.com/item?id=51002983](https://news.ycombinator.com/item?id=51002983)
 
 ---
 
-### 2. Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you
+### 2. Ask HN: Where did you move to from Claude Code
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://simonwillison.net/2026/Dec/21/claude-5-6/">https://simonwillison.net/2026/Dec/21/claude-5-6/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50999634">https://news.ycombinator.com/item?id=50999634</a></p>
-<p>Points: 41</p>
-<p># Comments: 4</p>
+<p>For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results.<p>With the recent guardrails changes, I no longer trust the model to write secure code.<p>Where did you move your agentic coding to? Do you pay subscription or per token? What harness do you use?<p>Thanks!</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51002896">https://news.ycombinator.com/item?id=51002896</a></p>
+<p>Points: 70</p>
+<p># Comments: 33</p>
 
-🔗 **Read more:** [https://simonwillison.net/2026/Dec/21/claude-5-6/](https://simonwillison.net/2026/Dec/21/claude-5-6/)
+🔗 **Read more:** [https://news.ycombinator.com/item?id=51002896](https://news.ycombinator.com/item?id=51002896)
 
 ---
 
-### 3. Opus 5.6 blocks any research in number theory and algebraic geometry
+### 3. Claude won't finish an XSS audit on my own website without “Defense Access”
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://twitter.com/littmath/status/2135122318204526837">https://twitter.com/littmath/status/2135122318204526837</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50999499">https://news.ycombinator.com/item?id=50999499</a></p>
-<p>Points: 43</p>
-<p># Comments: 4</p>
+<p>Article URL: <a href="https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27">https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51002442">https://news.ycombinator.com/item?id=51002442</a></p>
+<p>Points: 316</p>
+<p># Comments: 94</p>
 
-🔗 **Read more:** [https://twitter.com/littmath/status/2135122318204526837](https://twitter.com/littmath/status/2135122318204526837)
+🔗 **Read more:** [https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27)
 
 ---
 
-### 4. Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life
+### 4. US Congress passes AI chip export restrictions in wake of Nvidia scandal
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Philip Young has been handed a minimum 25-year term for drugging and raping his ex-wife, and four other men have been jailed for their involvement.
+China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 5. Ex-husband jailed for life for Joanne Young rape and abuse
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+Philip Young is handed a minimum 25-year term for drugging and raping his now ex-wife and four other men are jailed for their involvement.
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss)
-
----
-
-### 5. 'There is hope and there is a life after this' : Watch Joanne Young speak after sentencing
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Joanne Young speaks outside court after her husband and four other men were sentenced for the drugging and raping her.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cmwyy3znn471o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cmwyy3znn471o?at_medium=RSS&at_campaign=rss)
 
 ---
 
@@ -97,42 +99,42 @@ Some areas are not using health visitors for vital checks on a huge scale in Eng
 
 ---
 
-### 7. Six-storey building collapses in Konya, Turkiye
+### 7. MERS cases confirmed in China: Here’s what you need to know
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-One person has been killed and six rescued alive after a six-storey apartment building collapsed in the central Turkye.
+Three people infected with MERS in Urumqi, but the UN health agency has advised against travel restrictions on China.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/22/six-storey-building-collapses-in-konya-turkiye?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/22/six-storey-building-collapses-in-konya-turkiye?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss](https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss)
 
 ---
 
-### 8. Poland detains four suspected of Russia-linked arson plots
+### 8. Famine to hit several areas of South Sudan imminently, experts warn
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Poland thwarts arson plot on a warehouse for Ukraine aid, catching suspects in a &#039;prepared ambush&#039;.
+Famine Review Committee expects it to occur in three largely opposition-held counties of Jonglei State.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss](https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn?traffic_source=rss](https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn?traffic_source=rss)
 
 ---
 
-### 9. Sirens sound as Kuwait comes under Iranian attack
+### 9. As the AfD enters power, some in eastern Germany organise to resist
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Sirens sounded across Kuwait City as the military responded to missile and drone threats.
+After a far-right triumph in east Germany, local politicians and activists resist by building on community engagement.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/22/as-the-afd-enters-power-some-in-eastern-germany-organise-to-resist?traffic_source=rss](https://www.aljazeera.com/news/2026/12/22/as-the-afd-enters-power-some-in-eastern-germany-organise-to-resist?traffic_source=rss)
 
 ---
 
