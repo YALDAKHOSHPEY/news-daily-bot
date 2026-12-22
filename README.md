@@ -1,139 +1,138 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-22 20:31:15
+**Last Update:** 2026-12-23 01:13:52
 
 **Total News:** 12
 
-**Sources:** BBC, Al Jazeera, Hacker News, NASA
+**Sources:** NASA, Hacker News, BBC, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. ICE is building a surveillance system to track US drivers in real time
+### 1. The NSF wants to fast-track PhDs
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.independent.co.uk/news/world/americas/ice-intelligence-surveillance-system-trump-b3106364.html">https://www.independent.co.uk/news/world/americas/ice-intelligence-surveillance-system-trump-b3106364.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51008815">https://news.ycombinator.com/item?id=51008815</a></p>
-<p>Points: 17</p>
-<p># Comments: 1</p>
-
-🔗 **Read more:** [https://www.independent.co.uk/news/world/americas/ice-intelligence-surveillance-system-trump-b3106364.html](https://www.independent.co.uk/news/world/americas/ice-intelligence-surveillance-system-trump-b3106364.html)
-
----
-
-### 2. Mistral Discovery: Frontier AI in the hands of scientists
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://mistral.ai/news/mistral-discovery/">https://mistral.ai/news/mistral-discovery/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51008586">https://news.ycombinator.com/item?id=51008586</a></p>
-<p>Points: 75</p>
-<p># Comments: 7</p>
-
-🔗 **Read more:** [https://mistral.ai/news/mistral-discovery/](https://mistral.ai/news/mistral-discovery/)
-
----
-
-### 3. Show HN: Native macOS Immich App
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>I've been hosting an Immich instance for a while now, and the mobile apps are just okay. However, coming from Photos.app on a Mac, I missed having a real, native Mac app. So, I tried to make one. Check it out! The TestFlight link on the page is free.</p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51008514">https://news.ycombinator.com/item?id=51008514</a></p>
-<p>Points: 3</p>
+<p>Article URL: <a href="https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12">https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51014014">https://news.ycombinator.com/item?id=51014014</a></p>
+<p>Points: 7</p>
 <p># Comments: 0</p>
 
-🔗 **Read more:** [https://semblense.ricobeck.de](https://semblense.ricobeck.de)
+🔗 **Read more:** [https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12](https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12)
 
 ---
 
-### 4. Sixth man jailed for sexual abuse of Joanne Young
+### 2. Making AI represent knowledge more accurately using less space
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://arxiv.org/abs/2612.32595">https://arxiv.org/abs/2612.32595</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51013783">https://news.ycombinator.com/item?id=51013783</a></p>
+<p>Points: 10</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://arxiv.org/abs/2612.32595](https://arxiv.org/abs/2612.32595)
+
+---
+
+### 3. BookedOS: Community Driven Android E-Ink Experience
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://bookedos.dev/">https://bookedos.dev/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51013634">https://news.ycombinator.com/item?id=51013634</a></p>
+<p>Points: 11</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://bookedos.dev/](https://bookedos.dev/)
+
+---
+
+### 4. Police hunt seventh suspect in Joanne Young case
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Mohammed Hassan was one of the men who attacked Joanne Young after she was drugged and advertised to strangers online by her husband.
+Police are still trying to identify an unknown seventh suspect as part of their ongoing investigation.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cjqllvyeql4yo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cjqllvyeql4yo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6vgglnmgjymo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6vgglnmgjymo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Burnham says men and boys need to call out abuse after Joanne Young case
+### 5. What we know about Ukraine's new ballistic missile
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Rape Crisis warns that cases where women are drugged and abused are "significantly more common than we previously thought".
+President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Man convicted of threatening Andrew Mountbatten-Windsor
+### 6. Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Alex Jenkinson, 39, sprinted after the former prince's car wearing a balaclava near the Sandringham Estate in May.
+The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cw200mzxd5y2o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cw200mzxd5y2o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Maradona doctors given prison terms of up to 10 years over his death
+### 7. Are Hezbollah protests an existential fight?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Six members of the Argentinean football legend&#039;s medical team were convicted on charges related to his death in 2020.
+“Hezbollah has made it existential”. Tensions between Hezbollah and the Lebanese state are escalating again.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/22/maradona-doctors-given-prison-terms-of-up-to-10-years-over-his-death?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/22/maradona-doctors-given-prison-terms-of-up-to-10-years-over-his-death?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight?traffic_source=rss)
 
 ---
 
-### 8. Mystery drone attack kills one Iraqi and three Iranians: What do we know?
+### 8. Blackouts and high prices dim Christmas in Cuba
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Iraq has been caught between the competing ambitions of Tehran and Washington as it aims to strengthen its sovereignty.
+Residents in Cuba say soaring prices and blackouts are making it harder to celebrate Christmas.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss](https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/22/blackouts-and-high-prices-dim-christmas-in-cuba?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/22/blackouts-and-high-prices-dim-christmas-in-cuba?traffic_source=rss)
 
 ---
 
-### 9. Diego Maradona: The people’s anti-colonial footballer
+### 9. Ethiopia seeks $22.5bn compensation from Egypt over Nile projects
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Al Jazeera’s Ahmed Ghoneim explores how Maradona’s anti-colonial politics helped shape his larger-than-life legend.
+Ethiopia is demanding more than $22.5bn from Egypt, accusing Cairo of obstructing over 23 water projects.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/22/diego-maradona-the-peoples-anti-colonial-footballer?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/22/diego-maradona-the-peoples-anti-colonial-footballer?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/22/ethiopia-seeks-22-5bn-compensation-from-egypt-over-nile-projects?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/22/ethiopia-seeks-22-5bn-compensation-from-egypt-over-nile-projects?traffic_source=rss)
 
 ---
 
