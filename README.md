@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-22 04:34:04
+**Last Update:** 2026-12-22 05:10:56
 
 **Total News:** 12
 
-**Sources:** BBC, Hacker News, NASA, Al Jazeera
+**Sources:** BBC, Al Jazeera, Hacker News, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. We are entering the software singularity
+### 1. Cwaude's Constitution
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://borischerny.com/ai/2026/12/21/software-singularity.html">https://borischerny.com/ai/2026/12/21/software-singularity.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50999769">https://news.ycombinator.com/item?id=50999769</a></p>
-<p>Points: 13</p>
-<p># Comments: 7</p>
+<p>Article URL: <a href="https://anthwopic.com/constitution-2026">https://anthwopic.com/constitution-2026</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51000311">https://news.ycombinator.com/item?id=51000311</a></p>
+<p>Points: 10</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://borischerny.com/ai/2026/12/21/software-singularity.html](https://borischerny.com/ai/2026/12/21/software-singularity.html)
+🔗 **Read more:** [https://anthwopic.com/constitution-2026](https://anthwopic.com/constitution-2026)
 
 ---
 
-### 2. Apple Container
+### 2. Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/apple/container">https://github.com/apple/container</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50999318">https://news.ycombinator.com/item?id=50999318</a></p>
-<p>Points: 37</p>
-<p># Comments: 11</p>
+<p>Article URL: <a href="https://simonwillison.net/2026/Dec/21/claude-5-6/">https://simonwillison.net/2026/Dec/21/claude-5-6/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50999634">https://news.ycombinator.com/item?id=50999634</a></p>
+<p>Points: 41</p>
+<p># Comments: 4</p>
 
-🔗 **Read more:** [https://github.com/apple/container](https://github.com/apple/container)
+🔗 **Read more:** [https://simonwillison.net/2026/Dec/21/claude-5-6/](https://simonwillison.net/2026/Dec/21/claude-5-6/)
 
 ---
 
-### 3. Opus 5.6 can't write a tokenizer
+### 3. Opus 5.6 blocks any research in number theory and algebraic geometry
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1">https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50999227">https://news.ycombinator.com/item?id=50999227</a></p>
-<p>Points: 403</p>
-<p># Comments: 125</p>
+<p>Article URL: <a href="https://twitter.com/littmath/status/2135122318204526837">https://twitter.com/littmath/status/2135122318204526837</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50999499">https://news.ycombinator.com/item?id=50999499</a></p>
+<p>Points: 43</p>
+<p># Comments: 4</p>
 
-🔗 **Read more:** [https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1)
+🔗 **Read more:** [https://twitter.com/littmath/status/2135122318204526837](https://twitter.com/littmath/status/2135122318204526837)
 
 ---
 
@@ -97,7 +97,33 @@ Some areas are not using health visitors for vital checks on a huge scale in Eng
 
 ---
 
-### 7. Sirens sound as Kuwait comes under Iranian attack
+### 7. Six-storey building collapses in Konya, Turkiye
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+One person has been killed and six rescued alive after a six-storey apartment building collapsed in the central Turkye.
+
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/22/six-storey-building-collapses-in-konya-turkiye?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/22/six-storey-building-collapses-in-konya-turkiye?traffic_source=rss)
+
+---
+
+### 8. Poland detains four suspected of Russia-linked arson plots
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Poland thwarts arson plot on a warehouse for Ukraine aid, catching suspects in a &#039;prepared ambush&#039;.
+
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss](https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss)
+
+---
+
+### 9. Sirens sound as Kuwait comes under Iranian attack
 
 **Source:** Al Jazeera
 
@@ -107,32 +133,6 @@ Some areas are not using health visitors for vital checks on a huge scale in Eng
 Sirens sounded across Kuwait City as the military responded to missile and drone threats.
 
 🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss)
-
----
-
-### 8. Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-IRGC says it targeted Patriot missiles at Kuwait air base as Iraq condemns deadly drone strike south of Baghdad.
-
-🔗 **Read more:** [https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss](https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss)
-
----
-
-### 9. North Korea adopts new measures to strengthen nuclear arsenal
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-Leader Kim Jong Un reaffirms stance that North&#039;s nuclear status is irreversible.
-
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss](https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss)
 
 ---
 
