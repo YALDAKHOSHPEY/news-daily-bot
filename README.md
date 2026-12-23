@@ -1,73 +1,73 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-24 00:28:10
+**Last Update:** 2026-12-24 02:50:34
 
 **Total News:** 12
 
-**Sources:** Hacker News, NASA, Al Jazeera, BBC
+**Sources:** NASA, Al Jazeera, BBC, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. Reverse-engineering a tiny 1980s chip that plays Christmas tunes
+### 1. The Tragedy of WebRTC
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html">http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51028154">https://news.ycombinator.com/item?id=51028154</a></p>
-<p>Points: 25</p>
-<p># Comments: 5</p>
+<p>Article URL: <a href="https://pion.ly/blog/the-tragedy-of-webrtc/">https://pion.ly/blog/the-tragedy-of-webrtc/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51029680">https://news.ycombinator.com/item?id=51029680</a></p>
+<p>Points: 10</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html](http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html)
+🔗 **Read more:** [https://pion.ly/blog/the-tragedy-of-webrtc/](https://pion.ly/blog/the-tragedy-of-webrtc/)
 
 ---
 
-### 2. Firecracker vs. GVisor for AI Agent Sandboxes
+### 2. Ironies of Automation [pdf]
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes">https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51028083">https://news.ycombinator.com/item?id=51028083</a></p>
-<p>Points: 17</p>
+<p>Article URL: <a href="https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf">https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51029408">https://news.ycombinator.com/item?id=51029408</a></p>
+<p>Points: 21</p>
 <p># Comments: 2</p>
 
-🔗 **Read more:** [https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes](https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes)
+🔗 **Read more:** [https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf](https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf)
 
 ---
 
-### 3. The Technobenedictine Way
+### 3. DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://longnow.org/ideas/digital-monasticism-benedict-john-last/">https://longnow.org/ideas/digital-monasticism-benedict-john-last/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51027650">https://news.ycombinator.com/item?id=51027650</a></p>
-<p>Points: 12</p>
-<p># Comments: 2</p>
+<p>Article URL: <a href="https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e">https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51029028">https://news.ycombinator.com/item?id=51029028</a></p>
+<p>Points: 37</p>
+<p># Comments: 12</p>
 
-🔗 **Read more:** [https://longnow.org/ideas/digital-monasticism-benedict-john-last/](https://longnow.org/ideas/digital-monasticism-benedict-john-last/)
+🔗 **Read more:** [https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e](https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e)
 
 ---
 
-### 4. Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches
+### 4. Two-day Christmas ceasefire between Ukraine and Russia begins
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.
+Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss)
 
 ---
 
@@ -97,42 +97,42 @@ Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor a
 
 ---
 
-### 7. Is Iran’s influence in the Middle East waning?
+### 7. Chile shuts down major copper mine amid environmental contamination crisis
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Drone strike near Baghdad kills commander of an Iran-aligned Iraqi armed group.
+Anglo American executives face legal scrutiny over the country&#039;s &#039;greatest environmental tragedy&#039;.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss](https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss)
 
 ---
 
-### 8. ‘Toyflation’ hits Christmas gift prices in US
+### 8. Why are Democrats calling out Trump’s $25m Red Cross building deal?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Toy prices in the US have risen 13% since the war on Iran began, driven by tariffs and higher shipping costs.
+The Trump administration agreed to sell the American Red Cross’s historic headquarters to a private foundation.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/23/why-are-democrats-calling-out-trumps-25m-red-cross-building-deal?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/23/why-are-democrats-calling-out-trumps-25m-red-cross-building-deal?traffic_source=rss)
 
 ---
 
-### 9. Drone attacks target three oil tankers near Basra, Iraq halts oil exports
+### 9. South Korean students protest ousting of Supreme Court chief justice
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A security official tells Al Jazeera Iraq is unable to export oil as drone attacks escalate near the port of Basra.
+Thousands of South Korean students protest the government&#039;s push to oust the Supreme Court chief justice.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss](https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss)
 
 ---
 
