@@ -1,78 +1,90 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-23 06:09:55
+**Last Update:** 2026-12-23 11:30:08
 
 **Total News:** 12
 
-**Sources:** BBC, Al Jazeera, Hacker News, NASA
+**Sources:** BBC, Al Jazeera, NASA, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. Clint Eastwood Dead at 96
+### 1. Using GitHub from IPv6-only hosts
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html">https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51017091">https://news.ycombinator.com/item?id=51017091</a></p>
-<p>Points: 109</p>
-<p># Comments: 16</p>
-
-🔗 **Read more:** [https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html](https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html)
-
----
-
-### 2. Tiny Hat Linux – the new distro for old computers
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://github.com/xyproto/tinyhat">https://github.com/xyproto/tinyhat</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51016887">https://news.ycombinator.com/item?id=51016887</a></p>
+<p>Article URL: <a href="https://bitblueten.de/posts/2026-01-24-github-ipv6/">https://bitblueten.de/posts/2026-01-24-github-ipv6/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51019417">https://news.ycombinator.com/item?id=51019417</a></p>
 <p>Points: 10</p>
 <p># Comments: 2</p>
 
-🔗 **Read more:** [https://github.com/xyproto/tinyhat](https://github.com/xyproto/tinyhat)
+🔗 **Read more:** [https://bitblueten.de/posts/2026-01-24-github-ipv6/](https://bitblueten.de/posts/2026-01-24-github-ipv6/)
 
 ---
 
-### 3. Cloudflare's Responsible AI page stops saying they don't train LLMs on your data
+### 2. Independent Assessment of Anthropic’s Agent Control and Monitoring Systems
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>On December 8, the page said:<p>> What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs.<p><a href="https://web.archive.org/web/20261208220914/https://www.cloudflare.com/trust-hub/responsible-ai/" rel="nofollow">https://web.archive.org/web/20261208220914/https://www.cloud...</a><p>By December 15 (the next archive.org snapshot), that sentence had been removed.<p><a href="https://web.archive.org/web/20261215162727/https://www.cloudflare.com/trust-hub/responsible-ai/" rel="nofollow">https://web.archive.org/web/20261215162727/https://www.cloud...</a><p>Does anyone know what LLMs they're now training on customers' data?</p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51016411">https://news.ycombinator.com/item?id=51016411</a></p>
-<p>Points: 141</p>
-<p># Comments: 13</p>
+<p>Article URL: <a href="https://metr.org/blog/2026-12-22-anthropic-control-assessment/">https://metr.org/blog/2026-12-22-anthropic-control-assessment/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51019266">https://news.ycombinator.com/item?id=51019266</a></p>
+<p>Points: 59</p>
+<p># Comments: 18</p>
 
-🔗 **Read more:** [https://news.ycombinator.com/item?id=51016411](https://news.ycombinator.com/item?id=51016411)
+🔗 **Read more:** [https://metr.org/blog/2026-12-22-anthropic-control-assessment/](https://metr.org/blog/2026-12-22-anthropic-control-assessment/)
 
 ---
 
-### 4. Clint Eastwood: Giant of American cinema who spent decades at the top
+### 3. Targeted model compression leads to compute multipliers
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.doubleai.com/research/compression-and-mechanistic-intervention">https://www.doubleai.com/research/compression-and-mechanistic-intervention</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51019239">https://news.ycombinator.com/item?id=51019239</a></p>
+<p>Points: 9</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://www.doubleai.com/research/compression-and-mechanistic-intervention](https://www.doubleai.com/research/compression-and-mechanistic-intervention)
+
+---
+
+### 4. Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Eastwood led the revival of the western genre and proved himself just as successful behind the camera.
+After starting out as 6'4" Californian cowboy, Clint Eastwood took on a variety of roles and self-directed movies that won Oscar after Oscar.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Trump confirms deal to sell historic property near White House to his library foundation
+### 5. Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 6. Trump confirms deal to sell historic property near White House to his library foundation
 
 **Source:** BBC
 
@@ -85,55 +97,42 @@ Critics say the $25m price tag is a fraction of the value of the Red Cross headq
 
 ---
 
-### 6. An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-The emergence of one of Brazil's uncontacted tribes has raised questions over  national policy
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran
+### 7. Qatar’s hedge against Hormuz, and the opportunity beyond it
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-US president meets Israel&#039;s Eisenkot in Florida, says he would back Israel if it acts against Hamas for not disarming.
+Buying US LNG can help Qatar diversify supplies, but long-term economic resilience requires investing beyond gas.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss](https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/opinions/2026/12/23/qatars-hedge-against-hormuz-and-the-opportunity-beyond-it?traffic_source=rss](https://www.aljazeera.com/opinions/2026/12/23/qatars-hedge-against-hormuz-and-the-opportunity-beyond-it?traffic_source=rss)
 
 ---
 
-### 8. Anti-Eisenkot government protests in Israel
+### 8. Pakistan launches deadly air raids on Afghanistan
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Thousands of Israelis are protesting for another night against Prime Minister Gadi Eisenkot’s government.
+Pakistan says military hit two sites in Afghanistan’s Paktika province, killing 19 members of armed groups.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike?traffic_source=rss](https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike?traffic_source=rss)
 
 ---
 
-### 9. Eisenkot thanks ‘best friend of Israel’ Trump
+### 9. US military kills two people in strike on alleged drug boat in Caribbean
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Israel&#039;s new Prime Minister Gadi Eisenkot says he’s ‘appreciative’ of US President Donald Trump&#039;s support.
+Rights groups say US&#039;s continued campaign of striking alleged drug trafficking boats amounts to extrajudicial killing.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss](https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss)
 
 ---
 
