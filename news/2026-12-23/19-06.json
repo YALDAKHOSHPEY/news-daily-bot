@@ -1,0 +1,112 @@
+{
+    "update_time": "2026-12-23T19:06:45+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 11,
+    "sources_used": [
+        "Hacker News",
+        "BBC",
+        "Al Jazeera",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Digikey Dynamic Pricing",
+            "description": "<p>My US company has been using Digikey for over 41 years and it with sadness that we stop. We have caught them red-handed charging us more according to customer for parts. AI confirms that they acknowledge customer-specific pricing and that others have had the same experience. They call it \"modernizing\". I call it fraud. We can see a lower price and but cannot have it.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51023937\">https://news.ycombinator.com/item?id=51023937</a></p>\n<p>Points: 16</p>\n<p># Comments: 2</p>",
+            "url": "https://news.ycombinator.com/item?id=51023937",
+            "published": "Wed, 23 Dec 2026 14:57:47 +0000",
+            "fetched": "2026-12-23T19:06:45+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Is Technological Stagnation Behind Construction's Poor Productivity?",
+            "description": "<p>Article URL: <a href=\"https://www.construction-physics.com/p/is-technological-stagnation-behind\">https://www.construction-physics.com/p/is-technological-stagnation-behind</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51023871\">https://news.ycombinator.com/item?id=51023871</a></p>\n<p>Points: 21</p>\n<p># Comments: 13</p>",
+            "url": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
+            "published": "Wed, 23 Dec 2026 14:52:28 +0000",
+            "fetched": "2026-12-23T19:06:45+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "GLM-5.4 Weights Released",
+            "description": "<p>Article URL: <a href=\"https://huggingface.co/zai-org/GLM-5.4\">https://huggingface.co/zai-org/GLM-5.4</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51023701\">https://news.ycombinator.com/item?id=51023701</a></p>\n<p>Points: 53</p>\n<p># Comments: 9</p>",
+            "url": "https://huggingface.co/zai-org/GLM-5.4",
+            "published": "Wed, 23 Dec 2026 14:42:01 +0000",
+            "fetched": "2026-12-23T19:06:45+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+            "description": "Arnold Schwarzenegger is among the Hollywood stars paying tribute to the acclaimed actor and director.",
+            "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 23 Dec 2026 12:30:29 GMT",
+            "fetched": "2026-12-23T19:06:45+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "'Camera captures a lot if you allow it': Eastwood on being an introvert",
+            "description": "Presenter Michael Parkinson asked Clint Eastwood about his introverted personality in 2003.",
+            "url": "https://www.bbc.co.uk/news/videos/c8e33z3yg1d4o?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 23 Dec 2026 15:16:52 GMT",
+            "fetched": "2026-12-23T19:06:45+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+            "description": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
+            "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 23 Dec 2026 14:08:12 GMT",
+            "fetched": "2026-12-23T19:06:45+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "England cricketer Carse reprimanded over nightclub incident but escapes ban",
+            "description": "Reprimand follows incident in which fast bowler was handcuffed by police on suspicion of being drunk and disorderly.",
+            "url": "https://www.aljazeera.com/sports/2026/12/23/england-cricketer-carse-reprimanded-over-nightclub-incident-but-escapes-ban?traffic_source=rss",
+            "published": "Wed, 23 Dec 2026 15:05:33 +0000",
+            "fetched": "2026-12-23T19:06:45+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Ukrainians shelter in Kyiv’s metro station before Christmas ceasefire",
+            "description": "Footage shows Ukrainians taking shelter in a Kyiv metro station during an air raid alert on Wednesday",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/ukrainians-shelter-in-kyivs-metro-station-before-christmas-ceasefire?traffic_source=rss",
+            "published": "Wed, 23 Dec 2026 15:03:08 +0000",
+            "fetched": "2026-12-23T19:06:45+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Argentine president mocks opposition members of parliament",
+            "description": "Argentina’s President Javier Milei mocked opposition lawmakers with fake crying gestures in parliament",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/argentine-president-mocks-opposition-members-of-parliament?traffic_source=rss",
+            "published": "Wed, 23 Dec 2026 14:39:57 +0000",
+            "fetched": "2026-12-23T19:06:45+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-23T19:06:45+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-23T19:06:45+03:30"
+        }
+    ]
+}
