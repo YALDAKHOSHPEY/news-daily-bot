@@ -1,91 +1,77 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-23 19:06:45
+**Last Update:** 2026-12-23 21:31:08
 
 **Total News:** 11
 
-**Sources:** Hacker News, BBC, Al Jazeera, NASA
+**Sources:** Hacker News, Al Jazeera, BBC, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. Digikey Dynamic Pricing
+### 1. Inference Engineering for Decision Models
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>My US company has been using Digikey for over 41 years and it with sadness that we stop. We have caught them red-handed charging us more according to customer for parts. AI confirms that they acknowledge customer-specific pricing and that others have had the same experience. They call it "modernizing". I call it fraud. We can see a lower price and but cannot have it.</p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51023937">https://news.ycombinator.com/item?id=51023937</a></p>
-<p>Points: 16</p>
-<p># Comments: 2</p>
+<p>Article URL: <a href="https://www.baseten.co/blog/inference-engineering-for-decision-models/">https://www.baseten.co/blog/inference-engineering-for-decision-models/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51025904">https://news.ycombinator.com/item?id=51025904</a></p>
+<p>Points: 3</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://news.ycombinator.com/item?id=51023937](https://news.ycombinator.com/item?id=51023937)
+🔗 **Read more:** [https://www.baseten.co/blog/inference-engineering-for-decision-models/](https://www.baseten.co/blog/inference-engineering-for-decision-models/)
 
 ---
 
-### 2. Is Technological Stagnation Behind Construction's Poor Productivity?
+### 2. Shellvetica
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.construction-physics.com/p/is-technological-stagnation-behind">https://www.construction-physics.com/p/is-technological-stagnation-behind</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51023871">https://news.ycombinator.com/item?id=51023871</a></p>
-<p>Points: 21</p>
-<p># Comments: 13</p>
+<p>Article URL: <a href="https://eieio.games/shellvetica/">https://eieio.games/shellvetica/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51025885">https://news.ycombinator.com/item?id=51025885</a></p>
+<p>Points: 96</p>
+<p># Comments: 15</p>
 
-🔗 **Read more:** [https://www.construction-physics.com/p/is-technological-stagnation-behind](https://www.construction-physics.com/p/is-technological-stagnation-behind)
+🔗 **Read more:** [https://eieio.games/shellvetica/](https://eieio.games/shellvetica/)
 
 ---
 
-### 3. GLM-5.4 Weights Released
+### 3. OSS Scanner: Early results and updates
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://huggingface.co/zai-org/GLM-5.4">https://huggingface.co/zai-org/GLM-5.4</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51023701">https://news.ycombinator.com/item?id=51023701</a></p>
-<p>Points: 53</p>
-<p># Comments: 9</p>
+<p>Article URL: <a href="https://www.anthropic.com/research/oss-scanner-dec-2026">https://www.anthropic.com/research/oss-scanner-dec-2026</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51025439">https://news.ycombinator.com/item?id=51025439</a></p>
+<p>Points: 20</p>
+<p># Comments: 7</p>
 
-🔗 **Read more:** [https://huggingface.co/zai-org/GLM-5.4](https://huggingface.co/zai-org/GLM-5.4)
+🔗 **Read more:** [https://www.anthropic.com/research/oss-scanner-dec-2026](https://www.anthropic.com/research/oss-scanner-dec-2026)
 
 ---
 
-### 4. Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96
+### 4. Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Arnold Schwarzenegger is among the Hollywood stars paying tribute to the acclaimed actor and director.
+Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss)
-
----
-
-### 5. 'Camera captures a lot if you allow it': Eastwood on being an introvert
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Presenter Michael Parkinson asked Clint Eastwood about his introverted personality in 2003.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c8e33z3yg1d4o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c8e33z3yg1d4o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Deadly Russian strike on Kyiv damages residential buildings and a school
+### 5. Deadly Russian strike on Kyiv damages residential buildings and a school
 
 **Source:** BBC
 
@@ -98,42 +84,55 @@ The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential
 
 ---
 
-### 7. England cricketer Carse reprimanded over nightclub incident but escapes ban
+### 6. Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96
 
-**Source:** Al Jazeera
+**Source:** BBC
 
 **Category:** world
 
 **Description:**
-Reprimand follows incident in which fast bowler was handcuffed by police on suspicion of being drunk and disorderly.
+Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/23/england-cricketer-carse-reprimanded-over-nightclub-incident-but-escapes-ban?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/23/england-cricketer-carse-reprimanded-over-nightclub-incident-but-escapes-ban?traffic_source=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 8. Ukrainians shelter in Kyiv’s metro station before Christmas ceasefire
+### 7. Argentina approves tax breaks to attract AI data centre investment
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Footage shows Ukrainians taking shelter in a Kyiv metro station during an air raid alert on Wednesday
+Milei seeks to boost the economy ahead of next year&#039;s elections, but critics warn of risks to water and energy supplies.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/23/ukrainians-shelter-in-kyivs-metro-station-before-christmas-ceasefire?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/23/ukrainians-shelter-in-kyivs-metro-station-before-christmas-ceasefire?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss)
 
 ---
 
-### 9. Argentine president mocks opposition members of parliament
+### 8. Is NATO still fit for purpose? Military chief on a changing threat
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Argentina’s President Javier Milei mocked opposition lawmakers with fake crying gestures in parliament
+NATO&#039;s military chief says the alliance is investing in filling gaps as the US scales down its commitments.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/23/argentine-president-mocks-opposition-members-of-parliament?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/23/argentine-president-mocks-opposition-members-of-parliament?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss](https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss)
+
+---
+
+### 9. People in Lebanon adapt to protests and road closures
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+People in Lebanon are affected by road closures as pro-Hezbollah protests enter their fourth week.
+
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss)
 
 ---
 
