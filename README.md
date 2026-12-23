@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-23 21:31:08
+**Last Update:** 2026-12-24 00:28:10
 
-**Total News:** 11
+**Total News:** 12
 
-**Sources:** Hacker News, Al Jazeera, BBC, NASA
+**Sources:** Hacker News, NASA, Al Jazeera, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Inference Engineering for Decision Models
+### 1. Reverse-engineering a tiny 1980s chip that plays Christmas tunes
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.baseten.co/blog/inference-engineering-for-decision-models/">https://www.baseten.co/blog/inference-engineering-for-decision-models/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51025904">https://news.ycombinator.com/item?id=51025904</a></p>
-<p>Points: 3</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html">http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51028154">https://news.ycombinator.com/item?id=51028154</a></p>
+<p>Points: 25</p>
+<p># Comments: 5</p>
 
-🔗 **Read more:** [https://www.baseten.co/blog/inference-engineering-for-decision-models/](https://www.baseten.co/blog/inference-engineering-for-decision-models/)
+🔗 **Read more:** [http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html](http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html)
 
 ---
 
-### 2. Shellvetica
+### 2. Firecracker vs. GVisor for AI Agent Sandboxes
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://eieio.games/shellvetica/">https://eieio.games/shellvetica/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51025885">https://news.ycombinator.com/item?id=51025885</a></p>
-<p>Points: 96</p>
-<p># Comments: 15</p>
+<p>Article URL: <a href="https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes">https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51028083">https://news.ycombinator.com/item?id=51028083</a></p>
+<p>Points: 17</p>
+<p># Comments: 2</p>
 
-🔗 **Read more:** [https://eieio.games/shellvetica/](https://eieio.games/shellvetica/)
+🔗 **Read more:** [https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes](https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes)
 
 ---
 
-### 3. OSS Scanner: Early results and updates
+### 3. The Technobenedictine Way
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.anthropic.com/research/oss-scanner-dec-2026">https://www.anthropic.com/research/oss-scanner-dec-2026</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51025439">https://news.ycombinator.com/item?id=51025439</a></p>
-<p>Points: 20</p>
-<p># Comments: 7</p>
+<p>Article URL: <a href="https://longnow.org/ideas/digital-monasticism-benedict-john-last/">https://longnow.org/ideas/digital-monasticism-benedict-john-last/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51027650">https://news.ycombinator.com/item?id=51027650</a></p>
+<p>Points: 12</p>
+<p># Comments: 2</p>
 
-🔗 **Read more:** [https://www.anthropic.com/research/oss-scanner-dec-2026](https://www.anthropic.com/research/oss-scanner-dec-2026)
+🔗 **Read more:** [https://longnow.org/ideas/digital-monasticism-benedict-john-last/](https://longnow.org/ideas/digital-monasticism-benedict-john-last/)
 
 ---
 
@@ -71,7 +71,7 @@ Those killed include a mother and her two daughters in Zaporizhzhia, as a sustai
 
 ---
 
-### 5. Deadly Russian strike on Kyiv damages residential buildings and a school
+### 5. Deadly strike on Kyiv damages homes and school ahead of ceasefire
 
 **Source:** BBC
 
@@ -97,42 +97,42 @@ Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor a
 
 ---
 
-### 7. Argentina approves tax breaks to attract AI data centre investment
+### 7. Is Iran’s influence in the Middle East waning?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Milei seeks to boost the economy ahead of next year&#039;s elections, but critics warn of risks to water and energy supplies.
+Drone strike near Baghdad kills commander of an Iran-aligned Iraqi armed group.
 
-🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss](https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss)
 
 ---
 
-### 8. Is NATO still fit for purpose? Military chief on a changing threat
+### 8. ‘Toyflation’ hits Christmas gift prices in US
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-NATO&#039;s military chief says the alliance is investing in filling gaps as the US scales down its commitments.
+Toy prices in the US have risen 13% since the war on Iran began, driven by tariffs and higher shipping costs.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss](https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss)
 
 ---
 
-### 9. People in Lebanon adapt to protests and road closures
+### 9. Drone attacks target three oil tankers near Basra, Iraq halts oil exports
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-People in Lebanon are affected by road closures as pro-Hezbollah protests enter their fourth week.
+A security official tells Al Jazeera Iraq is unable to export oil as drone attacks escalate near the port of Basra.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss](https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss)
 
 ---
 
@@ -159,6 +159,19 @@ Natural event: Severe Storms
 Natural event: Wildfires
 
 🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375)
+
+---
+
+### 12. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297)
 
 ---
 

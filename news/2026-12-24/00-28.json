@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-24T00:28:10+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Hacker News",
+        "NASA",
+        "Al Jazeera",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes",
+            "description": "<p>Article URL: <a href=\"http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html\">http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51028154\">https://news.ycombinator.com/item?id=51028154</a></p>\n<p>Points: 25</p>\n<p># Comments: 5</p>",
+            "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+            "published": "Wed, 23 Dec 2026 20:02:11 +0000",
+            "fetched": "2026-12-24T00:28:10+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+            "description": "<p>Article URL: <a href=\"https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes\">https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51028083\">https://news.ycombinator.com/item?id=51028083</a></p>\n<p>Points: 17</p>\n<p># Comments: 2</p>",
+            "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+            "published": "Wed, 23 Dec 2026 19:56:25 +0000",
+            "fetched": "2026-12-24T00:28:10+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "The Technobenedictine Way",
+            "description": "<p>Article URL: <a href=\"https://longnow.org/ideas/digital-monasticism-benedict-john-last/\">https://longnow.org/ideas/digital-monasticism-benedict-john-last/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51027650\">https://news.ycombinator.com/item?id=51027650</a></p>\n<p>Points: 12</p>\n<p># Comments: 2</p>",
+            "url": "https://longnow.org/ideas/digital-monasticism-benedict-john-last/",
+            "published": "Wed, 23 Dec 2026 19:21:30 +0000",
+            "fetched": "2026-12-24T00:28:10+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+            "description": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+            "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 23 Dec 2026 18:43:15 GMT",
+            "fetched": "2026-12-24T00:28:10+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
+            "description": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
+            "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 23 Dec 2026 14:08:12 GMT",
+            "fetched": "2026-12-24T00:28:10+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+            "description": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+            "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 23 Dec 2026 16:02:19 GMT",
+            "fetched": "2026-12-24T00:28:10+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Is Iran’s influence in the Middle East waning?",
+            "description": "Drone strike near Baghdad kills commander of an Iran-aligned Iraqi armed group.",
+            "url": "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss",
+            "published": "Wed, 23 Dec 2026 20:29:35 +0000",
+            "fetched": "2026-12-24T00:28:10+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "‘Toyflation’ hits Christmas gift prices in US",
+            "description": "Toy prices in the US have risen 13% since the war on Iran began, driven by tariffs and higher shipping costs.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss",
+            "published": "Wed, 23 Dec 2026 20:01:07 +0000",
+            "fetched": "2026-12-24T00:28:10+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
+            "description": "A security official tells Al Jazeera Iraq is unable to export oil as drone attacks escalate near the port of Basra.",
+            "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss",
+            "published": "Wed, 23 Dec 2026 19:50:40 +0000",
+            "fetched": "2026-12-24T00:28:10+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-24T00:28:10+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-24T00:28:10+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-24T00:28:10+03:30"
+        }
+    ]
+}
