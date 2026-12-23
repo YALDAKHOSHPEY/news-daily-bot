@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-23T05:21:39+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Hacker News",
+        "BBC",
+        "Al Jazeera",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+            "description": "<p>On December 8, the page said:<p>> What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs.<p><a href=\"https://web.archive.org/web/20261208220914/https://www.cloudflare.com/trust-hub/responsible-ai/\" rel=\"nofollow\">https://web.archive.org/web/20261208220914/https://www.cloud...</a><p>By December 15 (the next archive.org snapshot), that sentence had been removed.<p><a href=\"https://web.archive.org/web/20261215162727/https://www.cloudflare.com/trust-hub/responsible-ai/\" rel=\"nofollow\">https://web.archive.org/web/20261215162727/https://www.cloud...</a><p>Does anyone know what LLMs they're now training on customers' data?</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51016411\">https://news.ycombinator.com/item?id=51016411</a></p>\n<p>Points: 89</p>\n<p># Comments: 6</p>",
+            "url": "https://news.ycombinator.com/item?id=51016411",
+            "published": "Wed, 23 Dec 2026 00:28:03 +0000",
+            "fetched": "2026-12-23T05:21:39+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "letting go of an identity",
+            "description": "<p>Article URL: <a href=\"https://jaronpate.com/writing/2026/letting-go\">https://jaronpate.com/writing/2026/letting-go</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51016339\">https://news.ycombinator.com/item?id=51016339</a></p>\n<p>Points: 47</p>\n<p># Comments: 36</p>",
+            "url": "https://jaronpate.com/writing/2026/letting-go",
+            "published": "Wed, 23 Dec 2026 00:22:09 +0000",
+            "fetched": "2026-12-23T05:21:39+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "What made Bell Labs special? (2012) [pdf]",
+            "description": "<p>Article URL: <a href=\"https://sites.stat.columbia.edu/gelman/research/published/bell.pdf\">https://sites.stat.columbia.edu/gelman/research/published/bell.pdf</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51016262\">https://news.ycombinator.com/item?id=51016262</a></p>\n<p>Points: 16</p>\n<p># Comments: 10</p>",
+            "url": "https://sites.stat.columbia.edu/gelman/research/published/bell.pdf",
+            "published": "Wed, 23 Dec 2026 00:16:32 +0000",
+            "fetched": "2026-12-23T05:21:39+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Police hunt seventh suspect in Joanne Young case",
+            "description": "Police are still trying to identify an unknown seventh suspect as part of their ongoing investigation.",
+            "url": "https://www.bbc.co.uk/news/articles/c6vgglnmgjymo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 22 Dec 2026 19:01:53 GMT",
+            "fetched": "2026-12-23T05:21:39+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "What we know about Ukraine's new ballistic missile",
+            "description": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+            "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 22 Dec 2026 20:04:03 GMT",
+            "fetched": "2026-12-23T05:21:39+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+            "description": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+            "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 23 Dec 2026 01:08:35 GMT",
+            "fetched": "2026-12-23T05:21:39+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Eisenkot thanks ‘best friend of Israel’ Trump",
+            "description": "Israel&#039;s new Prime Minister Gadi Eisenkot says he’s ‘appreciative’ of US President Donald Trump&#039;s support.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss",
+            "published": "Wed, 23 Dec 2026 01:20:45 +0000",
+            "fetched": "2026-12-23T05:21:39+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
+            "description": "The August 4, 2020, blast killed more than 220 people, wounded thousands and shattered swathes of the Lebanese capital.",
+            "url": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss",
+            "published": "Wed, 23 Dec 2026 01:08:42 +0000",
+            "fetched": "2026-12-23T05:21:39+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "SpaceX completes historic double-catch of orbital rocket",
+            "description": "SpaceX has successfully pulled off an historic double-catch of its Starship spacecraft.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss",
+            "published": "Wed, 23 Dec 2026 00:47:26 +0000",
+            "fetched": "2026-12-23T05:21:39+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-23T05:21:39+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-23T05:21:39+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-23T05:21:39+03:30"
+        }
+    ]
+}
