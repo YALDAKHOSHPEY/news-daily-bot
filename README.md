@@ -1,16 +1,48 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-23 05:21:39
+**Last Update:** 2026-12-23 06:09:55
 
 **Total News:** 12
 
-**Sources:** Hacker News, BBC, Al Jazeera, NASA
+**Sources:** BBC, Al Jazeera, Hacker News, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. Cloudflare's Responsible AI page stops saying they don't train LLMs on your data
+### 1. Clint Eastwood Dead at 96
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html">https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51017091">https://news.ycombinator.com/item?id=51017091</a></p>
+<p>Points: 109</p>
+<p># Comments: 16</p>
+
+🔗 **Read more:** [https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html](https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html)
+
+---
+
+### 2. Tiny Hat Linux – the new distro for old computers
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://github.com/xyproto/tinyhat">https://github.com/xyproto/tinyhat</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51016887">https://news.ycombinator.com/item?id=51016887</a></p>
+<p>Points: 10</p>
+<p># Comments: 2</p>
+
+🔗 **Read more:** [https://github.com/xyproto/tinyhat](https://github.com/xyproto/tinyhat)
+
+---
+
+### 3. Cloudflare's Responsible AI page stops saying they don't train LLMs on your data
 
 **Source:** Hacker News
 
@@ -20,72 +52,27 @@
 <p>On December 8, the page said:<p>> What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs.<p><a href="https://web.archive.org/web/20261208220914/https://www.cloudflare.com/trust-hub/responsible-ai/" rel="nofollow">https://web.archive.org/web/20261208220914/https://www.cloud...</a><p>By December 15 (the next archive.org snapshot), that sentence had been removed.<p><a href="https://web.archive.org/web/20261215162727/https://www.cloudflare.com/trust-hub/responsible-ai/" rel="nofollow">https://web.archive.org/web/20261215162727/https://www.cloud...</a><p>Does anyone know what LLMs they're now training on customers' data?</p>
 <hr />
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51016411">https://news.ycombinator.com/item?id=51016411</a></p>
-<p>Points: 89</p>
-<p># Comments: 6</p>
+<p>Points: 141</p>
+<p># Comments: 13</p>
 
 🔗 **Read more:** [https://news.ycombinator.com/item?id=51016411](https://news.ycombinator.com/item?id=51016411)
 
 ---
 
-### 2. letting go of an identity
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://jaronpate.com/writing/2026/letting-go">https://jaronpate.com/writing/2026/letting-go</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51016339">https://news.ycombinator.com/item?id=51016339</a></p>
-<p>Points: 47</p>
-<p># Comments: 36</p>
-
-🔗 **Read more:** [https://jaronpate.com/writing/2026/letting-go](https://jaronpate.com/writing/2026/letting-go)
-
----
-
-### 3. What made Bell Labs special? (2012) [pdf]
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://sites.stat.columbia.edu/gelman/research/published/bell.pdf">https://sites.stat.columbia.edu/gelman/research/published/bell.pdf</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51016262">https://news.ycombinator.com/item?id=51016262</a></p>
-<p>Points: 16</p>
-<p># Comments: 10</p>
-
-🔗 **Read more:** [https://sites.stat.columbia.edu/gelman/research/published/bell.pdf](https://sites.stat.columbia.edu/gelman/research/published/bell.pdf)
-
----
-
-### 4. Police hunt seventh suspect in Joanne Young case
+### 4. Clint Eastwood: Giant of American cinema who spent decades at the top
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Police are still trying to identify an unknown seventh suspect as part of their ongoing investigation.
+Eastwood led the revival of the western genre and proved himself just as successful behind the camera.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6vgglnmgjymo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6vgglnmgjymo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 5. What we know about Ukraine's new ballistic missile
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Trump confirms deal to sell historic property near White House to his library foundation
+### 5. Trump confirms deal to sell historic property near White House to his library foundation
 
 **Source:** BBC
 
@@ -98,7 +85,46 @@ Critics say the $25m price tag is a fraction of the value of the Red Cross headq
 
 ---
 
-### 7. Eisenkot thanks ‘best friend of Israel’ Trump
+### 6. An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+The emergence of one of Brazil's uncontacted tribes has raised questions over  national policy
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 7. Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+US president meets Israel&#039;s Eisenkot in Florida, says he would back Israel if it acts against Hamas for not disarming.
+
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss](https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss)
+
+---
+
+### 8. Anti-Eisenkot government protests in Israel
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Thousands of Israelis are protesting for another night against Prime Minister Gadi Eisenkot’s government.
+
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss)
+
+---
+
+### 9. Eisenkot thanks ‘best friend of Israel’ Trump
 
 **Source:** Al Jazeera
 
@@ -108,32 +134,6 @@ Critics say the $25m price tag is a fraction of the value of the Red Cross headq
 Israel&#039;s new Prime Minister Gadi Eisenkot says he’s ‘appreciative’ of US President Donald Trump&#039;s support.
 
 🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss)
-
----
-
-### 8. Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-The August 4, 2020, blast killed more than 220 people, wounded thousands and shattered swathes of the Lebanese capital.
-
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss](https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss)
-
----
-
-### 9. SpaceX completes historic double-catch of orbital rocket
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-SpaceX has successfully pulled off an historic double-catch of its Starship spacecraft.
-
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss)
 
 ---
 
