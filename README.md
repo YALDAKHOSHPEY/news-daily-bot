@@ -1,71 +1,71 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-24 19:29:38
+**Last Update:** 2026-12-24 22:31:41
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, BBC, Hacker News, NASA
+**Sources:** NASA, Hacker News, BBC, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. The Hackintosh Is Back
+### 1. NitroUI builds native iOS and Android apps with React and TypeScript
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/">https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51039008">https://news.ycombinator.com/item?id=51039008</a></p>
-<p>Points: 3</p>
+<p>Article URL: <a href="https://github.com/margelo/nitro-ui">https://github.com/margelo/nitro-ui</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51041036">https://news.ycombinator.com/item?id=51041036</a></p>
+<p>Points: 6</p>
 <p># Comments: 0</p>
 
-🔗 **Read more:** [https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/)
+🔗 **Read more:** [https://github.com/margelo/nitro-ui](https://github.com/margelo/nitro-ui)
 
 ---
 
-### 2. Rust 1.101.0
+### 2. How A Solar Storm Early Warning System Will Alert Earth
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/">https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51037898">https://news.ycombinator.com/item?id=51037898</a></p>
-<p>Points: 66</p>
-<p># Comments: 7</p>
+<p>Article URL: <a href="https://spectrum.ieee.org/guarding-from-solar-storms">https://spectrum.ieee.org/guarding-from-solar-storms</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51040449">https://news.ycombinator.com/item?id=51040449</a></p>
+<p>Points: 4</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/](https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/)
+🔗 **Read more:** [https://spectrum.ieee.org/guarding-from-solar-storms](https://spectrum.ieee.org/guarding-from-solar-storms)
 
 ---
 
-### 3. Loyal Puli 1.5
+### 3. The CIA Station in Mexico: The Last JFK Assassination Records Secrets
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://loyal.ai/puli1.5">https://loyal.ai/puli1.5</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51037432">https://news.ycombinator.com/item?id=51037432</a></p>
-<p>Points: 78</p>
-<p># Comments: 24</p>
+<p>Article URL: <a href="https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records">https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51040075">https://news.ycombinator.com/item?id=51040075</a></p>
+<p>Points: 58</p>
+<p># Comments: 3</p>
 
-🔗 **Read more:** [https://loyal.ai/puli1.5](https://loyal.ai/puli1.5)
+🔗 **Read more:** [https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records](https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records)
 
 ---
 
-### 4. Ukraine and European allies call for 48-hour truce to extend into January
+### 4. Zelensky and Putin say truce largely holding as Ukraine and allies call for extension
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.
+The Ukrainian leader said the situation was "calm in most sectors" while his Russian counterpart said "minor violations" were of "no significant consequence".
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss)
 
@@ -84,55 +84,55 @@ Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears
 
 ---
 
-### 6. Drone restrictions introduced at over 150 UK defence sites
+### 6. Flu cases in hospital ease ahead of Christmas but numbers remain high
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The airspace restrictions follow a string of high-profile incidents at military bases in recent months.
+Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Three killed, seven injured in car explosion in Syria’s Damascus
+### 7. Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Syria&#039;s Internal Security Forces say blast took place &#039;in a taxi&#039; in the Mezzeh district.
+Prime Minister Nawaf Salam calls for stricter action against violent protesters after Christmas tree torched.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss](https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss](https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss)
 
 ---
 
-### 8. Man City, Arsenal footballers top list of most matches and minutes in 2026
+### 8. Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-2026 football wrapped: Players with the most minutes, matches sees Rayan Cherki and Gabri top the rankings.
+Sudan’s army says drones have attacked from Ethiopian territory, stoking fears of a wider regional conflict.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/24/man-city-arsenal-footballers-top-list-of-most-matches-and-minutes-in-2026?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/24/man-city-arsenal-footballers-top-list-of-most-matches-and-minutes-in-2026?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss](https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss)
 
 ---
 
-### 9. Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?
+### 9. Kishan hits 82 as India beat Sri Lanka by 30 runs to seal T20 series 2-0
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Ankara edges closer to rejoining the F-35 programme, provided it relinquishes ownership of its Russian defence systems.
+Sri Lanka stumble in pursuit of India&#039;s 191-8 in second T20, as Tharindu and Kishan hit fifties respectively.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market?traffic_source=rss](https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0?traffic_source=rss)
 
 ---
 
