@@ -1,6 +1,6 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-24 02:50:34
+**Last Update:** 2026-12-24 04:39:41
 
 **Total News:** 12
 
@@ -10,51 +10,51 @@
 
 ## 📰 Latest News
 
-### 1. The Tragedy of WebRTC
+### 1. Opus 5.6 passes Opus 5.5 as most condescending model
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://pion.ly/blog/the-tragedy-of-webrtc/">https://pion.ly/blog/the-tragedy-of-webrtc/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51029680">https://news.ycombinator.com/item?id=51029680</a></p>
-<p>Points: 10</p>
-<p># Comments: 1</p>
+<p>Article URL: <a href="https://micjm.com/blog/opus-5.6-most-condescending/">https://micjm.com/blog/opus-5.6-most-condescending/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51030873">https://news.ycombinator.com/item?id=51030873</a></p>
+<p>Points: 63</p>
+<p># Comments: 27</p>
 
-🔗 **Read more:** [https://pion.ly/blog/the-tragedy-of-webrtc/](https://pion.ly/blog/the-tragedy-of-webrtc/)
+🔗 **Read more:** [https://micjm.com/blog/opus-5.6-most-condescending/](https://micjm.com/blog/opus-5.6-most-condescending/)
 
 ---
 
-### 2. Ironies of Automation [pdf]
+### 2. Neon vs. Opus: we measured what benchmarks can't tell you
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf">https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51029408">https://news.ycombinator.com/item?id=51029408</a></p>
-<p>Points: 21</p>
-<p># Comments: 2</p>
+<p>Article URL: <a href="https://devin.ai/blog/neon-vs-opus">https://devin.ai/blog/neon-vs-opus</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51030851">https://news.ycombinator.com/item?id=51030851</a></p>
+<p>Points: 46</p>
+<p># Comments: 16</p>
 
-🔗 **Read more:** [https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf](https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf)
+🔗 **Read more:** [https://devin.ai/blog/neon-vs-opus](https://devin.ai/blog/neon-vs-opus)
 
 ---
 
-### 3. DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth
+### 3. I Stand with ASML
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e">https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51029028">https://news.ycombinator.com/item?id=51029028</a></p>
-<p>Points: 37</p>
-<p># Comments: 12</p>
+<p>Article URL: <a href="https://lithowar.com/stand-with-asml/">https://lithowar.com/stand-with-asml/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51030446">https://news.ycombinator.com/item?id=51030446</a></p>
+<p>Points: 39</p>
+<p># Comments: 13</p>
 
-🔗 **Read more:** [https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e](https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e)
+🔗 **Read more:** [https://lithowar.com/stand-with-asml/](https://lithowar.com/stand-with-asml/)
 
 ---
 
@@ -71,16 +71,16 @@ Ukrainians are hoping the first nationwide truce since the spring will bring som
 
 ---
 
-### 5. Deadly strike on Kyiv damages homes and school ahead of ceasefire
+### 5. Drone restrictions introduced at over 150 UK defence sites
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.
+The airspace restrictions follow a string of high-profile incidents at military bases in recent months.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss)
 
 ---
 
@@ -97,42 +97,42 @@ Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor a
 
 ---
 
-### 7. Chile shuts down major copper mine amid environmental contamination crisis
+### 7. Catherine Pollard becomes first woman to lead UN on interim basis
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Anglo American executives face legal scrutiny over the country&#039;s &#039;greatest environmental tragedy&#039;.
+The United Nations has appointed Catherine Pollard of Guyana as caretaker secretary-general.
 
-🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss)
 
 ---
 
-### 8. Why are Democrats calling out Trump’s $25m Red Cross building deal?
+### 8. US and China extend trade truce by 6 months, Trump administration says
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The Trump administration agreed to sell the American Red Cross’s historic headquarters to a private foundation.
+US Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer say pause will extend to July 10, 2027.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/23/why-are-democrats-calling-out-trumps-25m-red-cross-building-deal?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/23/why-are-democrats-calling-out-trumps-25m-red-cross-building-deal?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss)
 
 ---
 
-### 9. South Korean students protest ousting of Supreme Court chief justice
+### 9. Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Thousands of South Korean students protest the government&#039;s push to oust the Supreme Court chief justice.
+Anwar Ibrahim clings on to power after Barisan Nasional quits, but faces turbulent months and a tough election by 2028.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss](https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss)
 
 ---
 
