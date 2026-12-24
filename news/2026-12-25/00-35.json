@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-25T00:35:26+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "BBC",
+        "Hacker News",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Roc is sans-io",
+            "description": "<p>Article URL: <a href=\"https://arjunbajaj.com/roc-is-sans-io/\">https://arjunbajaj.com/roc-is-sans-io/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51042528\">https://news.ycombinator.com/item?id=51042528</a></p>\n<p>Points: 6</p>\n<p># Comments: 0</p>",
+            "url": "https://arjunbajaj.com/roc-is-sans-io/",
+            "published": "Thu, 24 Dec 2026 20:40:16 +0000",
+            "fetched": "2026-12-25T00:35:26+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+            "description": "<p>Article URL: <a href=\"https://github.com/openai/codex/issues/70477\">https://github.com/openai/codex/issues/70477</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51042083\">https://news.ycombinator.com/item?id=51042083</a></p>\n<p>Points: 66</p>\n<p># Comments: 23</p>",
+            "url": "https://github.com/openai/codex/issues/70477",
+            "published": "Thu, 24 Dec 2026 20:02:13 +0000",
+            "fetched": "2026-12-25T00:35:26+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "An Ode to Header Files",
+            "description": "<p>Article URL: <a href=\"https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html\">https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51041097\">https://news.ycombinator.com/item?id=51041097</a></p>\n<p>Points: 65</p>\n<p># Comments: 42</p>",
+            "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+            "published": "Thu, 24 Dec 2026 18:33:57 +0000",
+            "fetched": "2026-12-25T00:35:26+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+            "description": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
+            "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 24 Dec 2026 17:14:35 GMT",
+            "fetched": "2026-12-25T00:35:26+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "'We're on constant combat alert': Uneasy Christmas in Ukraine as ceasefire takes hold",
+            "description": "Troops on the front line near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+            "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 24 Dec 2026 20:56:02 GMT",
+            "fetched": "2026-12-25T00:35:26+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Flu cases in hospital ease ahead of Christmas but numbers remain high",
+            "description": "Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England.",
+            "url": "https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 24 Dec 2026 12:08:05 GMT",
+            "fetched": "2026-12-25T00:35:26+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
+            "description": "Palestinians mark a muted Christmas Eve under occupation.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
+            "published": "Thu, 24 Dec 2026 20:30:39 +0000",
+            "fetched": "2026-12-25T00:35:26+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
+            "description": "Massive cross-country winter storm has hammered US power grid, grounding flights and snarling holiday travel nationwide.",
+            "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
+            "published": "Thu, 24 Dec 2026 20:24:59 +0000",
+            "fetched": "2026-12-25T00:35:26+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Could temporary ceasefires lead to lasting peace in Ukraine?",
+            "description": "Zelenskyy and EU call for short pauses to become long-term peace.",
+            "url": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss",
+            "published": "Thu, 24 Dec 2026 20:19:29 +0000",
+            "fetched": "2026-12-25T00:35:26+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-25T00:35:26+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-25T00:35:26+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-25T00:35:26+03:30"
+        }
+    ]
+}

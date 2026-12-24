@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-24 22:31:41
+**Last Update:** 2026-12-25 00:35:26
 
 **Total News:** 12
 
-**Sources:** NASA, Hacker News, BBC, Al Jazeera
+**Sources:** Al Jazeera, BBC, Hacker News, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. NitroUI builds native iOS and Android apps with React and TypeScript
+### 1. Roc is sans-io
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/margelo/nitro-ui">https://github.com/margelo/nitro-ui</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51041036">https://news.ycombinator.com/item?id=51041036</a></p>
+<p>Article URL: <a href="https://arjunbajaj.com/roc-is-sans-io/">https://arjunbajaj.com/roc-is-sans-io/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51042528">https://news.ycombinator.com/item?id=51042528</a></p>
 <p>Points: 6</p>
 <p># Comments: 0</p>
 
-🔗 **Read more:** [https://github.com/margelo/nitro-ui](https://github.com/margelo/nitro-ui)
+🔗 **Read more:** [https://arjunbajaj.com/roc-is-sans-io/](https://arjunbajaj.com/roc-is-sans-io/)
 
 ---
 
-### 2. How A Solar Storm Early Warning System Will Alert Earth
+### 2. OpenAI Codex now refuses to compose original music via MIDI, notation, and code
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://spectrum.ieee.org/guarding-from-solar-storms">https://spectrum.ieee.org/guarding-from-solar-storms</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51040449">https://news.ycombinator.com/item?id=51040449</a></p>
-<p>Points: 4</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://github.com/openai/codex/issues/70477">https://github.com/openai/codex/issues/70477</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51042083">https://news.ycombinator.com/item?id=51042083</a></p>
+<p>Points: 66</p>
+<p># Comments: 23</p>
 
-🔗 **Read more:** [https://spectrum.ieee.org/guarding-from-solar-storms](https://spectrum.ieee.org/guarding-from-solar-storms)
+🔗 **Read more:** [https://github.com/openai/codex/issues/70477](https://github.com/openai/codex/issues/70477)
 
 ---
 
-### 3. The CIA Station in Mexico: The Last JFK Assassination Records Secrets
+### 3. An Ode to Header Files
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records">https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51040075">https://news.ycombinator.com/item?id=51040075</a></p>
-<p>Points: 58</p>
-<p># Comments: 3</p>
+<p>Article URL: <a href="https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html">https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51041097">https://news.ycombinator.com/item?id=51041097</a></p>
+<p>Points: 65</p>
+<p># Comments: 42</p>
 
-🔗 **Read more:** [https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records](https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records)
+🔗 **Read more:** [https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html](https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html)
 
 ---
 
@@ -71,16 +71,16 @@ The Ukrainian leader said the situation was "calm in most sectors" while his Rus
 
 ---
 
-### 5. Watch: 'We wish it could last longer' - Ukrainians enjoy calm during ceasefire
+### 5. 'We're on constant combat alert': Uneasy Christmas in Ukraine as ceasefire takes hold
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.
+Troops on the front line near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss)
 
 ---
 
@@ -97,42 +97,42 @@ Just over 5,300 people were in hospital with flu last week and another 2,000 adm
 
 ---
 
-### 7. Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters
+### 7. Jerusalem Daily: Palestinians mark a muted Christmas Eve
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Prime Minister Nawaf Salam calls for stricter action against violent protesters after Christmas tree torched.
+Palestinians mark a muted Christmas Eve under occupation.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss](https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss)
 
 ---
 
-### 8. Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border
+### 8. Raging storm leaves more than 250,000 US homes powerless before Christmas
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Sudan’s army says drones have attacked from Ethiopian territory, stoking fears of a wider regional conflict.
+Massive cross-country winter storm has hammered US power grid, grounding flights and snarling holiday travel nationwide.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss](https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss](https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss)
 
 ---
 
-### 9. Kishan hits 82 as India beat Sri Lanka by 30 runs to seal T20 series 2-0
+### 9. Could temporary ceasefires lead to lasting peace in Ukraine?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Sri Lanka stumble in pursuit of India&#039;s 191-8 in second T20, as Tharindu and Kishan hit fifties respectively.
+Zelenskyy and EU call for short pauses to become long-term peace.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss](https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss)
 
 ---
 
