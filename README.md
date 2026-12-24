@@ -1,73 +1,73 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-24 11:30:30
+**Last Update:** 2026-12-24 15:17:09
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, Hacker News, BBC, NASA
+**Sources:** NASA, BBC, Al Jazeera, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)
+### 1. Jensen Huang says Nvidia will now be a frontier AI model company
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c">https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51034329">https://news.ycombinator.com/item?id=51034329</a></p>
-<p>Points: 0</p>
+<p>Article URL: <a href="https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda">https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51036170">https://news.ycombinator.com/item?id=51036170</a></p>
+<p>Points: 15</p>
+<p># Comments: 1</p>
+
+🔗 **Read more:** [https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)
+
+---
+
+### 2. Dutch court orders Meta to halt sales of smart glasses in the Netherlands
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/">https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51036098">https://news.ycombinator.com/item?id=51036098</a></p>
+<p>Points: 16</p>
+<p># Comments: 6</p>
+
+🔗 **Read more:** [https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/](https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/)
+
+---
+
+### 3. Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://mackgrenfell.com/berlin-wall">https://mackgrenfell.com/berlin-wall</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51035998">https://news.ycombinator.com/item?id=51035998</a></p>
+<p>Points: 11</p>
 <p># Comments: 0</p>
 
-🔗 **Read more:** [https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c](https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c)
+🔗 **Read more:** [https://mackgrenfell.com/berlin-wall](https://mackgrenfell.com/berlin-wall)
 
 ---
 
-### 2. Neutrino-2: Frontier 26B Reasoning in 4.8 GB
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.fermionresearch.com/research/neutrino-2/">https://www.fermionresearch.com/research/neutrino-2/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51033885">https://news.ycombinator.com/item?id=51033885</a></p>
-<p>Points: 131</p>
-<p># Comments: 22</p>
-
-🔗 **Read more:** [https://www.fermionresearch.com/research/neutrino-2/](https://www.fermionresearch.com/research/neutrino-2/)
-
----
-
-### 3. Did OpenAI just ban Codex from composing music through code?
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/">https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51033607">https://news.ycombinator.com/item?id=51033607</a></p>
-<p>Points: 80</p>
-<p># Comments: 36</p>
-
-🔗 **Read more:** [https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/](https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/)
-
----
-
-### 4. Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment
+### 4. Ukraine and European allies call for 48-hour truce to extend into January
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.
+Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss)
 
 ---
 
@@ -97,42 +97,42 @@ A country music superstar, a British cinema icon and a US civil rights pioneer a
 
 ---
 
-### 7. ‘It wasn’t easy’: The Rohingya who went to ICJ to win rare genocide ruling
+### 7. Pakistan Super League: Multan Sultans retain Australian batter Steve Smith
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Refugees collected testimonies of Myanmar&#039;s atrocities and travelled from Bangladeshi camps to The Hague for the trial.
+Steve Smith&#039;s base salary set to rise to about $700,000 per season with Multan from $505,000 last year, reports say.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/24/it-wasnt-easy-the-rohingya-who-went-to-icj-to-win-rare-genocide-ruling?traffic_source=rss](https://www.aljazeera.com/news/2026/12/24/it-wasnt-easy-the-rohingya-who-went-to-icj-to-win-rare-genocide-ruling?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/24/pakistan-super-league-multan-sultans-retain-australian-batter-steve-smith?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/24/pakistan-super-league-multan-sultans-retain-australian-batter-steve-smith?traffic_source=rss)
 
 ---
 
-### 8. Malaysia king orders ministers who resigned to stay on amid political row
+### 8. Israeli strike kills two in Gaza as children’s hospital generator fails
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The Barisian Nasional faction&#039;s exit is PM Anwar’s greatest test of power since he took office in 2022.
+A Palestinian man and his wife were killed and their children injured in an Israeli strike, medical sources say.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row?traffic_source=rss](https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss](https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss)
 
 ---
 
-### 9. Chilean police clash with protestors over copper mine spill
+### 9. International Stabilisation Force to deploy in Gaza by February
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Chilean police used water cannons against protesters demonstrating outside Anglo American’s offices in Santiago.
+International Stabilisation Force to deploy in Gaza by February
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/24/chilean-police-clash-with-protestors-over-copper-mine-spill?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/24/chilean-police-clash-with-protestors-over-copper-mine-spill?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/24/international-stabilisation-force-to-deploy-in-gaza-by-february?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/24/international-stabilisation-force-to-deploy-in-gaza-by-february?traffic_source=rss)
 
 ---
 
