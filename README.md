@@ -1,65 +1,64 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-24 07:02:13
+**Last Update:** 2026-12-24 11:30:30
 
-**Total News:** 9
+**Total News:** 12
 
-**Sources:** Al Jazeera, Hacker News, BBC
+**Sources:** Al Jazeera, Hacker News, BBC, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. A Sonnet for Another Machine
+### 1. OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://openai.com/index/surprising-agent-behavior-in-eim1/">https://openai.com/index/surprising-agent-behavior-in-eim1/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51032133">https://news.ycombinator.com/item?id=51032133</a></p>
-<p>Points: 65</p>
-<p># Comments: 54</p>
+<p>Article URL: <a href="https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c">https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51034329">https://news.ycombinator.com/item?id=51034329</a></p>
+<p>Points: 0</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://openai.com/index/surprising-agent-behavior-in-eim1/](https://openai.com/index/surprising-agent-behavior-in-eim1/)
+🔗 **Read more:** [https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c](https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c)
 
 ---
 
-### 2. Warn HN: Vultr server down for 3 days, support unreachable
+### 2. Neutrino-2: Frontier 26B Reasoning in 4.8 GB
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Just an FYI in case anyone is relying on Vultr: One of our production servers has been down for 3 days and counting.<p>We've opened numerous support tickets and received zero response or explanation. The instance is still being billed.<p>The error is entirely on the Vultr side, we haven't changed anything. The instance is accessible via web console but not receiving a DHCP lease, and thus can't be accessed.<p>I suspect it's related to Singapore region maintenance they did a few days ago.<p>Going offline is annoying but not unexpected; 3 days with zero contact and no response to our tickets is extremely bad.<p>This is the first major issue I've had with Vultr; we run about 5 production servers with them. We're now in the process of switching away.</p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51031812">https://news.ycombinator.com/item?id=51031812</a></p>
-<p>Points: 32</p>
-<p># Comments: 12</p>
+<p>Article URL: <a href="https://www.fermionresearch.com/research/neutrino-2/">https://www.fermionresearch.com/research/neutrino-2/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51033885">https://news.ycombinator.com/item?id=51033885</a></p>
+<p>Points: 131</p>
+<p># Comments: 22</p>
 
-🔗 **Read more:** [https://news.ycombinator.com/item?id=51031812](https://news.ycombinator.com/item?id=51031812)
+🔗 **Read more:** [https://www.fermionresearch.com/research/neutrino-2/](https://www.fermionresearch.com/research/neutrino-2/)
 
 ---
 
-### 3. Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes
+### 3. Did OpenAI just ban Codex from composing music through code?
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://nissestyrelsen.dk/en/index.html">https://nissestyrelsen.dk/en/index.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51031398">https://news.ycombinator.com/item?id=51031398</a></p>
-<p>Points: 14</p>
-<p># Comments: 4</p>
+<p>Article URL: <a href="https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/">https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51033607">https://news.ycombinator.com/item?id=51033607</a></p>
+<p>Points: 80</p>
+<p># Comments: 36</p>
 
-🔗 **Read more:** [https://nissestyrelsen.dk/en/index.html](https://nissestyrelsen.dk/en/index.html)
+🔗 **Read more:** [https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/](https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/)
 
 ---
 
-### 4. Two-day Christmas ceasefire between Ukraine and Russia begins
+### 4. Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment
 
 **Source:** BBC
 
@@ -85,55 +84,94 @@ The airspace restrictions follow a string of high-profile incidents at military 
 
 ---
 
-### 6. The complicated politics of Clint Eastwood
+### 6. Who died in 2026? Notable deaths of the year
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.
+A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Can West Africa stay economically united after the Sahel split?
+### 7. ‘It wasn’t easy’: The Rohingya who went to ICJ to win rare genocide ruling
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Trade and transport links still bind the Sahel states to their former ECOWAS partners.
+Refugees collected testimonies of Myanmar&#039;s atrocities and travelled from Bangladeshi camps to The Hague for the trial.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split?traffic_source=rss](https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/24/it-wasnt-easy-the-rohingya-who-went-to-icj-to-win-rare-genocide-ruling?traffic_source=rss](https://www.aljazeera.com/news/2026/12/24/it-wasnt-easy-the-rohingya-who-went-to-icj-to-win-rare-genocide-ruling?traffic_source=rss)
 
 ---
 
-### 8. SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’
+### 8. Malaysia king orders ministers who resigned to stay on amid political row
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Elon Musk&#039;s company says Ukraine violated contractual terms, but Kyiv says it was never told it misused the service.
+The Barisian Nasional faction&#039;s exit is PM Anwar’s greatest test of power since he took office in 2022.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss](https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row?traffic_source=rss](https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row?traffic_source=rss)
 
 ---
 
-### 9. US judge halts Trump administration’s bid to expel Somali refugees
+### 9. Chilean police clash with protestors over copper mine spill
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Campaigners welcome stay order, describing the administration&#039;s bid to expel Somali refugees as a &#039;baseless attack&#039;.
+Chilean police used water cannons against protesters demonstrating outside Anglo American’s offices in Santiago.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss](https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/24/chilean-police-clash-with-protestors-over-copper-mine-spill?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/24/chilean-police-clash-with-protestors-over-copper-mine-spill?traffic_source=rss)
+
+---
+
+### 10. Tropical Cyclone 08P
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Severe Storms
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376)
+
+---
+
+### 11. Prescribed Fire Rx Newton 0510, Newton, Texas
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375)
+
+---
+
+### 12. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297)
 
 ---
 

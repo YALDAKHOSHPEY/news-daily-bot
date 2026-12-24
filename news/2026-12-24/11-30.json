@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-24T11:30:30+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "Hacker News",
+        "BBC",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)",
+            "description": "<p>Article URL: <a href=\"https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c\">https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51034329\">https://news.ycombinator.com/item?id=51034329</a></p>\n<p>Points: 0</p>\n<p># Comments: 0</p>",
+            "url": "https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c",
+            "published": "Thu, 24 Dec 2026 07:01:01 +0000",
+            "fetched": "2026-12-24T11:30:30+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+            "description": "<p>Article URL: <a href=\"https://www.fermionresearch.com/research/neutrino-2/\">https://www.fermionresearch.com/research/neutrino-2/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51033885\">https://news.ycombinator.com/item?id=51033885</a></p>\n<p>Points: 131</p>\n<p># Comments: 22</p>",
+            "url": "https://www.fermionresearch.com/research/neutrino-2/",
+            "published": "Thu, 24 Dec 2026 06:01:58 +0000",
+            "fetched": "2026-12-24T11:30:30+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Did OpenAI just ban Codex from composing music through code?",
+            "description": "<p>Article URL: <a href=\"https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/\">https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51033607\">https://news.ycombinator.com/item?id=51033607</a></p>\n<p>Points: 80</p>\n<p># Comments: 36</p>",
+            "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+            "published": "Thu, 24 Dec 2026 05:23:39 +0000",
+            "fetched": "2026-12-24T11:30:30+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+            "description": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
+            "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 24 Dec 2026 07:48:00 GMT",
+            "fetched": "2026-12-24T11:30:30+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Drone restrictions introduced at over 150 UK defence sites",
+            "description": "The airspace restrictions follow a string of high-profile incidents at military bases in recent months.",
+            "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 24 Dec 2026 00:00:08 GMT",
+            "fetched": "2026-12-24T11:30:30+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Who died in 2026? Notable deaths of the year",
+            "description": "A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.",
+            "url": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 24 Dec 2026 00:09:06 GMT",
+            "fetched": "2026-12-24T11:30:30+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "‘It wasn’t easy’: The Rohingya who went to ICJ to win rare genocide ruling",
+            "description": "Refugees collected testimonies of Myanmar&#039;s atrocities and travelled from Bangladeshi camps to The Hague for the trial.",
+            "url": "https://www.aljazeera.com/news/2026/12/24/it-wasnt-easy-the-rohingya-who-went-to-icj-to-win-rare-genocide-ruling?traffic_source=rss",
+            "published": "Thu, 24 Dec 2026 07:33:27 +0000",
+            "fetched": "2026-12-24T11:30:30+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Malaysia king orders ministers who resigned to stay on amid political row",
+            "description": "The Barisian Nasional faction&#039;s exit is PM Anwar’s greatest test of power since he took office in 2022.",
+            "url": "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row?traffic_source=rss",
+            "published": "Thu, 24 Dec 2026 07:13:41 +0000",
+            "fetched": "2026-12-24T11:30:30+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Chilean police clash with protestors over copper mine spill",
+            "description": "Chilean police used water cannons against protesters demonstrating outside Anglo American’s offices in Santiago.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/chilean-police-clash-with-protestors-over-copper-mine-spill?traffic_source=rss",
+            "published": "Thu, 24 Dec 2026 06:55:16 +0000",
+            "fetched": "2026-12-24T11:30:30+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-24T11:30:30+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-24T11:30:30+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-24T11:30:30+03:30"
+        }
+    ]
+}
