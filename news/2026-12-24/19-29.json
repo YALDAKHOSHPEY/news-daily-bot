@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-24T19:29:38+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "BBC",
+        "Hacker News",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "The Hackintosh Is Back",
+            "description": "<p>Article URL: <a href=\"https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/\">https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51039008\">https://news.ycombinator.com/item?id=51039008</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
+            "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+            "published": "Thu, 24 Dec 2026 15:42:51 +0000",
+            "fetched": "2026-12-24T19:29:38+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Rust 1.101.0",
+            "description": "<p>Article URL: <a href=\"https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/\">https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51037898\">https://news.ycombinator.com/item?id=51037898</a></p>\n<p>Points: 66</p>\n<p># Comments: 7</p>",
+            "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+            "published": "Thu, 24 Dec 2026 14:10:34 +0000",
+            "fetched": "2026-12-24T19:29:38+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Loyal Puli 1.5",
+            "description": "<p>Article URL: <a href=\"https://loyal.ai/puli1.5\">https://loyal.ai/puli1.5</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51037432\">https://news.ycombinator.com/item?id=51037432</a></p>\n<p>Points: 78</p>\n<p># Comments: 24</p>",
+            "url": "https://loyal.ai/puli1.5",
+            "published": "Thu, 24 Dec 2026 13:33:24 +0000",
+            "fetched": "2026-12-24T19:29:38+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+            "description": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
+            "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 24 Dec 2026 13:27:00 GMT",
+            "fetched": "2026-12-24T19:29:38+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Watch: 'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
+            "description": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.",
+            "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 24 Dec 2026 12:22:55 GMT",
+            "fetched": "2026-12-24T19:29:38+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Drone restrictions introduced at over 150 UK defence sites",
+            "description": "The airspace restrictions follow a string of high-profile incidents at military bases in recent months.",
+            "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 24 Dec 2026 09:11:03 GMT",
+            "fetched": "2026-12-24T19:29:38+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Three killed, seven injured in car explosion in Syria’s Damascus",
+            "description": "Syria&#039;s Internal Security Forces say blast took place &#039;in a taxi&#039; in the Mezzeh district.",
+            "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
+            "published": "Thu, 24 Dec 2026 15:00:34 +0000",
+            "fetched": "2026-12-24T19:29:38+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Man City, Arsenal footballers top list of most matches and minutes in 2026",
+            "description": "2026 football wrapped: Players with the most minutes, matches sees Rayan Cherki and Gabri top the rankings.",
+            "url": "https://www.aljazeera.com/sports/2026/12/24/man-city-arsenal-footballers-top-list-of-most-matches-and-minutes-in-2026?traffic_source=rss",
+            "published": "Thu, 24 Dec 2026 14:47:19 +0000",
+            "fetched": "2026-12-24T19:29:38+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?",
+            "description": "Ankara edges closer to rejoining the F-35 programme, provided it relinquishes ownership of its Russian defence systems.",
+            "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market?traffic_source=rss",
+            "published": "Thu, 24 Dec 2026 14:39:19 +0000",
+            "fetched": "2026-12-24T19:29:38+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-24T19:29:38+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-24T19:29:38+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-24T19:29:38+03:30"
+        }
+    ]
+}

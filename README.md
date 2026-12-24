@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-24 15:17:09
+**Last Update:** 2026-12-24 19:29:38
 
 **Total News:** 12
 
-**Sources:** NASA, BBC, Al Jazeera, Hacker News
+**Sources:** Al Jazeera, BBC, Hacker News, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. Jensen Huang says Nvidia will now be a frontier AI model company
+### 1. The Hackintosh Is Back
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda">https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51036170">https://news.ycombinator.com/item?id=51036170</a></p>
-<p>Points: 15</p>
-<p># Comments: 1</p>
-
-🔗 **Read more:** [https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)
-
----
-
-### 2. Dutch court orders Meta to halt sales of smart glasses in the Netherlands
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/">https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51036098">https://news.ycombinator.com/item?id=51036098</a></p>
-<p>Points: 16</p>
-<p># Comments: 6</p>
-
-🔗 **Read more:** [https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/](https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/)
-
----
-
-### 3. Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://mackgrenfell.com/berlin-wall">https://mackgrenfell.com/berlin-wall</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51035998">https://news.ycombinator.com/item?id=51035998</a></p>
-<p>Points: 11</p>
+<p>Article URL: <a href="https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/">https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51039008">https://news.ycombinator.com/item?id=51039008</a></p>
+<p>Points: 3</p>
 <p># Comments: 0</p>
 
-🔗 **Read more:** [https://mackgrenfell.com/berlin-wall](https://mackgrenfell.com/berlin-wall)
+🔗 **Read more:** [https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/)
+
+---
+
+### 2. Rust 1.101.0
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/">https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51037898">https://news.ycombinator.com/item?id=51037898</a></p>
+<p>Points: 66</p>
+<p># Comments: 7</p>
+
+🔗 **Read more:** [https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/](https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/)
+
+---
+
+### 3. Loyal Puli 1.5
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://loyal.ai/puli1.5">https://loyal.ai/puli1.5</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51037432">https://news.ycombinator.com/item?id=51037432</a></p>
+<p>Points: 78</p>
+<p># Comments: 24</p>
+
+🔗 **Read more:** [https://loyal.ai/puli1.5](https://loyal.ai/puli1.5)
 
 ---
 
@@ -71,7 +71,20 @@ Kyiv, along with several nations including the UK and France, propose a current 
 
 ---
 
-### 5. Drone restrictions introduced at over 150 UK defence sites
+### 5. Watch: 'We wish it could last longer' - Ukrainians enjoy calm during ceasefire
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 6. Drone restrictions introduced at over 150 UK defence sites
 
 **Source:** BBC
 
@@ -84,55 +97,42 @@ The airspace restrictions follow a string of high-profile incidents at military 
 
 ---
 
-### 6. Who died in 2026? Notable deaths of the year
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. Pakistan Super League: Multan Sultans retain Australian batter Steve Smith
+### 7. Three killed, seven injured in car explosion in Syria’s Damascus
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Steve Smith&#039;s base salary set to rise to about $700,000 per season with Multan from $505,000 last year, reports say.
+Syria&#039;s Internal Security Forces say blast took place &#039;in a taxi&#039; in the Mezzeh district.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/24/pakistan-super-league-multan-sultans-retain-australian-batter-steve-smith?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/24/pakistan-super-league-multan-sultans-retain-australian-batter-steve-smith?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss](https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss)
 
 ---
 
-### 8. Israeli strike kills two in Gaza as children’s hospital generator fails
+### 8. Man City, Arsenal footballers top list of most matches and minutes in 2026
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A Palestinian man and his wife were killed and their children injured in an Israeli strike, medical sources say.
+2026 football wrapped: Players with the most minutes, matches sees Rayan Cherki and Gabri top the rankings.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss](https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/24/man-city-arsenal-footballers-top-list-of-most-matches-and-minutes-in-2026?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/24/man-city-arsenal-footballers-top-list-of-most-matches-and-minutes-in-2026?traffic_source=rss)
 
 ---
 
-### 9. International Stabilisation Force to deploy in Gaza by February
+### 9. Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-International Stabilisation Force to deploy in Gaza by February
+Ankara edges closer to rejoining the F-35 programme, provided it relinquishes ownership of its Russian defence systems.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/24/international-stabilisation-force-to-deploy-in-gaza-by-february?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/24/international-stabilisation-force-to-deploy-in-gaza-by-february?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market?traffic_source=rss](https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market?traffic_source=rss)
 
 ---
 
