@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-25 10:08:38
+**Last Update:** 2026-12-25 12:05:22
 
 **Total News:** 12
 
-**Sources:** NASA, BBC, Hacker News, Al Jazeera
+**Sources:** BBC, Hacker News, Al Jazeera, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. Opus had silently removed full protein sequences from our mutation SFT data
+### 1. CollectWise (YC F24) Is Hiring
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://twitter.com/wufang40615703/status/2136311263143874671">https://twitter.com/wufang40615703/status/2136311263143874671</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51046440">https://news.ycombinator.com/item?id=51046440</a></p>
-<p>Points: 86</p>
-<p># Comments: 16</p>
+<p>Article URL: <a href="https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure">https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51046929">https://news.ycombinator.com/item?id=51046929</a></p>
+<p>Points: 0</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://twitter.com/wufang40615703/status/2136311263143874671](https://twitter.com/wufang40615703/status/2136311263143874671)
+🔗 **Read more:** [https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure](https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure)
 
 ---
 
-### 2. Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)
+### 2. Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/Ionavel/WPSplinter-askey">https://github.com/Ionavel/WPSplinter-askey</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51045685">https://news.ycombinator.com/item?id=51045685</a></p>
-<p>Points: 13</p>
+<p>Article URL: <a href="https://regolith-desktop.com/">https://regolith-desktop.com/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51046821">https://news.ycombinator.com/item?id=51046821</a></p>
+<p>Points: 15</p>
 <p># Comments: 0</p>
 
-🔗 **Read more:** [https://github.com/Ionavel/WPSplinter-askey](https://github.com/Ionavel/WPSplinter-askey)
+🔗 **Read more:** [https://regolith-desktop.com/](https://regolith-desktop.com/)
 
 ---
 
-### 3. Anacron was backdoored, what now
+### 3. Evenlab, a new color space
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/">https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51045657">https://news.ycombinator.com/item?id=51045657</a></p>
-<p>Points: 9</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://meetevenlab.vercel.app/">https://meetevenlab.vercel.app/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51046539">https://news.ycombinator.com/item?id=51046539</a></p>
+<p>Points: 22</p>
+<p># Comments: 4</p>
 
-🔗 **Read more:** [https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/](https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/)
+🔗 **Read more:** [https://meetevenlab.vercel.app/](https://meetevenlab.vercel.app/)
 
 ---
 
@@ -97,42 +97,42 @@ The royals will greet crowds as they gather to attend the annual service at the 
 
 ---
 
-### 7. Moment building collapses in Egypt’s Assiut governorate
+### 7. In Argentina and beyond, IMF surcharges are undermining democracy
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A surveillance camera captures the moment a three-story residential building collapsed in Egypt’s Assiut governorate.
+The IMF’s punitive lending fees deepen austerity, harm public services and fuel repression in indebted countries.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/25/moment-building-collapses-in-egypts-assiut-governorate?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/25/moment-building-collapses-in-egypts-assiut-governorate?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss](https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss)
 
 ---
 
-### 8. Jake Paul suffers knockout loss to Cedric Doumbe on Christmas Eve in Dubai
+### 8. Christmas is becoming a luxury for too many Africans
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-YouTuber-turned-boxer Paul was knocked out by Doumbe in another brutal defeat on his return to the ring after a year.
+Despite economic growth, African families are struggling to put food on the table and reunite with loved ones.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/25/jake-paul-knockout-loss-cedric-doumbe-christmas-eve-boxing-ksi?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/25/jake-paul-knockout-loss-cedric-doumbe-christmas-eve-boxing-ksi?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/opinions/2026/12/25/christmas-is-becoming-a-luxury-for-too-many-africans?traffic_source=rss](https://www.aljazeera.com/opinions/2026/12/25/christmas-is-becoming-a-luxury-for-too-many-africans?traffic_source=rss)
 
 ---
 
-### 9. A Ukrainian soldier prays for peace on Christmas
+### 9. Japan boosts five-year spending on US troops to record $10.25bn
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A 37-year-old Ukrainian soldier with the callsign &quot;Loki&quot; says his greatest Christmas wish is for the war to end.
+Tokyo commits to hosting US troops amid rising regional tensions, raising its contribution by 51 percent.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss](https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss)
 
 ---
 

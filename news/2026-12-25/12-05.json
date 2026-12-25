@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-25T12:05:22+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "BBC",
+        "Hacker News",
+        "Al Jazeera",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "CollectWise (YC F24) Is Hiring",
+            "description": "<p>Article URL: <a href=\"https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure\">https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51046929\">https://news.ycombinator.com/item?id=51046929</a></p>\n<p>Points: 0</p>\n<p># Comments: 0</p>",
+            "url": "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure",
+            "published": "Fri, 25 Dec 2026 07:01:20 +0000",
+            "fetched": "2026-12-25T12:05:22+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
+            "description": "<p>Article URL: <a href=\"https://regolith-desktop.com/\">https://regolith-desktop.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51046821\">https://news.ycombinator.com/item?id=51046821</a></p>\n<p>Points: 15</p>\n<p># Comments: 0</p>",
+            "url": "https://regolith-desktop.com/",
+            "published": "Fri, 25 Dec 2026 06:44:12 +0000",
+            "fetched": "2026-12-25T12:05:22+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Evenlab, a new color space",
+            "description": "<p>Article URL: <a href=\"https://meetevenlab.vercel.app/\">https://meetevenlab.vercel.app/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51046539\">https://news.ycombinator.com/item?id=51046539</a></p>\n<p>Points: 22</p>\n<p># Comments: 4</p>",
+            "url": "https://meetevenlab.vercel.app/",
+            "published": "Fri, 25 Dec 2026 05:54:30 +0000",
+            "fetched": "2026-12-25T12:05:22+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+            "description": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+            "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 25 Dec 2026 05:56:40 GMT",
+            "fetched": "2026-12-25T12:05:22+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "'We're on constant combat alert': Unease near front line as ceasefire begins",
+            "description": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+            "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 24 Dec 2026 20:56:02 GMT",
+            "fetched": "2026-12-25T12:05:22+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Royal Family to attend traditional service at Sandringham",
+            "description": "The royals will greet crowds as they gather to attend the annual service at the Norfolk estate.",
+            "url": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 25 Dec 2026 07:49:35 GMT",
+            "fetched": "2026-12-25T12:05:22+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "In Argentina and beyond, IMF surcharges are undermining democracy",
+            "description": "The IMF’s punitive lending fees deepen austerity, harm public services and fuel repression in indebted countries.",
+            "url": "https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss",
+            "published": "Fri, 25 Dec 2026 08:15:01 +0000",
+            "fetched": "2026-12-25T12:05:22+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Christmas is becoming a luxury for too many Africans",
+            "description": "Despite economic growth, African families are struggling to put food on the table and reunite with loved ones.",
+            "url": "https://www.aljazeera.com/opinions/2026/12/25/christmas-is-becoming-a-luxury-for-too-many-africans?traffic_source=rss",
+            "published": "Fri, 25 Dec 2026 08:06:18 +0000",
+            "fetched": "2026-12-25T12:05:22+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Japan boosts five-year spending on US troops to record $10.25bn",
+            "description": "Tokyo commits to hosting US troops amid rising regional tensions, raising its contribution by 51 percent.",
+            "url": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss",
+            "published": "Fri, 25 Dec 2026 07:47:58 +0000",
+            "fetched": "2026-12-25T12:05:22+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-25T12:05:22+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-25T12:05:22+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-25T12:05:22+03:30"
+        }
+    ]
+}
