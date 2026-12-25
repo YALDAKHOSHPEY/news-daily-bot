@@ -1,10 +1,10 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-25 03:08:54
+**Last Update:** 2026-12-25 05:28:24
 
 **Total News:** 12
 
-**Sources:** Hacker News, BBC, Al Jazeera, NASA
+**Sources:** Al Jazeera, NASA, BBC, Hacker News
 
 ---
 
@@ -19,8 +19,8 @@
 **Description:**
 <p>Article URL: <a href="https://github.com/ombrine/ombrine">https://github.com/ombrine/ombrine</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51043687">https://news.ycombinator.com/item?id=51043687</a></p>
-<p>Points: 12</p>
-<p># Comments: 13</p>
+<p>Points: 51</p>
+<p># Comments: 36</p>
 
 🔗 **Read more:** [https://github.com/ombrine/ombrine](https://github.com/ombrine/ombrine)
 
@@ -35,8 +35,8 @@
 **Description:**
 <p>Article URL: <a href="https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/">https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51043296">https://news.ycombinator.com/item?id=51043296</a></p>
-<p>Points: 55</p>
-<p># Comments: 5</p>
+<p>Points: 154</p>
+<p># Comments: 45</p>
 
 🔗 **Read more:** [https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/](https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/)
 
@@ -51,8 +51,8 @@
 **Description:**
 <p>Article URL: <a href="https://calif.io/research/airdrop">https://calif.io/research/airdrop</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51043148">https://news.ycombinator.com/item?id=51043148</a></p>
-<p>Points: 60</p>
-<p># Comments: 6</p>
+<p>Points: 132</p>
+<p># Comments: 32</p>
 
 🔗 **Read more:** [https://calif.io/research/airdrop](https://calif.io/research/airdrop)
 
@@ -97,42 +97,42 @@ Alex Millington-Cotes describes the "very emotional" moment he sees the explorer
 
 ---
 
-### 7. What’s behind the $1 trillion US holiday shopping spree?
+### 7. Gaza’s Christians mark fourth Christmas amid genocide
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-US spending surges 5 percent this holiday season despite persistent concerns about affordability and inflation.
+Palestinian Christians gathered for Christmas Eve Mass, praying for peace as the four year long genocide continues.
 
-🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/25/gazas-christians-mark-fourth-christmas-amid-genocide?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/25/gazas-christians-mark-fourth-christmas-amid-genocide?traffic_source=rss)
 
 ---
 
-### 8. The UN’s blue helmets: Who risks their lives to keep the peace?
+### 8. Libya reopens Tripoli International Airport after 12 years of closure
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The top ten contributors to UN peacekeeping missions are all countries from the Global South.
+Prime Minister Dbeibah says Terminal 1 is ready for passengers, with construction to begin on a second terminal.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/24/the-uns-blue-helmets-who-risks-their-lives-to-keep-the-peace?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/24/the-uns-blue-helmets-who-risks-their-lives-to-keep-the-peace?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss](https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss)
 
 ---
 
-### 9. Jerusalem Daily: Palestinians mark a muted Christmas Eve
+### 9. A Christmas message from the International Space Station
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Palestinians mark a muted Christmas Eve under occupation.
+Crew members from Expedition 75 aboard the International Space Station shared their favourite Christmas traditions.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss)
 
 ---
 
