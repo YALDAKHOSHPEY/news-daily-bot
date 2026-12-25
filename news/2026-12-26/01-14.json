@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-26T01:14:29+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "Al Jazeera",
+        "Hacker News",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Recreation of the EIM-1 wedding alignment incident",
+            "description": "<p>Article URL: <a href=\"https://heartofthelake.art/\">https://heartofthelake.art/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51053701\">https://news.ycombinator.com/item?id=51053701</a></p>\n<p>Points: 5</p>\n<p># Comments: 0</p>",
+            "url": "https://heartofthelake.art/",
+            "published": "Fri, 25 Dec 2026 20:44:57 +0000",
+            "fetched": "2026-12-26T01:14:29+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+            "description": "<p>Article URL: <a href=\"https://github.com/daedlock/hyperbox\">https://github.com/daedlock/hyperbox</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51053511\">https://news.ycombinator.com/item?id=51053511</a></p>\n<p>Points: 12</p>\n<p># Comments: 0</p>",
+            "url": "https://github.com/daedlock/hyperbox",
+            "published": "Fri, 25 Dec 2026 20:26:59 +0000",
+            "fetched": "2026-12-26T01:14:29+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "I Built a Ruby Compiler",
+            "description": "<p>Article URL: <a href=\"https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/\">https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51053272\">https://news.ycombinator.com/item?id=51053272</a></p>\n<p>Points: 42</p>\n<p># Comments: 34</p>",
+            "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+            "published": "Fri, 25 Dec 2026 20:05:39 +0000",
+            "fetched": "2026-12-26T01:14:29+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
+            "description": "This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home.",
+            "url": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 25 Dec 2026 15:33:54 GMT",
+            "fetched": "2026-12-26T01:14:29+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Watch: The King's Christmas message in full",
+            "description": "King Charles III has delivered his annual Christmas Day message to the UK and Commonwealth.",
+            "url": "https://www.bbc.co.uk/news/videos/cmjrr240nz4wo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 25 Dec 2026 15:10:04 GMT",
+            "fetched": "2026-12-26T01:14:29+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+            "description": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
+            "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 25 Dec 2026 21:14:34 GMT",
+            "fetched": "2026-12-26T01:14:29+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "UK homeless remain on streets despite PM’s festive pledge",
+            "description": "People sleeping rough remain in the UK despite Andy Burnham’s pledge to offer a route off the streets by Christmas Day.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss",
+            "published": "Fri, 25 Dec 2026 20:56:10 +0000",
+            "fetched": "2026-12-26T01:14:29+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Christmas gifts bring cheer to children with Ebola in DR Congo",
+            "description": "Christmas gifts brought joy to children receiving Ebola treatment in eastern DR Congo.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss",
+            "published": "Fri, 25 Dec 2026 20:51:52 +0000",
+            "fetched": "2026-12-26T01:14:29+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+            "description": "Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
+            "published": "Fri, 25 Dec 2026 20:18:38 +0000",
+            "fetched": "2026-12-26T01:14:29+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-26T01:14:29+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-26T01:14:29+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-26T01:14:29+03:30"
+        }
+    ]
+}

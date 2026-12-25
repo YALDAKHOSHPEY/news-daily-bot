@@ -1,16 +1,48 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-26 00:13:27
+**Last Update:** 2026-12-26 01:14:29
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, Hacker News, BBC, NASA
+**Sources:** NASA, Al Jazeera, Hacker News, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. I Built a Ruby Compiler
+### 1. Recreation of the EIM-1 wedding alignment incident
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://heartofthelake.art/">https://heartofthelake.art/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51053701">https://news.ycombinator.com/item?id=51053701</a></p>
+<p>Points: 5</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://heartofthelake.art/](https://heartofthelake.art/)
+
+---
+
+### 2. Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://github.com/daedlock/hyperbox">https://github.com/daedlock/hyperbox</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51053511">https://news.ycombinator.com/item?id=51053511</a></p>
+<p>Points: 12</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://github.com/daedlock/hyperbox](https://github.com/daedlock/hyperbox)
+
+---
+
+### 3. I Built a Ruby Compiler
 
 **Source:** Hacker News
 
@@ -19,42 +51,10 @@
 **Description:**
 <p>Article URL: <a href="https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/">https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51053272">https://news.ycombinator.com/item?id=51053272</a></p>
-<p>Points: 13</p>
-<p># Comments: 6</p>
+<p>Points: 42</p>
+<p># Comments: 34</p>
 
 🔗 **Read more:** [https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/](https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/)
-
----
-
-### 2. Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://twitter.com/_sholtodouglas/status/2136543791209455758">https://twitter.com/_sholtodouglas/status/2136543791209455758</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51053188">https://news.ycombinator.com/item?id=51053188</a></p>
-<p>Points: 36</p>
-<p># Comments: 13</p>
-
-🔗 **Read more:** [https://twitter.com/_sholtodouglas/status/2136543791209455758](https://twitter.com/_sholtodouglas/status/2136543791209455758)
-
----
-
-### 3. Hy4.1 Flash
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://github.com/Tencent-Hunyuan/Hy4.1-flash">https://github.com/Tencent-Hunyuan/Hy4.1-flash</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51053113">https://news.ycombinator.com/item?id=51053113</a></p>
-<p>Points: 10</p>
-<p># Comments: 1</p>
-
-🔗 **Read more:** [https://github.com/Tencent-Hunyuan/Hy4.1-flash](https://github.com/Tencent-Hunyuan/Hy4.1-flash)
 
 ---
 
@@ -84,20 +84,46 @@ King Charles III has delivered his annual Christmas Day message to the UK and Co
 
 ---
 
-### 6. Strictly Come Dancing crowns its Christmas champions
+### 6. Christmas truce between Russia and Ukraine ends with no reports of major strikes
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The judges and audience voted for six couples, featuring celebrities who had all previously been on Strictly.
+The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Ukrainians fear renewed attacks as Christmas ceasefire ends
+### 7. UK homeless remain on streets despite PM’s festive pledge
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+People sleeping rough remain in the UK despite Andy Burnham’s pledge to offer a route off the streets by Christmas Day.
+
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss)
+
+---
+
+### 8. Christmas gifts bring cheer to children with Ebola in DR Congo
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Christmas gifts brought joy to children receiving Ebola treatment in eastern DR Congo.
+
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss)
+
+---
+
+### 9. Ukrainians fear renewed attacks as Christmas ceasefire ends
 
 **Source:** Al Jazeera
 
@@ -107,32 +133,6 @@ The judges and audience voted for six couples, featuring celebrities who had all
 Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.
 
 🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss)
-
----
-
-### 8. As Trump again threatens Iran, what are the war’s prospects in 2027?
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.
-
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss](https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss)
-
----
-
-### 9. Pakistan shuts Al Jazeera bureau in Islamabad
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-CCTV captures security officials taking part in the closure of Al Jazeera’s Islamabad bureau.
-
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss)
 
 ---
 
