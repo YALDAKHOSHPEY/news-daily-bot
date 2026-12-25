@@ -1,64 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-25 19:34:29
+**Last Update:** 2026-12-26 00:13:27
 
 **Total News:** 12
 
-**Sources:** BBC, Al Jazeera, NASA, Hacker News
+**Sources:** Al Jazeera, Hacker News, BBC, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?
+### 1. I Built a Ruby Compiler
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Just read through Anthropic’s privacy policy<p>https://www.anthropic.com/legal/privacy<p>Section 10 says about my inputs and outputs:
-To improve the Services and conduct research (excluding model training)<p>Section 2 says:
-...to train and improve Anthropic AI models, unless you opt out through your account settings.<p>Q: If I opt out, can they still use my traces to build RL environments to solve problems that are "alike" to mine?<p>That would explain these subsidized $20/$200 subscriptions.</p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51050528">https://news.ycombinator.com/item?id=51050528</a></p>
-<p>Points: 20</p>
+<p>Article URL: <a href="https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/">https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51053272">https://news.ycombinator.com/item?id=51053272</a></p>
+<p>Points: 13</p>
 <p># Comments: 6</p>
 
-🔗 **Read more:** [https://news.ycombinator.com/item?id=51050528](https://news.ycombinator.com/item?id=51050528)
+🔗 **Read more:** [https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/](https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/)
 
 ---
 
-### 2. Show HN: Pinterest for Sideprojects
+### 2. Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>I wanted to have a place where I can see all the amazing things people are building over Christmas so here it is. I would love to see what u guys are working on and get any feedback about it.<p>eventually I would like to have a single place where I can checkout the most mindblowing things that are happening when we enter singularity</p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51050450">https://news.ycombinator.com/item?id=51050450</a></p>
-<p>Points: 3</p>
+<p>Article URL: <a href="https://twitter.com/_sholtodouglas/status/2136543791209455758">https://twitter.com/_sholtodouglas/status/2136543791209455758</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51053188">https://news.ycombinator.com/item?id=51053188</a></p>
+<p>Points: 36</p>
+<p># Comments: 13</p>
+
+🔗 **Read more:** [https://twitter.com/_sholtodouglas/status/2136543791209455758](https://twitter.com/_sholtodouglas/status/2136543791209455758)
+
+---
+
+### 3. Hy4.1 Flash
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://github.com/Tencent-Hunyuan/Hy4.1-flash">https://github.com/Tencent-Hunyuan/Hy4.1-flash</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51053113">https://news.ycombinator.com/item?id=51053113</a></p>
+<p>Points: 10</p>
 <p># Comments: 1</p>
 
-🔗 **Read more:** [https://hacklab.so](https://hacklab.so)
-
----
-
-### 3. The Grug Brained AI-Developer: An LLM Appendix
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a">https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51050198">https://news.ycombinator.com/item?id=51050198</a></p>
-<p>Points: 21</p>
-<p># Comments: 2</p>
-
-🔗 **Read more:** [https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a](https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a)
+🔗 **Read more:** [https://github.com/Tencent-Hunyuan/Hy4.1-flash](https://github.com/Tencent-Hunyuan/Hy4.1-flash)
 
 ---
 
@@ -88,55 +84,55 @@ King Charles III has delivered his annual Christmas Day message to the UK and Co
 
 ---
 
-### 6. Camilla misses traditional service at Sandringham due to flu
+### 6. Strictly Come Dancing crowns its Christmas champions
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers.
+The judges and audience voted for six couples, featuring celebrities who had all previously been on Strictly.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Europe’s far right says it is saving Christmas; but from whom?
+### 7. Ukrainians fear renewed attacks as Christmas ceasefire ends
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-From carols to nativity scenes, Christian symbols are being turned into a political badge, analysts say.
+Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.
 
-🔗 **Read more:** [https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss](https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss)
 
 ---
 
-### 8. Finland says it likely shot down an armed Russian cruise missile
+### 8. As Trump again threatens Iran, what are the war’s prospects in 2027?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted.
+A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss](https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss](https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss)
 
 ---
 
-### 9. Supply chain ‘chaos’: China warns US against signing export bill
+### 9. Pakistan shuts Al Jazeera bureau in Islamabad
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Beijing says the US export control bill risks creating chaos in international industrial and supply chains.
+CCTV captures security officials taking part in the closure of Al Jazeera’s Islamabad bureau.
 
-🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss)
 
 ---
 
