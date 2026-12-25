@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-25T19:34:29+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "BBC",
+        "Al Jazeera",
+        "NASA",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+            "description": "<p>Just read through Anthropic’s privacy policy<p>https://www.anthropic.com/legal/privacy<p>Section 10 says about my inputs and outputs:\nTo improve the Services and conduct research (excluding model training)<p>Section 2 says:\n...to train and improve Anthropic AI models, unless you opt out through your account settings.<p>Q: If I opt out, can they still use my traces to build RL environments to solve problems that are \"alike\" to mine?<p>That would explain these subsidized $20/$200 subscriptions.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51050528\">https://news.ycombinator.com/item?id=51050528</a></p>\n<p>Points: 20</p>\n<p># Comments: 6</p>",
+            "url": "https://news.ycombinator.com/item?id=51050528",
+            "published": "Fri, 25 Dec 2026 15:34:21 +0000",
+            "fetched": "2026-12-25T19:34:29+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Show HN: Pinterest for Sideprojects",
+            "description": "<p>I wanted to have a place where I can see all the amazing things people are building over Christmas so here it is. I would love to see what u guys are working on and get any feedback about it.<p>eventually I would like to have a single place where I can checkout the most mindblowing things that are happening when we enter singularity</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51050450\">https://news.ycombinator.com/item?id=51050450</a></p>\n<p>Points: 3</p>\n<p># Comments: 1</p>",
+            "url": "https://hacklab.so",
+            "published": "Fri, 25 Dec 2026 15:27:18 +0000",
+            "fetched": "2026-12-25T19:34:29+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "The Grug Brained AI-Developer: An LLM Appendix",
+            "description": "<p>Article URL: <a href=\"https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a\">https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51050198\">https://news.ycombinator.com/item?id=51050198</a></p>\n<p>Points: 21</p>\n<p># Comments: 2</p>",
+            "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+            "published": "Fri, 25 Dec 2026 14:59:14 +0000",
+            "fetched": "2026-12-25T19:34:29+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
+            "description": "This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home.",
+            "url": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 25 Dec 2026 15:33:54 GMT",
+            "fetched": "2026-12-25T19:34:29+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Watch: The King's Christmas message in full",
+            "description": "King Charles III has delivered his annual Christmas Day message to the UK and Commonwealth.",
+            "url": "https://www.bbc.co.uk/news/videos/cmjrr240nz4wo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 25 Dec 2026 15:10:04 GMT",
+            "fetched": "2026-12-25T19:34:29+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Camilla misses traditional service at Sandringham due to flu",
+            "description": "Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers.",
+            "url": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 25 Dec 2026 14:18:05 GMT",
+            "fetched": "2026-12-25T19:34:29+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Europe’s far right says it is saving Christmas; but from whom?",
+            "description": "From carols to nativity scenes, Christian symbols are being turned into a political badge, analysts say.",
+            "url": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss",
+            "published": "Fri, 25 Dec 2026 15:11:51 +0000",
+            "fetched": "2026-12-25T19:34:29+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Finland says it likely shot down an armed Russian cruise missile",
+            "description": "Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted.",
+            "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
+            "published": "Fri, 25 Dec 2026 15:10:00 +0000",
+            "fetched": "2026-12-25T19:34:29+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Supply chain ‘chaos’: China warns US against signing export bill",
+            "description": "Beijing says the US export control bill risks creating chaos in international industrial and supply chains.",
+            "url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
+            "published": "Fri, 25 Dec 2026 15:02:20 +0000",
+            "fetched": "2026-12-25T19:34:29+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-25T19:34:29+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-25T19:34:29+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-25T19:34:29+03:30"
+        }
+    ]
+}

@@ -1,65 +1,94 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-25 18:27:44
+**Last Update:** 2026-12-25 19:34:29
 
 **Total News:** 12
 
-**Sources:** NASA, Al Jazeera, BBC, Hacker News
+**Sources:** BBC, Al Jazeera, NASA, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. Coinbase Hack – $80M+ Stolen
+### 1. Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://crypto.news/coinbase-confirms-corporate-funds-theft/">https://crypto.news/coinbase-confirms-corporate-funds-theft/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51049880">https://news.ycombinator.com/item?id=51049880</a></p>
-<p>Points: 4</p>
-<p># Comments: 0</p>
-
-🔗 **Read more:** [https://crypto.news/coinbase-confirms-corporate-funds-theft/](https://crypto.news/coinbase-confirms-corporate-funds-theft/)
-
----
-
-### 2. Show HN: Swift Native – iOS and Android apps in Swift with hot reload
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Small PoC of SwiftUI-like framework running on iOS and Android using Fabric, React Native's renderer, with Hot reload.<p>Inspired from Blood Native, built by Claude Code. Not sure if it is worth it to push further in the current AI agent age. Probably a long way from SwiftUI feature parity.</p>
+<p>Just read through Anthropic’s privacy policy<p>https://www.anthropic.com/legal/privacy<p>Section 10 says about my inputs and outputs:
+To improve the Services and conduct research (excluding model training)<p>Section 2 says:
+...to train and improve Anthropic AI models, unless you opt out through your account settings.<p>Q: If I opt out, can they still use my traces to build RL environments to solve problems that are "alike" to mine?<p>That would explain these subsidized $20/$200 subscriptions.</p>
 <hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51049676">https://news.ycombinator.com/item?id=51049676</a></p>
-<p>Points: 11</p>
-<p># Comments: 4</p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51050528">https://news.ycombinator.com/item?id=51050528</a></p>
+<p>Points: 20</p>
+<p># Comments: 6</p>
 
-🔗 **Read more:** [https://github.com/cl3m/swift-native](https://github.com/cl3m/swift-native)
+🔗 **Read more:** [https://news.ycombinator.com/item?id=51050528](https://news.ycombinator.com/item?id=51050528)
 
 ---
 
-### 3. What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4
+### 2. Show HN: Pinterest for Sideprojects
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://codewithrails.com/blog/ruby-4-1-whats-new/">https://codewithrails.com/blog/ruby-4-1-whats-new/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51049653">https://news.ycombinator.com/item?id=51049653</a></p>
-<p>Points: 4</p>
-<p># Comments: 0</p>
+<p>I wanted to have a place where I can see all the amazing things people are building over Christmas so here it is. I would love to see what u guys are working on and get any feedback about it.<p>eventually I would like to have a single place where I can checkout the most mindblowing things that are happening when we enter singularity</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51050450">https://news.ycombinator.com/item?id=51050450</a></p>
+<p>Points: 3</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://codewithrails.com/blog/ruby-4-1-whats-new/](https://codewithrails.com/blog/ruby-4-1-whats-new/)
+🔗 **Read more:** [https://hacklab.so](https://hacklab.so)
 
 ---
 
-### 4. Camilla misses traditional service at Sandringham due to flu
+### 3. The Grug Brained AI-Developer: An LLM Appendix
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a">https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51050198">https://news.ycombinator.com/item?id=51050198</a></p>
+<p>Points: 21</p>
+<p># Comments: 2</p>
+
+🔗 **Read more:** [https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a](https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a)
+
+---
+
+### 4. Technology must never eclipse light of humanity, King says in Christmas broadcast
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 5. Watch: The King's Christmas message in full
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+King Charles III has delivered his annual Christmas Day message to the UK and Commonwealth.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cmjrr240nz4wo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cmjrr240nz4wo?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 6. Camilla misses traditional service at Sandringham due to flu
 
 **Source:** BBC
 
@@ -72,68 +101,42 @@ Buckingham Palace says Queen Camilla has been advised by doctors to prioritise r
 
 ---
 
-### 5. Watch: Royals attend Christmas Day church service without Queen Camilla
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Members of the Royal Family have attended their traditional Christmas Day church service at Sandringham.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c6wyyded9k8vo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c6wyyded9k8vo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 6. Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. Where is Santa: How a wrong phone call started a Christmas tradition
+### 7. Europe’s far right says it is saving Christmas; but from whom?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A wrong phone call in 1955 sparked NORAD’s Christmas tradition of tracking Santa that continues to this day.
+From carols to nativity scenes, Christian symbols are being turned into a political badge, analysts say.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/25/where-is-santa-how-a-wrong-phone-call-started-a-christmas-tradition?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/25/where-is-santa-how-a-wrong-phone-call-started-a-christmas-tradition?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss](https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss)
 
 ---
 
-### 8. Russia says ceasefire holding as both sides report thousands of violations
+### 8. Finland says it likely shot down an armed Russian cruise missile
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Ukraine reports 4,000 kamikaze drones in 24 hours as Russia accuses Kyiv of over 3,000 Christmas truce violations.
+Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss](https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss](https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss)
 
 ---
 
-### 9. Christmas travel disrupted as storms, floods hit US: What’s the latest?
+### 9. Supply chain ‘chaos’: China warns US against signing export bill
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Winter storms threaten holiday celebrations as heavy rain, snow and winds cause flight disruptions and flood roads.
+Beijing says the US export control bill risks creating chaos in international industrial and supply chains.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss](https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss)
 
 ---
 
