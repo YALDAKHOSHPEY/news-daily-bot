@@ -1,0 +1,93 @@
+{
+    "update_time": "2026-12-26T18:31:08+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 9,
+    "sources_used": [
+        "Al Jazeera",
+        "BBC",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "One Flipped Bit Sent Russian Missile into Finland",
+            "description": "<p>Article URL: <a href=\"https://100toolkit.com/blog/kh101-finland/\">https://100toolkit.com/blog/kh101-finland/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51061201\">https://news.ycombinator.com/item?id=51061201</a></p>\n<p>Points: 27</p>\n<p># Comments: 7</p>",
+            "url": "https://100toolkit.com/blog/kh101-finland/",
+            "published": "Sat, 26 Dec 2026 14:11:10 +0000",
+            "fetched": "2026-12-26T18:31:08+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Ask HN: Why are phone networks not compromised yet?",
+            "description": "<p>Excuse the naive question, but since everyone and their mum are apparently getting hacked these days, how are traditional phone networks still safe / how haven't we heard of any major incidents yet?</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51061126\">https://news.ycombinator.com/item?id=51061126</a></p>\n<p>Points: 24</p>\n<p># Comments: 23</p>",
+            "url": "https://news.ycombinator.com/item?id=51061126",
+            "published": "Sat, 26 Dec 2026 14:04:54 +0000",
+            "fetched": "2026-12-26T18:31:08+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "German voice actors who fear being dubbed out of existence by AI",
+            "description": "<p>Article URL: <a href=\"https://www.bbc.com/news/articles/c3rrr5gdreveo\">https://www.bbc.com/news/articles/c3rrr5gdreveo</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51060978\">https://news.ycombinator.com/item?id=51060978</a></p>\n<p>Points: 25</p>\n<p># Comments: 31</p>",
+            "url": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
+            "published": "Sat, 26 Dec 2026 13:48:56 +0000",
+            "fetched": "2026-12-26T18:31:08+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Police investigating double murderer Simon Levy over new sexual assault reports",
+            "description": "Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August.",
+            "url": "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 26 Dec 2026 13:35:20 GMT",
+            "fetched": "2026-12-26T18:31:08+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+            "description": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+            "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 26 Dec 2026 13:50:26 GMT",
+            "fetched": "2026-12-26T18:31:08+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Heavy rain and strong winds to disrupt Boxing Day plans",
+            "description": "After the exceptionally mild Christmas Day, heavy rain and strong winds could impact Boxing Day plans across the UK, as Simon King explains",
+            "url": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 26 Dec 2026 14:29:33 GMT",
+            "fetched": "2026-12-26T18:31:08+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism",
+            "description": "North Korea’s Kim Jong Un unveiled a new ski resort near the Chinese border.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss",
+            "published": "Sat, 26 Dec 2026 14:30:37 +0000",
+            "fetched": "2026-12-26T18:31:08+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "South African fitness influencer Sbahle Mpisane found stabbed to death",
+            "description": "South African fitness influencer Sbahle Mpisane, known as ‘FitnessBunnie’ on social media, was found stabbed to death.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-african-fitness-influencer-sbahle-mpisane-found-stabbed-to-death?traffic_source=rss",
+            "published": "Sat, 26 Dec 2026 13:42:22 +0000",
+            "fetched": "2026-12-26T18:31:08+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+            "description": "The number of people killed in Israeli attacks across Gaza since last year&#039;s &#039;ceasefire&#039; has exceeded 1,830.",
+            "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
+            "published": "Sat, 26 Dec 2026 13:13:59 +0000",
+            "fetched": "2026-12-26T18:31:08+03:30"
+        }
+    ]
+}
