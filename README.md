@@ -1,10 +1,10 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-26 22:42:09
+**Last Update:** 2026-12-26 23:01:04
 
 **Total News:** 12
 
-**Sources:** BBC, NASA, Hacker News, Al Jazeera
+**Sources:** NASA, BBC, Al Jazeera, Hacker News
 
 ---
 
@@ -19,8 +19,8 @@
 **Description:**
 <p>Article URL: <a href="https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root">https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51063954">https://news.ycombinator.com/item?id=51063954</a></p>
-<p>Points: 35</p>
-<p># Comments: 1</p>
+<p>Points: 50</p>
+<p># Comments: 5</p>
 
 🔗 **Read more:** [https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root](https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root)
 
@@ -35,8 +35,8 @@
 **Description:**
 <p>Article URL: <a href="https://surgehq.ai/blog/amazon-ergo-coding-benchmarks">https://surgehq.ai/blog/amazon-ergo-coding-benchmarks</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51063915">https://news.ycombinator.com/item?id=51063915</a></p>
-<p>Points: 16</p>
-<p># Comments: 0</p>
+<p>Points: 36</p>
+<p># Comments: 7</p>
 
 🔗 **Read more:** [https://surgehq.ai/blog/amazon-ergo-coding-benchmarks](https://surgehq.ai/blog/amazon-ergo-coding-benchmarks)
 
@@ -52,8 +52,8 @@
 <p>Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses...<p>What is the solution for the solo hacker out there?</p>
 <hr />
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51063812">https://news.ycombinator.com/item?id=51063812</a></p>
-<p>Points: 21</p>
-<p># Comments: 13</p>
+<p>Points: 30</p>
+<p># Comments: 24</p>
 
 🔗 **Read more:** [https://news.ycombinator.com/item?id=51063812](https://news.ycombinator.com/item?id=51063812)
 
@@ -98,7 +98,33 @@ The King's Christmas message remained a focal point of the day and was watched b
 
 ---
 
-### 7. Missile debris kills two women in Riyadh as Yemen fighting intensifies
+### 7. Can the US block China’s access to AI chips?
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Trump says he will sign a bill tightening export controls.
+
+🔗 **Read more:** [https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss](https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss)
+
+---
+
+### 8. Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Zelenskyy warns that Moscow is stockpiling missiles for a new &#039;massive&#039; strike before the end of the year.
+
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss](https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss)
+
+---
+
+### 9. Missile debris kills two women in Riyadh as Yemen fighting intensifies
 
 **Source:** Al Jazeera
 
@@ -108,32 +134,6 @@ The King's Christmas message remained a focal point of the day and was watched b
 First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis.
 
 🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss](https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss)
-
----
-
-### 8. Peruvians fight on Christmas Day to settle disputes
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-Members of Peru’s Chumbivilcas community celebrated Takanakuy on Christmas Day with voluntary fights to settle disputes.
-
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss)
-
----
-
-### 9. Moment landslide crashes down an Indonesian hillside on Christmas Day
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-Moment landslide crashes down an Indonesian hillside on Christmas Day
-
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss)
 
 ---
 
