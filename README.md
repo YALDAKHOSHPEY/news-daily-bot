@@ -1,138 +1,138 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-26 05:24:37
+**Last Update:** 2026-12-26 11:04:20
 
 **Total News:** 12
 
-**Sources:** BBC, Hacker News, Al Jazeera, NASA
+**Sources:** BBC, Al Jazeera, Hacker News, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. Dolphin Progress Release 2612
+### 1. You Are Not Google
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/">https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51055724">https://news.ycombinator.com/item?id=51055724</a></p>
-<p>Points: 10</p>
-<p># Comments: 1</p>
+<p>Article URL: <a href="https://thiesen.dev/posts/you-are-not-google/">https://thiesen.dev/posts/you-are-not-google/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51057654">https://news.ycombinator.com/item?id=51057654</a></p>
+<p>Points: 32</p>
+<p># Comments: 5</p>
 
-🔗 **Read more:** [https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/](https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/)
+🔗 **Read more:** [https://thiesen.dev/posts/you-are-not-google/](https://thiesen.dev/posts/you-are-not-google/)
 
 ---
 
-### 2. Bash is the only tool a coding agent needs
+### 2. FTLC is a _fast_ C and C++ compiler
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://ytimesy.com/blog/bash-only">https://ytimesy.com/blog/bash-only</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51055600">https://news.ycombinator.com/item?id=51055600</a></p>
-<p>Points: 40</p>
-<p># Comments: 28</p>
+<p>Article URL: <a href="https://github.com/rysana-os/ftlc">https://github.com/rysana-os/ftlc</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51056627">https://news.ycombinator.com/item?id=51056627</a></p>
+<p>Points: 32</p>
+<p># Comments: 20</p>
 
-🔗 **Read more:** [https://ytimesy.com/blog/bash-only](https://ytimesy.com/blog/bash-only)
+🔗 **Read more:** [https://github.com/rysana-os/ftlc](https://github.com/rysana-os/ftlc)
 
 ---
 
-### 3. Hardening Neural Networks for Space
+### 3. In-browser STM32 bare metal Arduino-like IDE
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/">https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51055548">https://news.ycombinator.com/item?id=51055548</a></p>
-<p>Points: 7</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/">https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51056331">https://news.ycombinator.com/item?id=51056331</a></p>
+<p>Points: 33</p>
+<p># Comments: 2</p>
 
-🔗 **Read more:** [https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/](https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/)
+🔗 **Read more:** [https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/](https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/)
 
 ---
 
-### 4. Russia launches missile attack on Kyiv after Christmas ceasefire expires
+### 4. Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.
+One person was killed and 13 others injured in a strike that damaged a residential building and an educational institution, officials say.
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Technology must never eclipse light of humanity, King says in Christmas broadcast
+### 5. Unlicensed betting sponsors to be banned from Premier League
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home.
+Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Watch: The King's Christmas message in full
+### 6. Bruce Willis' wife calls for US dementia registry
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-King Charles III has delivered his annual Christmas Day message to the UK and Commonwealth.
+Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cmjrr240nz4wo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cmjrr240nz4wo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Russian missile attack hits Kyiv after Christmas truce ends, says mayor
+### 7. What the Middle East needs in 2027
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Ballistic missile attack hits infrastructure facility, Mayor Vitali Klitschko says after 48-hour ceasefire expires.
+The region needs states that protect their people, not governments that prioritise their own survival.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss](https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/opinions/2026/12/26/what-the-middle-east-needs-in-2027?traffic_source=rss](https://www.aljazeera.com/opinions/2026/12/26/what-the-middle-east-needs-in-2027?traffic_source=rss)
 
 ---
 
-### 8. Israeli military officer tells class to shoot four-year-old children
+### 8. Wembanyama inspires Spurs win as LeBron and son Bronny make NBA history
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-An Israeli military reserve officer was filmed telling a class they must be prepared to shoot children as young as four.
+Wembanyama scores 41 of San Antonio&#039;s 93 points as the Jameses become first father and son to face off in NBA.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/26/lebron-james-bronny-father-son-lakers-76ers-wembanyama-spurs-nba?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/26/lebron-james-bronny-father-son-lakers-76ers-wembanyama-spurs-nba?traffic_source=rss)
 
 ---
 
-### 9. Iranians mark Christmas amid war and economic hardship
+### 9. Humiliation is a pillar of Zionism
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Iranians mark the Christmas season in Tehran, expressing hopes for peace and a better year ahead.
+The rewards for degrading Palestinians help sustain Israel’s colonial system and entrench its racial hierarchies.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/opinions/2026/12/26/humiliation-is-a-pillar-of-zionism?traffic_source=rss](https://www.aljazeera.com/opinions/2026/12/26/humiliation-is-a-pillar-of-zionism?traffic_source=rss)
 
 ---
 
