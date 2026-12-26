@@ -1,64 +1,77 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-26 01:14:29
+**Last Update:** 2026-12-26 04:56:46
 
 **Total News:** 12
 
-**Sources:** NASA, Al Jazeera, Hacker News, BBC
+**Sources:** Hacker News, BBC, NASA, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Recreation of the EIM-1 wedding alignment incident
+### 1. Bash is the only tool a coding agent needs
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://heartofthelake.art/">https://heartofthelake.art/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51053701">https://news.ycombinator.com/item?id=51053701</a></p>
-<p>Points: 5</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://ytimesy.com/blog/bash-only">https://ytimesy.com/blog/bash-only</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51055600">https://news.ycombinator.com/item?id=51055600</a></p>
+<p>Points: 9</p>
+<p># Comments: 5</p>
 
-🔗 **Read more:** [https://heartofthelake.art/](https://heartofthelake.art/)
+🔗 **Read more:** [https://ytimesy.com/blog/bash-only](https://ytimesy.com/blog/bash-only)
 
 ---
 
-### 2. Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows
+### 2. Evil Attractor States in LLMs
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/daedlock/hyperbox">https://github.com/daedlock/hyperbox</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51053511">https://news.ycombinator.com/item?id=51053511</a></p>
-<p>Points: 12</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms">https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51054983">https://news.ycombinator.com/item?id=51054983</a></p>
+<p>Points: 22</p>
+<p># Comments: 3</p>
 
-🔗 **Read more:** [https://github.com/daedlock/hyperbox](https://github.com/daedlock/hyperbox)
+🔗 **Read more:** [https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms](https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms)
 
 ---
 
-### 3. I Built a Ruby Compiler
+### 3. 150 Years of the Telephone
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/">https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51053272">https://news.ycombinator.com/item?id=51053272</a></p>
-<p>Points: 42</p>
-<p># Comments: 34</p>
+<p>Article URL: <a href="https://spectrum.ieee.org/ieee-150-years-telephone">https://spectrum.ieee.org/ieee-150-years-telephone</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51054657">https://news.ycombinator.com/item?id=51054657</a></p>
+<p>Points: 43</p>
+<p># Comments: 11</p>
 
-🔗 **Read more:** [https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/](https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/)
+🔗 **Read more:** [https://spectrum.ieee.org/ieee-150-years-telephone](https://spectrum.ieee.org/ieee-150-years-telephone)
 
 ---
 
-### 4. Technology must never eclipse light of humanity, King says in Christmas broadcast
+### 4. Russia launches missile attack on Kyiv after Christmas ceasefire expires
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 5. Technology must never eclipse light of humanity, King says in Christmas broadcast
 
 **Source:** BBC
 
@@ -71,7 +84,7 @@ This year's traditional Christmas message had a personal feel to it having been 
 
 ---
 
-### 5. Watch: The King's Christmas message in full
+### 6. Watch: The King's Christmas message in full
 
 **Source:** BBC
 
@@ -84,55 +97,42 @@ King Charles III has delivered his annual Christmas Day message to the UK and Co
 
 ---
 
-### 6. Christmas truce between Russia and Ukraine ends with no reports of major strikes
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. UK homeless remain on streets despite PM’s festive pledge
+### 7. Iranians mark Christmas amid war and economic hardship
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-People sleeping rough remain in the UK despite Andy Burnham’s pledge to offer a route off the streets by Christmas Day.
+Iranians mark the Christmas season in Tehran, expressing hopes for peace and a better year ahead.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss)
 
 ---
 
-### 8. Christmas gifts bring cheer to children with Ebola in DR Congo
+### 8. Iraqi Christians mark Christmas in Qaraqosh a decade after ISIL
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Christmas gifts brought joy to children receiving Ebola treatment in eastern DR Congo.
+Christians gathered in Qaraqosh, Iraq, for Christmas Eve Mass and the lighting of the Christmas Flame.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss)
 
 ---
 
-### 9. Ukrainians fear renewed attacks as Christmas ceasefire ends
+### 9. King Charles warns of technology’s potential for harm in Christmas message
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.
+Britain’s King Charles III used his annual Christmas address to reflect on the potential harm that can be caused by tech
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss)
 
 ---
 
