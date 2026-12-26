@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-26T18:07:27+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "NASA",
+        "BBC",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "One Flipped Bit Sent Russian Missile into Finland",
+            "description": "<p>Article URL: <a href=\"https://100toolkit.com/blog/kh101-finland/\">https://100toolkit.com/blog/kh101-finland/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51061201\">https://news.ycombinator.com/item?id=51061201</a></p>\n<p>Points: 6</p>\n<p># Comments: 1</p>",
+            "url": "https://100toolkit.com/blog/kh101-finland/",
+            "published": "Sat, 26 Dec 2026 14:11:10 +0000",
+            "fetched": "2026-12-26T18:07:27+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Ask HN: Why are phone networks not compromised yet?",
+            "description": "<p>Excuse the naive question, but since everyone and their mum are apparently getting hacked these days, how are traditional phone networks still safe / how haven't we heard of any major incidents yet?</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51061126\">https://news.ycombinator.com/item?id=51061126</a></p>\n<p>Points: 6</p>\n<p># Comments: 7</p>",
+            "url": "https://news.ycombinator.com/item?id=51061126",
+            "published": "Sat, 26 Dec 2026 14:04:54 +0000",
+            "fetched": "2026-12-26T18:07:27+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "How lab-made lightning is creating cleaner fertiliser",
+            "description": "<p>Article URL: <a href=\"https://www.bbc.com/future/article/20261210-how-lab-made-lightning-is-creating-cleaner-fertiliser-without-fossil-fuels\">https://www.bbc.com/future/article/20261210-how-lab-made-lightning-is-creating-cleaner-fertiliser-without-fossil-fuels</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51060984\">https://news.ycombinator.com/item?id=51060984</a></p>\n<p>Points: 8</p>\n<p># Comments: 0</p>",
+            "url": "https://www.bbc.com/future/article/20261210-how-lab-made-lightning-is-creating-cleaner-fertiliser-without-fossil-fuels",
+            "published": "Sat, 26 Dec 2026 13:49:38 +0000",
+            "fetched": "2026-12-26T18:07:27+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Police investigating double murderer Simon Levy over new sexual assault reports",
+            "description": "Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August.",
+            "url": "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 26 Dec 2026 13:35:20 GMT",
+            "fetched": "2026-12-26T18:07:27+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+            "description": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+            "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 26 Dec 2026 13:05:14 GMT",
+            "fetched": "2026-12-26T18:07:27+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+            "description": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+            "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 26 Dec 2026 13:50:26 GMT",
+            "fetched": "2026-12-26T18:07:27+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism",
+            "description": "North Korea’s Kim Jong Un unveiled a new ski resort near the Chinese border.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss",
+            "published": "Sat, 26 Dec 2026 14:30:37 +0000",
+            "fetched": "2026-12-26T18:07:27+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "South African fitness influencer Sbahle Mpisane found stabbed to death",
+            "description": "South African fitness influencer Sbahle Mpisane, known as ‘FitnessBunnie’ on social media, was found stabbed to death.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-african-fitness-influencer-sbahle-mpisane-found-stabbed-to-death?traffic_source=rss",
+            "published": "Sat, 26 Dec 2026 13:42:22 +0000",
+            "fetched": "2026-12-26T18:07:27+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+            "description": "The number of people killed in Israeli attacks across Gaza since last year&#039;s &#039;ceasefire&#039; has exceeded 1,830.",
+            "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
+            "published": "Sat, 26 Dec 2026 13:13:59 +0000",
+            "fetched": "2026-12-26T18:07:27+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-26T18:07:27+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-26T18:07:27+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-26T18:07:27+03:30"
+        }
+    ]
+}

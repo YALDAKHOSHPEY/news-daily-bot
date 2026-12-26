@@ -1,138 +1,139 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-26 11:26:51
+**Last Update:** 2026-12-26 18:07:27
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, NASA, Hacker News, BBC
+**Sources:** Al Jazeera, NASA, BBC, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. You Are Not Google
+### 1. One Flipped Bit Sent Russian Missile into Finland
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://thiesen.dev/posts/you-are-not-google/">https://thiesen.dev/posts/you-are-not-google/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51057654">https://news.ycombinator.com/item?id=51057654</a></p>
-<p>Points: 49</p>
-<p># Comments: 20</p>
+<p>Article URL: <a href="https://100toolkit.com/blog/kh101-finland/">https://100toolkit.com/blog/kh101-finland/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51061201">https://news.ycombinator.com/item?id=51061201</a></p>
+<p>Points: 6</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://thiesen.dev/posts/you-are-not-google/](https://thiesen.dev/posts/you-are-not-google/)
+🔗 **Read more:** [https://100toolkit.com/blog/kh101-finland/](https://100toolkit.com/blog/kh101-finland/)
 
 ---
 
-### 2. FTLC is a _fast_ C and C++ compiler
+### 2. Ask HN: Why are phone networks not compromised yet?
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/rysana-os/ftlc">https://github.com/rysana-os/ftlc</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51056627">https://news.ycombinator.com/item?id=51056627</a></p>
-<p>Points: 37</p>
-<p># Comments: 21</p>
+<p>Excuse the naive question, but since everyone and their mum are apparently getting hacked these days, how are traditional phone networks still safe / how haven't we heard of any major incidents yet?</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51061126">https://news.ycombinator.com/item?id=51061126</a></p>
+<p>Points: 6</p>
+<p># Comments: 7</p>
 
-🔗 **Read more:** [https://github.com/rysana-os/ftlc](https://github.com/rysana-os/ftlc)
+🔗 **Read more:** [https://news.ycombinator.com/item?id=51061126](https://news.ycombinator.com/item?id=51061126)
 
 ---
 
-### 3. In-browser STM32 bare metal Arduino-like IDE
+### 3. How lab-made lightning is creating cleaner fertiliser
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/">https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51056331">https://news.ycombinator.com/item?id=51056331</a></p>
-<p>Points: 35</p>
-<p># Comments: 3</p>
+<p>Article URL: <a href="https://www.bbc.com/future/article/20261210-how-lab-made-lightning-is-creating-cleaner-fertiliser-without-fossil-fuels">https://www.bbc.com/future/article/20261210-how-lab-made-lightning-is-creating-cleaner-fertiliser-without-fossil-fuels</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51060984">https://news.ycombinator.com/item?id=51060984</a></p>
+<p>Points: 8</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/](https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/)
+🔗 **Read more:** [https://www.bbc.com/future/article/20261210-how-lab-made-lightning-is-creating-cleaner-fertiliser-without-fossil-fuels](https://www.bbc.com/future/article/20261210-how-lab-made-lightning-is-creating-cleaner-fertiliser-without-fossil-fuels)
 
 ---
 
-### 4. Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor
+### 4. Police investigating double murderer Simon Levy over new sexual assault reports
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-One person was killed and 13 others injured in a strike that damaged a residential building and an educational institution, officials say.
+Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 5. Russia resumes strikes across Ukraine after ceasefire ends
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Unlicensed betting sponsors to be banned from Premier League
+### 6. Finland accuses Russia of new airspace violation, days after shooting down suspected missile
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.
+Finland's defence minister said it took the "suspected territorial violation" seriously and an investigation has been launched.
 
-🔗 **Read more:** [https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 6. Bruce Willis' wife calls for US dementia registry
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. At least 14 people killed in retirement home fire in southern Brazil
+### 7. Kim Jong Un opens new ski resort aimed at boosting North Korea tourism
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-At least eight others were injured and brought to different hospitals in the state of Santa Catarina to recover.
+North Korea’s Kim Jong Un unveiled a new ski resort near the Chinese border.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss](https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss)
 
 ---
 
-### 8. Hezbollah supporters clash with security forces in Beirut after Christmas
+### 8. South African fitness influencer Sbahle Mpisane found stabbed to death
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Hezbollah supporters clashed with Lebanese security forces near government headquarters in Beirut.
+South African fitness influencer Sbahle Mpisane, known as ‘FitnessBunnie’ on social media, was found stabbed to death.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/26/south-african-fitness-influencer-sbahle-mpisane-found-stabbed-to-death?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/26/south-african-fitness-influencer-sbahle-mpisane-found-stabbed-to-death?traffic_source=rss)
 
 ---
 
-### 9. What the Middle East needs in 2027
+### 9. Israeli attacks on Gaza kill at least four Palestinians, wound girl
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The region needs states that protect their people, not governments that prioritise their own survival.
+The number of people killed in Israeli attacks across Gaza since last year&#039;s &#039;ceasefire&#039; has exceeded 1,830.
 
-🔗 **Read more:** [https://www.aljazeera.com/opinions/2026/12/26/what-the-middle-east-needs-in-2027?traffic_source=rss](https://www.aljazeera.com/opinions/2026/12/26/what-the-middle-east-needs-in-2027?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss](https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss)
 
 ---
 
