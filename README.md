@@ -1,16 +1,51 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-27 02:43:25
+**Last Update:** 2026-12-27 03:20:46
 
-**Total News:** 12
+**Total News:** 9
 
-**Sources:** NASA, Al Jazeera, BBC, Hacker News
+**Sources:** Al Jazeera, Hacker News, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Reflections on Gandhi (1949)
+### 1. The Art of the Holzhausen
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html">https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51068052">https://news.ycombinator.com/item?id=51068052</a></p>
+<p>Points: 3</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html](https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html)
+
+---
+
+### 2. Ask HN: Is your 3D printer worth the time and money for you?
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>How are you using your 3D printer?
+Do you design random stuff and print them or download open source designs and use them?
+Can I use any AI tools to design the prints?<p>I am thinking to get one for my 6 year old for next year.<p>so what do you think? are 3D printers still a novelty gadgets ?</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51067585">https://news.ycombinator.com/item?id=51067585</a></p>
+<p>Points: 9</p>
+<p># Comments: 12</p>
+
+🔗 **Read more:** [https://news.ycombinator.com/item?id=51067585](https://news.ycombinator.com/item?id=51067585)
+
+---
+
+### 3. Reflections on Gandhi (1949)
 
 **Source:** Hacker News
 
@@ -19,42 +54,10 @@
 **Description:**
 <p>Article URL: <a href="https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/">https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51067022">https://news.ycombinator.com/item?id=51067022</a></p>
-<p>Points: 13</p>
-<p># Comments: 2</p>
+<p>Points: 15</p>
+<p># Comments: 4</p>
 
 🔗 **Read more:** [https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/](https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/)
-
----
-
-### 2. Just 56 neurons drive buffer overflow detection in Qwen3-32B
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b">https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51066798">https://news.ycombinator.com/item?id=51066798</a></p>
-<p>Points: 79</p>
-<p># Comments: 14</p>
-
-🔗 **Read more:** [https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b](https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b)
-
----
-
-### 3. Embrace the suck
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://arslan.io/2026/12/25/embrace-the-suck/">https://arslan.io/2026/12/25/embrace-the-suck/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51066780">https://news.ycombinator.com/item?id=51066780</a></p>
-<p>Points: 51</p>
-<p># Comments: 40</p>
-
-🔗 **Read more:** [https://arslan.io/2026/12/25/embrace-the-suck/](https://arslan.io/2026/12/25/embrace-the-suck/)
 
 ---
 
@@ -97,81 +100,42 @@ It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot be
 
 ---
 
-### 7. Who are Manchester United’s top five January transfer window targets?
+### 7. Netanyahu rallies thousands against Israel’s new government in Tel Aviv
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Man Utd are being heavily linked with Jean-Philippe Matata and Ivan Toney, while Lewis Hall is a long-term target.
+According to police, five officers hurt and three &#039;rioters&#039; arrested after protesters clashed with security forces.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss](https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss)
 
 ---
 
-### 8. Halal butchery in France faces online Islamophobic attacks
+### 8. Man City beat Newcastle despite Donnarumma howler, while Brighton win again
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A halal butchery in Bordeaux, France, has been the target of online anti-Muslim attacks.
+Manchester City close on Arsenal with 2-1 win against Newcastle, while Brighton beat Fulham, but Liverpool held by Hull.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again?traffic_source=rss)
 
 ---
 
-### 9. Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon
+### 9. How Europe’s security organisation narrowly avoided a breakdown
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon
+An eleventh-hour diplomatic compromise in Vienna has pulled the OSCE back from the brink of institutional paralysis.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss)
-
----
-
-### 10. Tropical Cyclone 08P
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Severe Storms
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376)
-
----
-
-### 11. Prescribed Fire Rx Newton 0510, Newton, Texas
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375)
-
----
-
-### 12. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss](https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss)
 
 ---
 

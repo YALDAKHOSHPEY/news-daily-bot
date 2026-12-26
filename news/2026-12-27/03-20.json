@@ -1,0 +1,93 @@
+{
+    "update_time": "2026-12-27T03:20:46+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 9,
+    "sources_used": [
+        "Al Jazeera",
+        "Hacker News",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "The Art of the Holzhausen",
+            "description": "<p>Article URL: <a href=\"https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html\">https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51068052\">https://news.ycombinator.com/item?id=51068052</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
+            "url": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
+            "published": "Sat, 26 Dec 2026 23:19:56 +0000",
+            "fetched": "2026-12-27T03:20:46+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Ask HN: Is your 3D printer worth the time and money for you?",
+            "description": "<p>How are you using your 3D printer?\nDo you design random stuff and print them or download open source designs and use them?\nCan I use any AI tools to design the prints?<p>I am thinking to get one for my 6 year old for next year.<p>so what do you think? are 3D printers still a novelty gadgets ?</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51067585\">https://news.ycombinator.com/item?id=51067585</a></p>\n<p>Points: 9</p>\n<p># Comments: 12</p>",
+            "url": "https://news.ycombinator.com/item?id=51067585",
+            "published": "Sat, 26 Dec 2026 22:31:45 +0000",
+            "fetched": "2026-12-27T03:20:46+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Reflections on Gandhi (1949)",
+            "description": "<p>Article URL: <a href=\"https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/\">https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51067022\">https://news.ycombinator.com/item?id=51067022</a></p>\n<p>Points: 15</p>\n<p># Comments: 4</p>",
+            "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/",
+            "published": "Sat, 26 Dec 2026 21:38:21 +0000",
+            "fetched": "2026-12-27T03:20:46+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Police investigating double murderer Simon Levy over new sexual assault reports",
+            "description": "Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August.",
+            "url": "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 26 Dec 2026 13:35:20 GMT",
+            "fetched": "2026-12-27T03:20:46+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+            "description": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+            "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 26 Dec 2026 16:48:08 GMT",
+            "fetched": "2026-12-27T03:20:46+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+            "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+            "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 26 Dec 2026 21:38:10 GMT",
+            "fetched": "2026-12-27T03:20:46+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
+            "description": "According to police, five officers hurt and three &#039;rioters&#039; arrested after protesters clashed with security forces.",
+            "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
+            "published": "Sat, 26 Dec 2026 23:26:07 +0000",
+            "fetched": "2026-12-27T03:20:46+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Man City beat Newcastle despite Donnarumma howler, while Brighton win again",
+            "description": "Manchester City close on Arsenal with 2-1 win against Newcastle, while Brighton beat Fulham, but Liverpool held by Hull.",
+            "url": "https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again?traffic_source=rss",
+            "published": "Sat, 26 Dec 2026 23:25:44 +0000",
+            "fetched": "2026-12-27T03:20:46+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "How Europe’s security organisation narrowly avoided a breakdown",
+            "description": "An eleventh-hour diplomatic compromise in Vienna has pulled the OSCE back from the brink of institutional paralysis.",
+            "url": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss",
+            "published": "Sat, 26 Dec 2026 23:05:52 +0000",
+            "fetched": "2026-12-27T03:20:46+03:30"
+        }
+    ]
+}
