@@ -1,16 +1,32 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-26 04:56:46
+**Last Update:** 2026-12-26 05:24:37
 
 **Total News:** 12
 
-**Sources:** Hacker News, BBC, NASA, Al Jazeera
+**Sources:** BBC, Hacker News, Al Jazeera, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. Bash is the only tool a coding agent needs
+### 1. Dolphin Progress Release 2612
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/">https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51055724">https://news.ycombinator.com/item?id=51055724</a></p>
+<p>Points: 10</p>
+<p># Comments: 1</p>
+
+🔗 **Read more:** [https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/](https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/)
+
+---
+
+### 2. Bash is the only tool a coding agent needs
 
 **Source:** Hacker News
 
@@ -19,42 +35,26 @@
 **Description:**
 <p>Article URL: <a href="https://ytimesy.com/blog/bash-only">https://ytimesy.com/blog/bash-only</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51055600">https://news.ycombinator.com/item?id=51055600</a></p>
-<p>Points: 9</p>
-<p># Comments: 5</p>
+<p>Points: 40</p>
+<p># Comments: 28</p>
 
 🔗 **Read more:** [https://ytimesy.com/blog/bash-only](https://ytimesy.com/blog/bash-only)
 
 ---
 
-### 2. Evil Attractor States in LLMs
+### 3. Hardening Neural Networks for Space
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms">https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51054983">https://news.ycombinator.com/item?id=51054983</a></p>
-<p>Points: 22</p>
-<p># Comments: 3</p>
+<p>Article URL: <a href="https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/">https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51055548">https://news.ycombinator.com/item?id=51055548</a></p>
+<p>Points: 7</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms](https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms)
-
----
-
-### 3. 150 Years of the Telephone
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://spectrum.ieee.org/ieee-150-years-telephone">https://spectrum.ieee.org/ieee-150-years-telephone</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51054657">https://news.ycombinator.com/item?id=51054657</a></p>
-<p>Points: 43</p>
-<p># Comments: 11</p>
-
-🔗 **Read more:** [https://spectrum.ieee.org/ieee-150-years-telephone](https://spectrum.ieee.org/ieee-150-years-telephone)
+🔗 **Read more:** [https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/](https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/)
 
 ---
 
@@ -97,7 +97,33 @@ King Charles III has delivered his annual Christmas Day message to the UK and Co
 
 ---
 
-### 7. Iranians mark Christmas amid war and economic hardship
+### 7. Russian missile attack hits Kyiv after Christmas truce ends, says mayor
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Ballistic missile attack hits infrastructure facility, Mayor Vitali Klitschko says after 48-hour ceasefire expires.
+
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss](https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss)
+
+---
+
+### 8. Israeli military officer tells class to shoot four-year-old children
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+An Israeli military reserve officer was filmed telling a class they must be prepared to shoot children as young as four.
+
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss)
+
+---
+
+### 9. Iranians mark Christmas amid war and economic hardship
 
 **Source:** Al Jazeera
 
@@ -107,32 +133,6 @@ King Charles III has delivered his annual Christmas Day message to the UK and Co
 Iranians mark the Christmas season in Tehran, expressing hopes for peace and a better year ahead.
 
 🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss)
-
----
-
-### 8. Iraqi Christians mark Christmas in Qaraqosh a decade after ISIL
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-Christians gathered in Qaraqosh, Iraq, for Christmas Eve Mass and the lighting of the Christmas Flame.
-
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss)
-
----
-
-### 9. King Charles warns of technology’s potential for harm in Christmas message
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-Britain’s King Charles III used his annual Christmas address to reflect on the potential harm that can be caused by tech
-
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss)
 
 ---
 
