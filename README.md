@@ -1,61 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-26 23:01:04
+**Last Update:** 2026-12-27 02:43:25
 
 **Total News:** 12
 
-**Sources:** NASA, BBC, Al Jazeera, Hacker News
+**Sources:** NASA, Al Jazeera, BBC, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. Proxmox VE flaw lets container console users run commands as root on the host
+### 1. Reflections on Gandhi (1949)
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root">https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51063954">https://news.ycombinator.com/item?id=51063954</a></p>
-<p>Points: 50</p>
-<p># Comments: 5</p>
+<p>Article URL: <a href="https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/">https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51067022">https://news.ycombinator.com/item?id=51067022</a></p>
+<p>Points: 13</p>
+<p># Comments: 2</p>
 
-🔗 **Read more:** [https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root](https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root)
+🔗 **Read more:** [https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/](https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/)
 
 ---
 
-### 2. Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27
+### 2. Just 56 neurons drive buffer overflow detection in Qwen3-32B
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://surgehq.ai/blog/amazon-ergo-coding-benchmarks">https://surgehq.ai/blog/amazon-ergo-coding-benchmarks</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51063915">https://news.ycombinator.com/item?id=51063915</a></p>
-<p>Points: 36</p>
-<p># Comments: 7</p>
+<p>Article URL: <a href="https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b">https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51066798">https://news.ycombinator.com/item?id=51066798</a></p>
+<p>Points: 79</p>
+<p># Comments: 14</p>
 
-🔗 **Read more:** [https://surgehq.ai/blog/amazon-ergo-coding-benchmarks](https://surgehq.ai/blog/amazon-ergo-coding-benchmarks)
+🔗 **Read more:** [https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b](https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b)
 
 ---
 
-### 3. Ask HN: How are you hoping build a business in the AI era?
+### 3. Embrace the suck
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses...<p>What is the solution for the solo hacker out there?</p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51063812">https://news.ycombinator.com/item?id=51063812</a></p>
-<p>Points: 30</p>
-<p># Comments: 24</p>
+<p>Article URL: <a href="https://arslan.io/2026/12/25/embrace-the-suck/">https://arslan.io/2026/12/25/embrace-the-suck/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51066780">https://news.ycombinator.com/item?id=51066780</a></p>
+<p>Points: 51</p>
+<p># Comments: 40</p>
 
-🔗 **Read more:** [https://news.ycombinator.com/item?id=51063812](https://news.ycombinator.com/item?id=51063812)
+🔗 **Read more:** [https://arslan.io/2026/12/25/embrace-the-suck/](https://arslan.io/2026/12/25/embrace-the-suck/)
 
 ---
 
@@ -85,55 +84,55 @@ Finland's defence minister said it took the "suspected territorial violation" se
 
 ---
 
-### 6. Harry Potter streamed by 2.7m on day one as UK Christmas viewing falls on TV channels
+### 6. Hezbollah's top military commander targeted in air strike, Israel says
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels.
+It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Can the US block China’s access to AI chips?
+### 7. Who are Manchester United’s top five January transfer window targets?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Trump says he will sign a bill tightening export controls.
+Man Utd are being heavily linked with Jean-Philippe Matata and Ivan Toney, while Lewis Hall is a long-term target.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss](https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets?traffic_source=rss)
 
 ---
 
-### 8. Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant
+### 8. Halal butchery in France faces online Islamophobic attacks
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Zelenskyy warns that Moscow is stockpiling missiles for a new &#039;massive&#039; strike before the end of the year.
+A halal butchery in Bordeaux, France, has been the target of online anti-Muslim attacks.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss](https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss)
 
 ---
 
-### 9. Missile debris kills two women in Riyadh as Yemen fighting intensifies
+### 9. Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis.
+Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss](https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss)
 
 ---
 
