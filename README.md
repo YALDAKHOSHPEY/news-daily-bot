@@ -1,10 +1,10 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-26 11:04:20
+**Last Update:** 2026-12-26 11:26:51
 
 **Total News:** 12
 
-**Sources:** BBC, Al Jazeera, Hacker News, NASA
+**Sources:** Al Jazeera, NASA, Hacker News, BBC
 
 ---
 
@@ -19,8 +19,8 @@
 **Description:**
 <p>Article URL: <a href="https://thiesen.dev/posts/you-are-not-google/">https://thiesen.dev/posts/you-are-not-google/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51057654">https://news.ycombinator.com/item?id=51057654</a></p>
-<p>Points: 32</p>
-<p># Comments: 5</p>
+<p>Points: 49</p>
+<p># Comments: 20</p>
 
 🔗 **Read more:** [https://thiesen.dev/posts/you-are-not-google/](https://thiesen.dev/posts/you-are-not-google/)
 
@@ -35,8 +35,8 @@
 **Description:**
 <p>Article URL: <a href="https://github.com/rysana-os/ftlc">https://github.com/rysana-os/ftlc</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51056627">https://news.ycombinator.com/item?id=51056627</a></p>
-<p>Points: 32</p>
-<p># Comments: 20</p>
+<p>Points: 37</p>
+<p># Comments: 21</p>
 
 🔗 **Read more:** [https://github.com/rysana-os/ftlc](https://github.com/rysana-os/ftlc)
 
@@ -51,8 +51,8 @@
 **Description:**
 <p>Article URL: <a href="https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/">https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51056331">https://news.ycombinator.com/item?id=51056331</a></p>
-<p>Points: 33</p>
-<p># Comments: 2</p>
+<p>Points: 35</p>
+<p># Comments: 3</p>
 
 🔗 **Read more:** [https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/](https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/)
 
@@ -97,7 +97,33 @@ Emma Heming Willis says it would increase research into the condition that has t
 
 ---
 
-### 7. What the Middle East needs in 2027
+### 7. At least 14 people killed in retirement home fire in southern Brazil
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+At least eight others were injured and brought to different hospitals in the state of Santa Catarina to recover.
+
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss](https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss)
+
+---
+
+### 8. Hezbollah supporters clash with security forces in Beirut after Christmas
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Hezbollah supporters clashed with Lebanese security forces near government headquarters in Beirut.
+
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas?traffic_source=rss)
+
+---
+
+### 9. What the Middle East needs in 2027
 
 **Source:** Al Jazeera
 
@@ -107,32 +133,6 @@ Emma Heming Willis says it would increase research into the condition that has t
 The region needs states that protect their people, not governments that prioritise their own survival.
 
 🔗 **Read more:** [https://www.aljazeera.com/opinions/2026/12/26/what-the-middle-east-needs-in-2027?traffic_source=rss](https://www.aljazeera.com/opinions/2026/12/26/what-the-middle-east-needs-in-2027?traffic_source=rss)
-
----
-
-### 8. Wembanyama inspires Spurs win as LeBron and son Bronny make NBA history
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-Wembanyama scores 41 of San Antonio&#039;s 93 points as the Jameses become first father and son to face off in NBA.
-
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/26/lebron-james-bronny-father-son-lakers-76ers-wembanyama-spurs-nba?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/26/lebron-james-bronny-father-son-lakers-76ers-wembanyama-spurs-nba?traffic_source=rss)
-
----
-
-### 9. Humiliation is a pillar of Zionism
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-The rewards for degrading Palestinians help sustain Israel’s colonial system and entrench its racial hierarchies.
-
-🔗 **Read more:** [https://www.aljazeera.com/opinions/2026/12/26/humiliation-is-a-pillar-of-zionism?traffic_source=rss](https://www.aljazeera.com/opinions/2026/12/26/humiliation-is-a-pillar-of-zionism?traffic_source=rss)
 
 ---
 
