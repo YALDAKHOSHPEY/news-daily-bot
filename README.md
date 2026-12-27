@@ -1,63 +1,61 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-27 03:20:46
+**Last Update:** 2026-12-27 06:52:27
 
-**Total News:** 9
+**Total News:** 12
 
-**Sources:** Al Jazeera, Hacker News, BBC
+**Sources:** BBC, Al Jazeera, Hacker News, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. The Art of the Holzhausen
+### 1. Ask HN: How Would AI Smell?
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html">https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51068052">https://news.ycombinator.com/item?id=51068052</a></p>
-<p>Points: 3</p>
-<p># Comments: 0</p>
-
-🔗 **Read more:** [https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html](https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html)
-
----
-
-### 2. Ask HN: Is your 3D printer worth the time and money for you?
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>How are you using your 3D printer?
-Do you design random stuff and print them or download open source designs and use them?
-Can I use any AI tools to design the prints?<p>I am thinking to get one for my 6 year old for next year.<p>so what do you think? are 3D printers still a novelty gadgets ?</p>
+<p>If we're trying to achieve omnimodal ASI, how would it know what smells are in a room?<p>Would a future model have an "e-nose" device? Are there any people who are working on this type of technology?</p>
 <hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51067585">https://news.ycombinator.com/item?id=51067585</a></p>
-<p>Points: 9</p>
-<p># Comments: 12</p>
-
-🔗 **Read more:** [https://news.ycombinator.com/item?id=51067585](https://news.ycombinator.com/item?id=51067585)
-
----
-
-### 3. Reflections on Gandhi (1949)
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/">https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51067022">https://news.ycombinator.com/item?id=51067022</a></p>
-<p>Points: 15</p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51069669">https://news.ycombinator.com/item?id=51069669</a></p>
+<p>Points: 5</p>
 <p># Comments: 4</p>
 
-🔗 **Read more:** [https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/](https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/)
+🔗 **Read more:** [https://news.ycombinator.com/item?id=51069669](https://news.ycombinator.com/item?id=51069669)
+
+---
+
+### 2. Show HN: An ESP32 Car Gauge
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://github.com/zhengnanli/round-gauge">https://github.com/zhengnanli/round-gauge</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51069573">https://news.ycombinator.com/item?id=51069573</a></p>
+<p>Points: 4</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://github.com/zhengnanli/round-gauge](https://github.com/zhengnanli/round-gauge)
+
+---
+
+### 3. Is by humans, for humans and about humans – statement of purpose
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://sic.pm/about/purpose/">https://sic.pm/about/purpose/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51069310">https://news.ycombinator.com/item?id=51069310</a></p>
+<p>Points: 18</p>
+<p># Comments: 1</p>
+
+🔗 **Read more:** [https://sic.pm/about/purpose/](https://sic.pm/about/purpose/)
 
 ---
 
@@ -74,20 +72,7 @@ Levy, who killed two women and raped a third while on bail for other offences, w
 
 ---
 
-### 5. Finland accuses Russia of new airspace violation, days after shooting down suspected missile
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Finland's defence minister said it took the "suspected territorial violation" seriously and an investigation has been launched.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 6. Hezbollah's top military commander targeted in air strike, Israel says
+### 5. Hezbollah's top military commander targeted in air strike, Israel says
 
 **Source:** BBC
 
@@ -100,42 +85,94 @@ It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot be
 
 ---
 
-### 7. Netanyahu rallies thousands against Israel’s new government in Tel Aviv
+### 6. Scores injured as Pro-Netanyahu protesters clash with Israeli police
 
-**Source:** Al Jazeera
+**Source:** BBC
 
 **Category:** world
 
 **Description:**
-According to police, five officers hurt and three &#039;rioters&#039; arrested after protesters clashed with security forces.
+Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss](https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 8. Man City beat Newcastle despite Donnarumma howler, while Brighton win again
+### 7. Could Sudan’s eastern front trigger a wider regional conflict?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Manchester City close on Arsenal with 2-1 win against Newcastle, while Brighton beat Fulham, but Liverpool held by Hull.
+Border clashes raise fears that Sudan’s war could draw Ethiopia and other regional powers into a wider confrontation.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss](https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss)
 
 ---
 
-### 9. How Europe’s security organisation narrowly avoided a breakdown
+### 8. Beirut airport to suspend flights as Hezbollah stages longest sit-in yet
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-An eleventh-hour diplomatic compromise in Vienna has pulled the OSCE back from the brink of institutional paralysis.
+Lebanon’s national carrier cancels 36 flights as Hezbollah supporters block access to Beirut airport.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss](https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss](https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss)
+
+---
+
+### 9. Clashes erupt at anti-government protests in Israel
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Thousands joined anti-government protests in Tel Aviv on Saturday.
+
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss)
+
+---
+
+### 10. Tropical Cyclone 08P
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Severe Storms
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376)
+
+---
+
+### 11. Prescribed Fire Rx Newton 0510, Newton, Texas
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375)
+
+---
+
+### 12. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297)
 
 ---
 
