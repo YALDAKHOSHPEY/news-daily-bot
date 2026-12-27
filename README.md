@@ -1,78 +1,64 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-27 14:18:44
+**Last Update:** 2026-12-27 17:15:32
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, NASA, Hacker News, BBC
+**Sources:** Hacker News, NASA, BBC, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Asahi Linux Progress Linux 7.4
+### 1. Managers, here's why you should still hire human engineers
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://asahilinux.org/2026/12/progress-report-7-4/">https://asahilinux.org/2026/12/progress-report-7-4/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51072336">https://news.ycombinator.com/item?id=51072336</a></p>
-<p>Points: 6</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/">https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51073219">https://news.ycombinator.com/item?id=51073219</a></p>
+<p>Points: 17</p>
+<p># Comments: 6</p>
 
-🔗 **Read more:** [https://asahilinux.org/2026/12/progress-report-7-4/](https://asahilinux.org/2026/12/progress-report-7-4/)
+🔗 **Read more:** [https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/](https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/)
 
 ---
 
-### 2. Show HN: OpenSurgery – practice surgery in your browser
+### 2. New Collision Attacks on SHA-512 (37- and 38-step practical collisions)
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Hi everyone<p>I work as a surgical resident in the NHS in the UK. I've been working on OpenSurgery over the last several months alongside my brother who is a robotics and RL engineer.<p>OpenSurgery allows anyone to practice a real operation right in their browser. No downloads required and it's absolutely free to use. We have started with a laparoscopic cholecystectomy (gallbladder removal), which is one of the most commonly performed procedure around the world. We are going to be rolling out more surgical procedures over the coming months, and a few different hardware projects too.<p>We're hoping to make surgical training more accessible through the platform so that medical students and junior residents can sharpen their skills and learn pertinent anatomy early on.<p>I would love for you to try it out and give us your feedback: opensurgery.com/try<p>There is a lot more work to be done and I hope your suggestions will help us improve.<p>Thank you!</p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51072218">https://news.ycombinator.com/item?id=51072218</a></p>
-<p>Points: 9</p>
-<p># Comments: 1</p>
+<p>Article URL: <a href="https://eprint.iacr.org/2026/3595">https://eprint.iacr.org/2026/3595</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51072633">https://news.ycombinator.com/item?id=51072633</a></p>
+<p>Points: 144</p>
+<p># Comments: 38</p>
 
-🔗 **Read more:** [https://www.opensurgery.com](https://www.opensurgery.com)
+🔗 **Read more:** [https://eprint.iacr.org/2026/3595](https://eprint.iacr.org/2026/3595)
 
 ---
 
-### 3. Japan's word of the year is 'gyurareru', a term for losing your job to AI
+### 3. He was one of the World's most wanted men. So he bought a west African country
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.nippon.com/en/articles/-/58275">https://www.nippon.com/en/articles/-/58275</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51072023">https://news.ycombinator.com/item?id=51072023</a></p>
-<p>Points: 75</p>
-<p># Comments: 29</p>
+<p>Article URL: <a href="https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone">https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51072509">https://news.ycombinator.com/item?id=51072509</a></p>
+<p>Points: 19</p>
+<p># Comments: 2</p>
 
-🔗 **Read more:** [https://www.nippon.com/en/articles/-/58275](https://www.nippon.com/en/articles/-/58275)
-
----
-
-### 4. England faces more water restrictions this summer unless heavy rain falls
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone](https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone)
 
 ---
 
-### 5. Hezbollah's top military commander killed in Israeli air strike
+### 4. Funeral taking place for Hezbollah commander killed in Israeli strike
 
 **Source:** BBC
 
@@ -85,55 +71,68 @@ It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot be
 
 ---
 
-### 6. Scores injured as pro-Netanyahu protesters clash with Israeli police
+### 5. England faces more water restrictions this summer unless heavy rain falls
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.
+Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Cuba approves homegrown Alzheimer’s drug
+### 6. Rail passengers urged not to travel as 'extremely busy' services expected
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+Services are expected to be "exceptionally busy", rail authorities have said.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 7. Israeli forces bombard several areas of southern Syria
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-NeuralCIM is approved as health system struggles under US fuel blockade.
+Israeli shelling puts a pumping station that supplies 15,000 people with water out of service.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug?traffic_source=rss](https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss](https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss)
 
 ---
 
-### 8. Yemen gov’t forces launch air raids on Houthi targets in several provinces
+### 8. Iraq’s PM walks a ‘tightrope’ in escalating Kataib Hezbollah standoff
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Yemeni forces, backed by the Saudi coalition, claim a series of attacks on Houthi targets.
+Arrests and Kataib Hezbollah threats leave Iraq&#039;s PM walking a tightrope between disarmament and conflict.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss](https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff?traffic_source=rss](https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff?traffic_source=rss)
 
 ---
 
-### 9. Israel kills Hezbollah commander, Lebanon protests suspended: What we know
+### 9. Hezbollah commander’s killing thrusts Lebanon into new round of uncertainty
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The killing of Bilal Abu Issa comes amid the group&#039;s widespread protests against the Lebanese government.
+Protests and Israeli attacks have left Lebanon in a place of uncertainty about what happens next.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss](https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss](https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss)
 
 ---
 

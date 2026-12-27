@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-27T17:15:32+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Hacker News",
+        "NASA",
+        "BBC",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Managers, here's why you should still hire human engineers",
+            "description": "<p>Article URL: <a href=\"https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/\">https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51073219\">https://news.ycombinator.com/item?id=51073219</a></p>\n<p>Points: 17</p>\n<p># Comments: 6</p>",
+            "url": "https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/",
+            "published": "Sun, 27 Dec 2026 12:42:29 +0000",
+            "fetched": "2026-12-27T17:15:32+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+            "description": "<p>Article URL: <a href=\"https://eprint.iacr.org/2026/3595\">https://eprint.iacr.org/2026/3595</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51072633\">https://news.ycombinator.com/item?id=51072633</a></p>\n<p>Points: 144</p>\n<p># Comments: 38</p>",
+            "url": "https://eprint.iacr.org/2026/3595",
+            "published": "Sun, 27 Dec 2026 11:10:56 +0000",
+            "fetched": "2026-12-27T17:15:32+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "He was one of the World's most wanted men. So he bought a west African country",
+            "description": "<p>Article URL: <a href=\"https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone\">https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51072509\">https://news.ycombinator.com/item?id=51072509</a></p>\n<p>Points: 19</p>\n<p># Comments: 2</p>",
+            "url": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone",
+            "published": "Sun, 27 Dec 2026 10:48:46 +0000",
+            "fetched": "2026-12-27T17:15:32+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+            "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+            "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 27 Dec 2026 12:53:59 GMT",
+            "fetched": "2026-12-27T17:15:32+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "England faces more water restrictions this summer unless heavy rain falls",
+            "description": "Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.",
+            "url": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 27 Dec 2026 05:08:33 GMT",
+            "fetched": "2026-12-27T17:15:32+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Rail passengers urged not to travel as 'extremely busy' services expected",
+            "description": "Services are expected to be \"exceptionally busy\", rail authorities have said.",
+            "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 27 Dec 2026 11:17:00 GMT",
+            "fetched": "2026-12-27T17:15:32+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Israeli forces bombard several areas of southern Syria",
+            "description": "Israeli shelling puts a pumping station that supplies 15,000 people with water out of service.",
+            "url": "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss",
+            "published": "Sun, 27 Dec 2026 13:09:16 +0000",
+            "fetched": "2026-12-27T17:15:32+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Iraq’s PM walks a ‘tightrope’ in escalating Kataib Hezbollah standoff",
+            "description": "Arrests and Kataib Hezbollah threats leave Iraq&#039;s PM walking a tightrope between disarmament and conflict.",
+            "url": "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff?traffic_source=rss",
+            "published": "Sun, 27 Dec 2026 13:07:15 +0000",
+            "fetched": "2026-12-27T17:15:32+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Hezbollah commander’s killing thrusts Lebanon into new round of uncertainty",
+            "description": "Protests and Israeli attacks have left Lebanon in a place of uncertainty about what happens next.",
+            "url": "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss",
+            "published": "Sun, 27 Dec 2026 13:03:18 +0000",
+            "fetched": "2026-12-27T17:15:32+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-27T17:15:32+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-27T17:15:32+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-27T17:15:32+03:30"
+        }
+    ]
+}
