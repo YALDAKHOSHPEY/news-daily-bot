@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-27 17:15:32
+**Last Update:** 2026-12-27 20:40:50
 
-**Total News:** 12
+**Total News:** 9
 
-**Sources:** Hacker News, NASA, BBC, Al Jazeera
+**Sources:** Hacker News, Al Jazeera, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Managers, here's why you should still hire human engineers
+### 1. Model_Citizens: 40th Chaos Communication Congress
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/">https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51073219">https://news.ycombinator.com/item?id=51073219</a></p>
-<p>Points: 17</p>
-<p># Comments: 6</p>
+<p>Article URL: <a href="https://events.ccc.de/congress/2026/infos/startpage.html">https://events.ccc.de/congress/2026/infos/startpage.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51074580">https://news.ycombinator.com/item?id=51074580</a></p>
+<p>Points: 49</p>
+<p># Comments: 4</p>
 
-🔗 **Read more:** [https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/](https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/)
+🔗 **Read more:** [https://events.ccc.de/congress/2026/infos/startpage.html](https://events.ccc.de/congress/2026/infos/startpage.html)
 
 ---
 
-### 2. New Collision Attacks on SHA-512 (37- and 38-step practical collisions)
+### 2. Pulling Up the Ladder, Locking Down the Future
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://eprint.iacr.org/2026/3595">https://eprint.iacr.org/2026/3595</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51072633">https://news.ycombinator.com/item?id=51072633</a></p>
-<p>Points: 144</p>
-<p># Comments: 38</p>
-
-🔗 **Read more:** [https://eprint.iacr.org/2026/3595](https://eprint.iacr.org/2026/3595)
-
----
-
-### 3. He was one of the World's most wanted men. So he bought a west African country
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone">https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51072509">https://news.ycombinator.com/item?id=51072509</a></p>
-<p>Points: 19</p>
+<p>Article URL: <a href="https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/">https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51074546">https://news.ycombinator.com/item?id=51074546</a></p>
+<p>Points: 13</p>
 <p># Comments: 2</p>
 
-🔗 **Read more:** [https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone](https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone)
+🔗 **Read more:** [https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/)
+
+---
+
+### 3. Dedicated Cryptanalysis Safeguards for Gemini
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/">https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51074534">https://news.ycombinator.com/item?id=51074534</a></p>
+<p>Points: 91</p>
+<p># Comments: 105</p>
+
+🔗 **Read more:** [https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)
 
 ---
 
@@ -71,107 +71,68 @@ It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot be
 
 ---
 
-### 5. England faces more water restrictions this summer unless heavy rain falls
+### 5. Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 6. Rail passengers urged not to travel as 'extremely busy' services expected
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Services are expected to be "exceptionally busy", rail authorities have said.
+Rail authorities have warned of "severe disruption" on popular routes in northern England and into Scotland.
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Israeli forces bombard several areas of southern Syria
+### 6. Record Himalayan snow and rain raises threat of avalanches and landslides
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 7. Anti-drone netting installed on Kharkiv’s outdoor ice rink
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Israeli shelling puts a pumping station that supplies 15,000 people with water out of service.
+An anti-drone netting aimed at protecting skaters from Russian drone attacks has been installed in Kharkiv.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss](https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/27/anti-drone-netting-installed-on-kharkivs-outdoor-ice-rink?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/27/anti-drone-netting-installed-on-kharkivs-outdoor-ice-rink?traffic_source=rss)
 
 ---
 
-### 8. Iraq’s PM walks a ‘tightrope’ in escalating Kataib Hezbollah standoff
+### 8. Gaza’s displaced children share their wishes for 2027
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Arrests and Kataib Hezbollah threats leave Iraq&#039;s PM walking a tightrope between disarmament and conflict.
+Displaced Palestinian children in Gaza have written their wishes for 2027, hoping for an end to Israel’s genocidal war.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff?traffic_source=rss](https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss)
 
 ---
 
-### 9. Hezbollah commander’s killing thrusts Lebanon into new round of uncertainty
+### 9. Russian attacks kill at least 12 across Ukraine
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Protests and Israeli attacks have left Lebanon in a place of uncertainty about what happens next.
+Russia continues drone and aerial bomb attacks as Ukraine says it has struck a Russian missile components factory.
 
-🔗 **Read more:** [https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss](https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss)
-
----
-
-### 10. Tropical Cyclone 08P
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Severe Storms
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376)
-
----
-
-### 11. Prescribed Fire Rx Newton 0510, Newton, Texas
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375)
-
----
-
-### 12. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss](https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss)
 
 ---
 
