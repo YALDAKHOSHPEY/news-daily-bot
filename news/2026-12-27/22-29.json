@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-27T22:29:09+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "NASA",
+        "BBC",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Tell HN: Dot refuses to run sudo, lies about reason",
+            "description": "<p>Has anyone else run into this issue?<p>Dot suddenly(?) refuses to run sudo on a machine with chatgpt desktop (codex) and Dot on it, but will run sudo on other machines.<p>It first claims this is just a technical limitation with systemd nonewprivileges, but then when I show Dot how to get around this limit, it says it wont circumvent it.<p>Mighty annoying to be served Claude when I'm trying to use OpenAI models.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51076681\">https://news.ycombinator.com/item?id=51076681</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
+            "url": "https://news.ycombinator.com/item?id=51076681",
+            "published": "Sun, 27 Dec 2026 18:26:01 +0000",
+            "fetched": "2026-12-27T22:29:09+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Windows 3.1 source code leaked",
+            "description": "<p>Article URL: <a href=\"https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/\">https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51075782\">https://news.ycombinator.com/item?id=51075782</a></p>\n<p>Points: 20</p>\n<p># Comments: 1</p>",
+            "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
+            "published": "Sun, 27 Dec 2026 16:58:30 +0000",
+            "fetched": "2026-12-27T22:29:09+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+            "description": "<p>Article URL: <a href=\"http://chunkofcoal.com/posts/gpu-json/\">http://chunkofcoal.com/posts/gpu-json/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51075712\">https://news.ycombinator.com/item?id=51075712</a></p>\n<p>Points: 117</p>\n<p># Comments: 25</p>",
+            "url": "http://chunkofcoal.com/posts/gpu-json/",
+            "published": "Sun, 27 Dec 2026 16:51:00 +0000",
+            "fetched": "2026-12-27T22:29:09+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+            "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+            "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 27 Dec 2026 17:51:10 GMT",
+            "fetched": "2026-12-27T22:29:09+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+            "description": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+            "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 27 Dec 2026 14:00:47 GMT",
+            "fetched": "2026-12-27T22:29:09+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Two police motorcyclists seriously injured in M40 crash",
+            "description": "Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.",
+            "url": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 27 Dec 2026 18:02:59 GMT",
+            "fetched": "2026-12-27T22:29:09+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
+            "description": "Ethiopia’s Minister Advisor for East African Affairs, denies RSF forces launched attacks from Ethiopian territory.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
+            "published": "Sun, 27 Dec 2026 18:04:36 +0000",
+            "fetched": "2026-12-27T22:29:09+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Ebola cases soar to 14,000 in DR Congo",
+            "description": "A sharp surge from the previous day&#039;s numbers and the latest in the country&#039;s fastest-growing Ebola outbreak.",
+            "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
+            "published": "Sun, 27 Dec 2026 18:01:45 +0000",
+            "fetched": "2026-12-27T22:29:09+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Helicopter crash in Nepal kills all four on board",
+            "description": "The aircraft was carrying workers and construction supplies to a hydroelectric power project.",
+            "url": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss",
+            "published": "Sun, 27 Dec 2026 17:59:10 +0000",
+            "fetched": "2026-12-27T22:29:09+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-27T22:29:09+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-27T22:29:09+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-27T22:29:09+03:30"
+        }
+    ]
+}

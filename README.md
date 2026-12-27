@@ -1,64 +1,65 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-27 20:40:50
+**Last Update:** 2026-12-27 22:29:09
 
-**Total News:** 9
+**Total News:** 12
 
-**Sources:** Hacker News, Al Jazeera, BBC
+**Sources:** Al Jazeera, NASA, BBC, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. Model_Citizens: 40th Chaos Communication Congress
+### 1. Tell HN: Dot refuses to run sudo, lies about reason
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://events.ccc.de/congress/2026/infos/startpage.html">https://events.ccc.de/congress/2026/infos/startpage.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51074580">https://news.ycombinator.com/item?id=51074580</a></p>
-<p>Points: 49</p>
-<p># Comments: 4</p>
+<p>Has anyone else run into this issue?<p>Dot suddenly(?) refuses to run sudo on a machine with chatgpt desktop (codex) and Dot on it, but will run sudo on other machines.<p>It first claims this is just a technical limitation with systemd nonewprivileges, but then when I show Dot how to get around this limit, it says it wont circumvent it.<p>Mighty annoying to be served Claude when I'm trying to use OpenAI models.</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51076681">https://news.ycombinator.com/item?id=51076681</a></p>
+<p>Points: 3</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://events.ccc.de/congress/2026/infos/startpage.html](https://events.ccc.de/congress/2026/infos/startpage.html)
+🔗 **Read more:** [https://news.ycombinator.com/item?id=51076681](https://news.ycombinator.com/item?id=51076681)
 
 ---
 
-### 2. Pulling Up the Ladder, Locking Down the Future
+### 2. Windows 3.1 source code leaked
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/">https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51074546">https://news.ycombinator.com/item?id=51074546</a></p>
-<p>Points: 13</p>
-<p># Comments: 2</p>
+<p>Article URL: <a href="https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/">https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51075782">https://news.ycombinator.com/item?id=51075782</a></p>
+<p>Points: 20</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/)
+🔗 **Read more:** [https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/](https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/)
 
 ---
 
-### 3. Dedicated Cryptanalysis Safeguards for Gemini
+### 3. JSON Huang: an algorithm for parsing JSON on GPUs
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/">https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51074534">https://news.ycombinator.com/item?id=51074534</a></p>
-<p>Points: 91</p>
-<p># Comments: 105</p>
+<p>Article URL: <a href="http://chunkofcoal.com/posts/gpu-json/">http://chunkofcoal.com/posts/gpu-json/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51075712">https://news.ycombinator.com/item?id=51075712</a></p>
+<p>Points: 117</p>
+<p># Comments: 25</p>
 
-🔗 **Read more:** [https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)
+🔗 **Read more:** [http://chunkofcoal.com/posts/gpu-json/](http://chunkofcoal.com/posts/gpu-json/)
 
 ---
 
-### 4. Funeral taking place for Hezbollah commander killed in Israeli strike
+### 4. Funeral held for Hezbollah commander killed in Israeli strike
 
 **Source:** BBC
 
@@ -84,55 +85,94 @@ Rail authorities have warned of "severe disruption" on popular routes in norther
 
 ---
 
-### 6. Record Himalayan snow and rain raises threat of avalanches and landslides
+### 6. Two police motorcyclists seriously injured in M40 crash
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.
+Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Anti-drone netting installed on Kharkiv’s outdoor ice rink
+### 7. Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-An anti-drone netting aimed at protecting skaters from Russian drone attacks has been installed in Kharkiv.
+Ethiopia’s Minister Advisor for East African Affairs, denies RSF forces launched attacks from Ethiopian territory.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/27/anti-drone-netting-installed-on-kharkivs-outdoor-ice-rink?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/27/anti-drone-netting-installed-on-kharkivs-outdoor-ice-rink?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss)
 
 ---
 
-### 8. Gaza’s displaced children share their wishes for 2027
+### 8. Ebola cases soar to 14,000 in DR Congo
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Displaced Palestinian children in Gaza have written their wishes for 2027, hoping for an end to Israel’s genocidal war.
+A sharp surge from the previous day&#039;s numbers and the latest in the country&#039;s fastest-growing Ebola outbreak.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss](https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss)
 
 ---
 
-### 9. Russian attacks kill at least 12 across Ukraine
+### 9. Helicopter crash in Nepal kills all four on board
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Russia continues drone and aerial bomb attacks as Ukraine says it has struck a Russian missile components factory.
+The aircraft was carrying workers and construction supplies to a hydroelectric power project.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss](https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss](https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss)
+
+---
+
+### 10. Tropical Cyclone 08P
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Severe Storms
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376)
+
+---
+
+### 11. Prescribed Fire Rx Newton 0510, Newton, Texas
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375)
+
+---
+
+### 12. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297)
 
 ---
 
