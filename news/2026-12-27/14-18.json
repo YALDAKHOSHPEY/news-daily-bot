@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-27T14:18:44+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "NASA",
+        "Hacker News",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Asahi Linux Progress Linux 7.4",
+            "description": "<p>Article URL: <a href=\"https://asahilinux.org/2026/12/progress-report-7-4/\">https://asahilinux.org/2026/12/progress-report-7-4/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51072336\">https://news.ycombinator.com/item?id=51072336</a></p>\n<p>Points: 6</p>\n<p># Comments: 0</p>",
+            "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+            "published": "Sun, 27 Dec 2026 10:13:54 +0000",
+            "fetched": "2026-12-27T14:18:44+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Show HN: OpenSurgery – practice surgery in your browser",
+            "description": "<p>Hi everyone<p>I work as a surgical resident in the NHS in the UK. I've been working on OpenSurgery over the last several months alongside my brother who is a robotics and RL engineer.<p>OpenSurgery allows anyone to practice a real operation right in their browser. No downloads required and it's absolutely free to use. We have started with a laparoscopic cholecystectomy (gallbladder removal), which is one of the most commonly performed procedure around the world. We are going to be rolling out more surgical procedures over the coming months, and a few different hardware projects too.<p>We're hoping to make surgical training more accessible through the platform so that medical students and junior residents can sharpen their skills and learn pertinent anatomy early on.<p>I would love for you to try it out and give us your feedback: opensurgery.com/try<p>There is a lot more work to be done and I hope your suggestions will help us improve.<p>Thank you!</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51072218\">https://news.ycombinator.com/item?id=51072218</a></p>\n<p>Points: 9</p>\n<p># Comments: 1</p>",
+            "url": "https://www.opensurgery.com",
+            "published": "Sun, 27 Dec 2026 09:53:54 +0000",
+            "fetched": "2026-12-27T14:18:44+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+            "description": "<p>Article URL: <a href=\"https://www.nippon.com/en/articles/-/58275\">https://www.nippon.com/en/articles/-/58275</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51072023\">https://news.ycombinator.com/item?id=51072023</a></p>\n<p>Points: 75</p>\n<p># Comments: 29</p>",
+            "url": "https://www.nippon.com/en/articles/-/58275",
+            "published": "Sun, 27 Dec 2026 09:16:39 +0000",
+            "fetched": "2026-12-27T14:18:44+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "England faces more water restrictions this summer unless heavy rain falls",
+            "description": "Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.",
+            "url": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 27 Dec 2026 05:08:33 GMT",
+            "fetched": "2026-12-27T14:18:44+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Hezbollah's top military commander killed in Israeli air strike",
+            "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+            "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 27 Dec 2026 06:48:17 GMT",
+            "fetched": "2026-12-27T14:18:44+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+            "description": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+            "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 27 Dec 2026 09:13:58 GMT",
+            "fetched": "2026-12-27T14:18:44+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Cuba approves homegrown Alzheimer’s drug",
+            "description": "NeuralCIM is approved as health system struggles under US fuel blockade.",
+            "url": "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug?traffic_source=rss",
+            "published": "Sun, 27 Dec 2026 10:14:17 +0000",
+            "fetched": "2026-12-27T14:18:44+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Yemen gov’t forces launch air raids on Houthi targets in several provinces",
+            "description": "Yemeni forces, backed by the Saudi coalition, claim a series of attacks on Houthi targets.",
+            "url": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss",
+            "published": "Sun, 27 Dec 2026 09:41:08 +0000",
+            "fetched": "2026-12-27T14:18:44+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+            "description": "The killing of Bilal Abu Issa comes amid the group&#039;s widespread protests against the Lebanese government.",
+            "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
+            "published": "Sun, 27 Dec 2026 09:15:20 +0000",
+            "fetched": "2026-12-27T14:18:44+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-27T14:18:44+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-27T14:18:44+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-27T14:18:44+03:30"
+        }
+    ]
+}

@@ -1,60 +1,61 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-27 09:41:48
+**Last Update:** 2026-12-27 14:18:44
 
 **Total News:** 12
 
-**Sources:** BBC, Al Jazeera, Hacker News, NASA
+**Sources:** Al Jazeera, NASA, Hacker News, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Europe builds world-class EVs – but will Americans pay the price?
+### 1. Asahi Linux Progress Linux 7.4
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs">https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51070619">https://news.ycombinator.com/item?id=51070619</a></p>
-<p>Points: 13</p>
+<p>Article URL: <a href="https://asahilinux.org/2026/12/progress-report-7-4/">https://asahilinux.org/2026/12/progress-report-7-4/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51072336">https://news.ycombinator.com/item?id=51072336</a></p>
+<p>Points: 6</p>
 <p># Comments: 0</p>
 
-🔗 **Read more:** [https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs](https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs)
+🔗 **Read more:** [https://asahilinux.org/2026/12/progress-report-7-4/](https://asahilinux.org/2026/12/progress-report-7-4/)
 
 ---
 
-### 2. WorldFlow – Large-scale Text-to-Video Generation in Representation Space
+### 2. Show HN: OpenSurgery – practice surgery in your browser
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://tianxingwu.github.io/pages/WorldFlow/">https://tianxingwu.github.io/pages/WorldFlow/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51070392">https://news.ycombinator.com/item?id=51070392</a></p>
-<p>Points: 13</p>
-<p># Comments: 2</p>
+<p>Hi everyone<p>I work as a surgical resident in the NHS in the UK. I've been working on OpenSurgery over the last several months alongside my brother who is a robotics and RL engineer.<p>OpenSurgery allows anyone to practice a real operation right in their browser. No downloads required and it's absolutely free to use. We have started with a laparoscopic cholecystectomy (gallbladder removal), which is one of the most commonly performed procedure around the world. We are going to be rolling out more surgical procedures over the coming months, and a few different hardware projects too.<p>We're hoping to make surgical training more accessible through the platform so that medical students and junior residents can sharpen their skills and learn pertinent anatomy early on.<p>I would love for you to try it out and give us your feedback: opensurgery.com/try<p>There is a lot more work to be done and I hope your suggestions will help us improve.<p>Thank you!</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51072218">https://news.ycombinator.com/item?id=51072218</a></p>
+<p>Points: 9</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://tianxingwu.github.io/pages/WorldFlow/](https://tianxingwu.github.io/pages/WorldFlow/)
+🔗 **Read more:** [https://www.opensurgery.com](https://www.opensurgery.com)
 
 ---
 
-### 3. New Model Decay
+### 3. Japan's word of the year is 'gyurareru', a term for losing your job to AI
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://jeremycai.com/writing/new-model-decay">https://jeremycai.com/writing/new-model-decay</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51070318">https://news.ycombinator.com/item?id=51070318</a></p>
-<p>Points: 27</p>
-<p># Comments: 23</p>
+<p>Article URL: <a href="https://www.nippon.com/en/articles/-/58275">https://www.nippon.com/en/articles/-/58275</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51072023">https://news.ycombinator.com/item?id=51072023</a></p>
+<p>Points: 75</p>
+<p># Comments: 29</p>
 
-🔗 **Read more:** [https://jeremycai.com/writing/new-model-decay](https://jeremycai.com/writing/new-model-decay)
+🔗 **Read more:** [https://www.nippon.com/en/articles/-/58275](https://www.nippon.com/en/articles/-/58275)
 
 ---
 
@@ -84,7 +85,7 @@ It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot be
 
 ---
 
-### 6. Scores injured as Pro-Netanyahu protesters clash with Israeli police
+### 6. Scores injured as pro-Netanyahu protesters clash with Israeli police
 
 **Source:** BBC
 
@@ -97,42 +98,42 @@ Riot police use stun grenades as hundreds of demonstrators break through barrica
 
 ---
 
-### 7. US ambassador says Cuba is the ‘most isolated’ it has ever been
+### 7. Cuba approves homegrown Alzheimer’s drug
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-US Ambassador to the UN Mike Waltz said Cuba is ‘the most diplomatically isolated it has ever been’.
+NeuralCIM is approved as health system struggles under US fuel blockade.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug?traffic_source=rss](https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug?traffic_source=rss)
 
 ---
 
-### 8. Israel releases footage of deadly airstrike in southern Syria
+### 8. Yemen gov’t forces launch air raids on Houthi targets in several provinces
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Israel’s military released footage on Sunday of an airstrike it says killed an individual in southern Syria.
+Yemeni forces, backed by the Saudi coalition, claim a series of attacks on Houthi targets.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss](https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss)
 
 ---
 
-### 9. Serbia heads to presidential polls in shadow of deadly factory blasts
+### 9. Israel kills Hezbollah commander, Lebanon protests suspended: What we know
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Student-backed candidate leads Serbia’s presidential race after deadly factory blasts disrupted campaigning.
+The killing of Bilal Abu Issa comes amid the group&#039;s widespread protests against the Lebanese government.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss](https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss](https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss)
 
 ---
 
