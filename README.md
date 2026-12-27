@@ -1,6 +1,6 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-27 06:52:27
+**Last Update:** 2026-12-27 09:41:48
 
 **Total News:** 12
 
@@ -10,69 +10,68 @@
 
 ## 📰 Latest News
 
-### 1. Ask HN: How Would AI Smell?
+### 1. Europe builds world-class EVs – but will Americans pay the price?
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>If we're trying to achieve omnimodal ASI, how would it know what smells are in a room?<p>Would a future model have an "e-nose" device? Are there any people who are working on this type of technology?</p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51069669">https://news.ycombinator.com/item?id=51069669</a></p>
-<p>Points: 5</p>
-<p># Comments: 4</p>
-
-🔗 **Read more:** [https://news.ycombinator.com/item?id=51069669](https://news.ycombinator.com/item?id=51069669)
-
----
-
-### 2. Show HN: An ESP32 Car Gauge
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://github.com/zhengnanli/round-gauge">https://github.com/zhengnanli/round-gauge</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51069573">https://news.ycombinator.com/item?id=51069573</a></p>
-<p>Points: 4</p>
+<p>Article URL: <a href="https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs">https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51070619">https://news.ycombinator.com/item?id=51070619</a></p>
+<p>Points: 13</p>
 <p># Comments: 0</p>
 
-🔗 **Read more:** [https://github.com/zhengnanli/round-gauge](https://github.com/zhengnanli/round-gauge)
+🔗 **Read more:** [https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs](https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs)
 
 ---
 
-### 3. Is by humans, for humans and about humans – statement of purpose
+### 2. WorldFlow – Large-scale Text-to-Video Generation in Representation Space
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://sic.pm/about/purpose/">https://sic.pm/about/purpose/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51069310">https://news.ycombinator.com/item?id=51069310</a></p>
-<p>Points: 18</p>
-<p># Comments: 1</p>
+<p>Article URL: <a href="https://tianxingwu.github.io/pages/WorldFlow/">https://tianxingwu.github.io/pages/WorldFlow/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51070392">https://news.ycombinator.com/item?id=51070392</a></p>
+<p>Points: 13</p>
+<p># Comments: 2</p>
 
-🔗 **Read more:** [https://sic.pm/about/purpose/](https://sic.pm/about/purpose/)
+🔗 **Read more:** [https://tianxingwu.github.io/pages/WorldFlow/](https://tianxingwu.github.io/pages/WorldFlow/)
 
 ---
 
-### 4. Police investigating double murderer Simon Levy over new sexual assault reports
+### 3. New Model Decay
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://jeremycai.com/writing/new-model-decay">https://jeremycai.com/writing/new-model-decay</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51070318">https://news.ycombinator.com/item?id=51070318</a></p>
+<p>Points: 27</p>
+<p># Comments: 23</p>
+
+🔗 **Read more:** [https://jeremycai.com/writing/new-model-decay](https://jeremycai.com/writing/new-model-decay)
+
+---
+
+### 4. England faces more water restrictions this summer unless heavy rain falls
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August.
+Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Hezbollah's top military commander targeted in air strike, Israel says
+### 5. Hezbollah's top military commander killed in Israeli air strike
 
 **Source:** BBC
 
@@ -98,42 +97,42 @@ Riot police use stun grenades as hundreds of demonstrators break through barrica
 
 ---
 
-### 7. Could Sudan’s eastern front trigger a wider regional conflict?
+### 7. US ambassador says Cuba is the ‘most isolated’ it has ever been
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Border clashes raise fears that Sudan’s war could draw Ethiopia and other regional powers into a wider confrontation.
+US Ambassador to the UN Mike Waltz said Cuba is ‘the most diplomatically isolated it has ever been’.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss](https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss)
 
 ---
 
-### 8. Beirut airport to suspend flights as Hezbollah stages longest sit-in yet
+### 8. Israel releases footage of deadly airstrike in southern Syria
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Lebanon’s national carrier cancels 36 flights as Hezbollah supporters block access to Beirut airport.
+Israel’s military released footage on Sunday of an airstrike it says killed an individual in southern Syria.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss](https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss)
 
 ---
 
-### 9. Clashes erupt at anti-government protests in Israel
+### 9. Serbia heads to presidential polls in shadow of deadly factory blasts
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Thousands joined anti-government protests in Tel Aviv on Saturday.
+Student-backed candidate leads Serbia’s presidential race after deadly factory blasts disrupted campaigning.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss](https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss)
 
 ---
 
