@@ -1,61 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-27 22:29:09
+**Last Update:** 2026-12-28 01:10:28
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, NASA, BBC, Hacker News
+**Sources:** BBC, NASA, Hacker News, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Tell HN: Dot refuses to run sudo, lies about reason
+### 1. The smallest MNIST classifier (95% in 154 bytes, weights included)
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Has anyone else run into this issue?<p>Dot suddenly(?) refuses to run sudo on a machine with chatgpt desktop (codex) and Dot on it, but will run sudo on other machines.<p>It first claims this is just a technical limitation with systemd nonewprivileges, but then when I show Dot how to get around this limit, it says it wont circumvent it.<p>Mighty annoying to be served Claude when I'm trying to use OpenAI models.</p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51076681">https://news.ycombinator.com/item?id=51076681</a></p>
-<p>Points: 3</p>
-<p># Comments: 0</p>
-
-🔗 **Read more:** [https://news.ycombinator.com/item?id=51076681](https://news.ycombinator.com/item?id=51076681)
-
----
-
-### 2. Windows 3.1 source code leaked
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/">https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51075782">https://news.ycombinator.com/item?id=51075782</a></p>
-<p>Points: 20</p>
+<p>Article URL: <a href="https://twitter.com/MilesCranmer/status/2137236204248764563">https://twitter.com/MilesCranmer/status/2137236204248764563</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51077889">https://news.ycombinator.com/item?id=51077889</a></p>
+<p>Points: 14</p>
 <p># Comments: 1</p>
 
-🔗 **Read more:** [https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/](https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/)
+🔗 **Read more:** [https://twitter.com/MilesCranmer/status/2137236204248764563](https://twitter.com/MilesCranmer/status/2137236204248764563)
 
 ---
 
-### 3. JSON Huang: an algorithm for parsing JSON on GPUs
+### 2. The anime girl blocking bots from websites
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="http://chunkofcoal.com/posts/gpu-json/">http://chunkofcoal.com/posts/gpu-json/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51075712">https://news.ycombinator.com/item?id=51075712</a></p>
-<p>Points: 117</p>
-<p># Comments: 25</p>
+<p>Article URL: <a href="https://www.keyspace.blog/p/the-anime-girl-protecting-websites">https://www.keyspace.blog/p/the-anime-girl-protecting-websites</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51077295">https://news.ycombinator.com/item?id=51077295</a></p>
+<p>Points: 50</p>
+<p># Comments: 59</p>
 
-🔗 **Read more:** [http://chunkofcoal.com/posts/gpu-json/](http://chunkofcoal.com/posts/gpu-json/)
+🔗 **Read more:** [https://www.keyspace.blog/p/the-anime-girl-protecting-websites](https://www.keyspace.blog/p/the-anime-girl-protecting-websites)
+
+---
+
+### 3. AI debt insurance cost surges to record level
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de">https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51077249">https://news.ycombinator.com/item?id=51077249</a></p>
+<p>Points: 74</p>
+<p># Comments: 22</p>
+
+🔗 **Read more:** [https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de](https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de)
 
 ---
 
@@ -85,55 +84,55 @@ Rail authorities have warned of "severe disruption" on popular routes in norther
 
 ---
 
-### 6. Two police motorcyclists seriously injured in M40 crash
+### 6. Astronauts complete six-hour spacewalk to fix faulty pump on ISS
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.
+Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’
+### 7. Serbia’s student-backed Saicic projected to win presidential election
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Ethiopia’s Minister Advisor for East African Affairs, denies RSF forces launched attacks from Ethiopian territory.
+Victory would cement gains by Serbia’s student-led movement, which defeated Aleksandar Vucic’s party in October.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss](https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss)
 
 ---
 
-### 8. Ebola cases soar to 14,000 in DR Congo
+### 8. Trump threatens US remittance ban to stop alleged Somali ‘scammers’
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A sharp surge from the previous day&#039;s numbers and the latest in the country&#039;s fastest-growing Ebola outbreak.
+The president claims Somali immigrants send stolen welfare funds to armed groups back home, without providing evidence.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss](https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss](https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss)
 
 ---
 
-### 9. Helicopter crash in Nepal kills all four on board
+### 9. Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The aircraft was carrying workers and construction supplies to a hydroelectric power project.
+Fighting has continued to intensify in the besieged city, as officials call for stricter protection.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss](https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss](https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss)
 
 ---
 
