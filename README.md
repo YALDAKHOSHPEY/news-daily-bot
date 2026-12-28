@@ -1,65 +1,16 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-28 05:18:40
+**Last Update:** 2026-12-28 06:31:05
 
-**Total News:** 12
+**Total News:** 9
 
-**Sources:** Hacker News, BBC, NASA, Al Jazeera
+**Sources:** BBC, Al Jazeera, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. Ask HN: What are you building in your Christmas holidays?
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>I've started working on my Commander Keen FPS puzzle quake like platformer remake, and it's tons of fun to work on!<p>Still early stage, lots of bugs included, but that's what we're building things like this for, right?<p>Video: https://www.youtube.com/watch?v=cS_yhG3PGwI<p>PS: Also, belated Merry Christmas everyone!</p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51080177">https://news.ycombinator.com/item?id=51080177</a></p>
-<p>Points: 17</p>
-<p># Comments: 22</p>
-
-🔗 **Read more:** [https://news.ycombinator.com/item?id=51080177](https://news.ycombinator.com/item?id=51080177)
-
----
-
-### 2. M4 Max on Linux: up to 2.8× the battery life
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://axxzywastaken.github.io/aurora-feed/">https://axxzywastaken.github.io/aurora-feed/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51080048">https://news.ycombinator.com/item?id=51080048</a></p>
-<p>Points: 61</p>
-<p># Comments: 23</p>
-
-🔗 **Read more:** [https://axxzywastaken.github.io/aurora-feed/](https://axxzywastaken.github.io/aurora-feed/)
-
----
-
-### 3. I want my MTV Rewind
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://wantmymtv.org/">https://wantmymtv.org/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51080029">https://news.ycombinator.com/item?id=51080029</a></p>
-<p>Points: 4</p>
-<p># Comments: 1</p>
-
-🔗 **Read more:** [https://wantmymtv.org/](https://wantmymtv.org/)
-
----
-
-### 4. Funeral held for Hezbollah commander killed in Israeli strike
+### 1. Funeral held for Hezbollah commander killed in Israeli strike
 
 **Source:** BBC
 
@@ -72,7 +23,7 @@ It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot be
 
 ---
 
-### 5. Trump says he will not sign bill that puts tight limits on AI chip exports
+### 2. Trump says he will not sign bill that puts tight limits on AI chip exports
 
 **Source:** BBC
 
@@ -85,7 +36,7 @@ Donald Trump said the bill will damage the US relationship with China, but that 
 
 ---
 
-### 6. Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles
+### 3. Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles
 
 **Source:** BBC
 
@@ -98,46 +49,46 @@ Ukraine's leader says the country has achieved its goal of putting its home-made
 
 ---
 
-### 7. Key Malaysian political coalition heeds king, agrees to stay in government
+### 4. Three explosions in Beirut’s southern suburbs
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The king has ordered ministers from the Barisan Nasional coalition to remain in office to ensure stability.
+Three reported explosions have been reported in Beirut’s southern suburbs, a Hezbollah stronghold.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss](https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/28/three-explosions-in-beiruts-southern-suburbs?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/28/three-explosions-in-beiruts-southern-suburbs?traffic_source=rss)
 
 ---
 
-### 8. Serbia’s Saicic set to win presidential vote
+### 5. China’s economy is entering 2027 burdened by consumers who won’t spend
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Radomir Saicic, a university professor backed by Serbia’s student-led protest movement, has declared victory.
+The world&#039;s second-largest economy is increasingly reliant on exports, leaving it vulnerable to rising protectionism.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/28/chinas-economy-is-entering-2027-burdened-by-consumers-who-wont-spend?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/28/chinas-economy-is-entering-2027-burdened-by-consumers-who-wont-spend?traffic_source=rss)
 
 ---
 
-### 9. After France, who will shape the Sahel?
+### 6. LIVE: Bangladesh on edge before Sheikh Hasina’s potential return from India
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Mali, Burkina Faso and Niger seek greater independence but remain reliant on foreign powers.
+Authorities say ousted PM, who faces death sentence, will be immediately arrested if she returns.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss](https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss](https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss)
 
 ---
 
-### 10. Tropical Cyclone 08P
+### 7. Tropical Cyclone 08P
 
 **Source:** NASA
 
@@ -150,7 +101,7 @@ Natural event: Severe Storms
 
 ---
 
-### 11. Prescribed Fire Rx Newton 0510, Newton, Texas
+### 8. Prescribed Fire Rx Newton 0510, Newton, Texas
 
 **Source:** NASA
 
@@ -163,7 +114,7 @@ Natural event: Wildfires
 
 ---
 
-### 12. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
+### 9. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
 
 **Source:** NASA
 
