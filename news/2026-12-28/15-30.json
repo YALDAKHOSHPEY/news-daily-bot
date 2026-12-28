@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-28T15:30:51+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "Hacker News",
+        "BBC",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+            "description": "<p>Article URL: <a href=\"https://www.sciencedaily.com/releases/2026/12/261220203223.htm\">https://www.sciencedaily.com/releases/2026/12/261220203223.htm</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51085572\">https://news.ycombinator.com/item?id=51085572</a></p>\n<p>Points: 21</p>\n<p># Comments: 1</p>",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+            "published": "Mon, 28 Dec 2026 11:09:37 +0000",
+            "fetched": "2026-12-28T15:30:51+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "I Give Up on Games",
+            "description": "<p>Article URL: <a href=\"https://ivysly.com/blog/i-give-up-on-games\">https://ivysly.com/blog/i-give-up-on-games</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51085372\">https://news.ycombinator.com/item?id=51085372</a></p>\n<p>Points: 117</p>\n<p># Comments: 67</p>",
+            "url": "https://ivysly.com/blog/i-give-up-on-games",
+            "published": "Mon, 28 Dec 2026 10:49:57 +0000",
+            "fetched": "2026-12-28T15:30:51+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Exploring CPU Caches",
+            "description": "<p>Article URL: <a href=\"https://david.alvarezrosa.com/posts/exploring-cpu-caches/\">https://david.alvarezrosa.com/posts/exploring-cpu-caches/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51085152\">https://news.ycombinator.com/item?id=51085152</a></p>\n<p>Points: 12</p>\n<p># Comments: 0</p>",
+            "url": "https://david.alvarezrosa.com/posts/exploring-cpu-caches/",
+            "published": "Mon, 28 Dec 2026 10:30:31 +0000",
+            "fetched": "2026-12-28T15:30:51+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Why has the US struck Cuba and what do we know so far?",
+            "description": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+            "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 28 Dec 2026 11:41:32 GMT",
+            "fetched": "2026-12-28T15:30:51+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "UK should condemn US strike on Cuba as illegal, says senior Labour MP",
+            "description": "US President Donald Trump says Monday's strike on Havana was to destroy Cuba's \"offensive drone and missile program\".",
+            "url": "https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 28 Dec 2026 11:43:47 GMT",
+            "fetched": "2026-12-28T15:30:51+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+            "description": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+            "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 28 Dec 2026 10:58:53 GMT",
+            "fetched": "2026-12-28T15:30:51+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "World reacts to US military attack on Cuba",
+            "description": "US strikes condemned as a violation of international law and an attack on Cuba&#039;s sovereignty.",
+            "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba?traffic_source=rss",
+            "published": "Mon, 28 Dec 2026 11:43:04 +0000",
+            "fetched": "2026-12-28T15:30:51+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Who is Radomir Saicic, Serbia’s new president?",
+            "description": "Chemistry professor&#039;s decisive first-round victory caps change of power in Serbia.",
+            "url": "https://www.aljazeera.com/news/2026/12/28/who-is-radomir-saicic-serbias-new-president?traffic_source=rss",
+            "published": "Mon, 28 Dec 2026 11:40:55 +0000",
+            "fetched": "2026-12-28T15:30:51+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Bernie Sanders calls for urgent guardrails on AI",
+            "description": "Senator Bernie Sanders has renewed his calls for the US Congress to pass an immediate AI ‘guardrail regulation’ bill.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/bernie-sanders-calls-for-urgent-guardrails-on-ai?traffic_source=rss",
+            "published": "Mon, 28 Dec 2026 11:24:12 +0000",
+            "fetched": "2026-12-28T15:30:51+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-28T15:30:51+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-28T15:30:51+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-28T15:30:51+03:30"
+        }
+    ]
+}
