@@ -1,60 +1,61 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-28 02:33:13
+**Last Update:** 2026-12-28 05:18:40
 
 **Total News:** 12
 
-**Sources:** Hacker News, BBC, Al Jazeera, NASA
+**Sources:** Hacker News, BBC, NASA, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. US AI Compute to More Than Quintuple by 2028
+### 1. Ask HN: What are you building in your Christmas holidays?
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028">https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51078365">https://news.ycombinator.com/item?id=51078365</a></p>
-<p>Points: 9</p>
-<p># Comments: 5</p>
+<p>I've started working on my Commander Keen FPS puzzle quake like platformer remake, and it's tons of fun to work on!<p>Still early stage, lots of bugs included, but that's what we're building things like this for, right?<p>Video: https://www.youtube.com/watch?v=cS_yhG3PGwI<p>PS: Also, belated Merry Christmas everyone!</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51080177">https://news.ycombinator.com/item?id=51080177</a></p>
+<p>Points: 17</p>
+<p># Comments: 22</p>
 
-🔗 **Read more:** [https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028](https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028)
+🔗 **Read more:** [https://news.ycombinator.com/item?id=51080177](https://news.ycombinator.com/item?id=51080177)
 
 ---
 
-### 2. The anime girl blocking bots from websites
+### 2. M4 Max on Linux: up to 2.8× the battery life
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.keyspace.blog/p/the-anime-girl-protecting-websites">https://www.keyspace.blog/p/the-anime-girl-protecting-websites</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51077295">https://news.ycombinator.com/item?id=51077295</a></p>
-<p>Points: 72</p>
-<p># Comments: 85</p>
+<p>Article URL: <a href="https://axxzywastaken.github.io/aurora-feed/">https://axxzywastaken.github.io/aurora-feed/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51080048">https://news.ycombinator.com/item?id=51080048</a></p>
+<p>Points: 61</p>
+<p># Comments: 23</p>
 
-🔗 **Read more:** [https://www.keyspace.blog/p/the-anime-girl-protecting-websites](https://www.keyspace.blog/p/the-anime-girl-protecting-websites)
+🔗 **Read more:** [https://axxzywastaken.github.io/aurora-feed/](https://axxzywastaken.github.io/aurora-feed/)
 
 ---
 
-### 3. AI debt insurance cost surges to record level
+### 3. I want my MTV Rewind
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de">https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51077249">https://news.ycombinator.com/item?id=51077249</a></p>
-<p>Points: 113</p>
-<p># Comments: 58</p>
+<p>Article URL: <a href="https://wantmymtv.org/">https://wantmymtv.org/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51080029">https://news.ycombinator.com/item?id=51080029</a></p>
+<p>Points: 4</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de](https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de)
+🔗 **Read more:** [https://wantmymtv.org/](https://wantmymtv.org/)
 
 ---
 
@@ -84,55 +85,55 @@ Donald Trump said the bill will damage the US relationship with China, but that 
 
 ---
 
-### 6. Beau Greaves makes history as first woman to reach last 16 of World Darts Championship
+### 6. Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.
+Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.
 
-🔗 **Read more:** [https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Gaza doctor Hussam Abu Safia enters third year in Israeli detention
+### 7. Key Malaysian political coalition heeds king, agrees to stay in government
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Dr Hussam Abu Safia enters his third year in Israeli detention without charge or trial.
+The king has ordered ministers from the Barisan Nasional coalition to remain in office to ensure stability.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss](https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss)
 
 ---
 
-### 8. Serbia’s student-backed Saicic projected to win presidential election
+### 8. Serbia’s Saicic set to win presidential vote
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Victory would cement gains by Serbia’s student-led movement, which defeated Aleksandar Vucic’s party in October.
+Radomir Saicic, a university professor backed by Serbia’s student-led protest movement, has declared victory.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss](https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss)
 
 ---
 
-### 9. Trump threatens US remittance ban to stop alleged Somali ‘scammers’
+### 9. After France, who will shape the Sahel?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The president claims Somali immigrants send stolen welfare funds to armed groups back home, without providing evidence.
+Mali, Burkina Faso and Niger seek greater independence but remain reliant on foreign powers.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss](https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss](https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss)
 
 ---
 
