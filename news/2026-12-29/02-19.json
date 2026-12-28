@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-29T02:19:01+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Hacker News",
+        "BBC",
+        "Al Jazeera",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Show HN: Domegle – A decentralized, open-source Omegle alternative",
+            "description": "<p>I built Domegle, a decentralized alternative to Omegle that lets you video chat with random strangers over a peer-to-peer network.<p>After Omegle shut down, many alternatives added accounts, subscriptions or ads. And even a perfect one would still depend on one person or company to keep it running.<p>So I decided to build one where even if I shut down my website tomorrow, people could continue using the network.<p>GitHub: <a href=\"https://github.com/domegle/domegle\" rel=\"nofollow\">https://github.com/domegle/domegle</a><p>You don't need to register or log in to use Domegle.<p>Domegle features<p>1. Random video chat – Connect with random strangers, exchange text messages and skip to the next person, just like the original Omegle.<p>2. Decentralized matchmaking – Each client maintains its own directory of peers and independently searches for someone to connect with. There's no central matchmaking server.<p>3. Peer-to-peer communication – I'm using Iroh for peer discovery, matchmaking and signaling, and WebRTC for audio, video and text communication.<p>4. Cross-platform support – Currently, there are three implementations.\n   - Web – Rust, WebAssembly and JavaScript\n   - Desktop – Python and PySide6\n   - Android – Kotlin and Jetpack Compose<p>5. Self-hosting – Anyone can host their own version of the website, run a bootstrap node, or host their own Iroh relays, DNS and STUN/TURN servers.<p>Anybody can host the website, and still connect with someone using your Android application or another person's desktop client. You could technically have a hundred different websites running Domegle, all sharing the same pool of strangers.<p>No accounts, no ads, no subscriptions, and no built-in usage analytics.<p>The project is licensed under AGPL-3.0.<p>Domegle is 18+ only. There's currently no moderation, reporting or content filtering. I'd love to hear your thoughts on the implementation and the idea in general. Please share any problems you encounter or suggestions you have in the replies or on GitHub.<p>Happy to answer any questions.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51095001\">https://news.ycombinator.com/item?id=51095001</a></p>\n<p>Points: 6</p>\n<p># Comments: 4</p>",
+            "url": "https://news.ycombinator.com/item?id=51095001",
+            "published": "Mon, 28 Dec 2026 21:52:42 +0000",
+            "fetched": "2026-12-29T02:19:01+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Hollywood Might Be Doomed",
+            "description": "<p>Article URL: <a href=\"https://moritz.so/thoughts/hollywood-might-be-doomed/\">https://moritz.so/thoughts/hollywood-might-be-doomed/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51094853\">https://news.ycombinator.com/item?id=51094853</a></p>\n<p>Points: 11</p>\n<p># Comments: 10</p>",
+            "url": "https://moritz.so/thoughts/hollywood-might-be-doomed/",
+            "published": "Mon, 28 Dec 2026 21:43:25 +0000",
+            "fetched": "2026-12-29T02:19:01+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Caldera – Abstract Strategy Game",
+            "description": "<p>Article URL: <a href=\"https://github.com/TheImmortalPython/caldera-game\">https://github.com/TheImmortalPython/caldera-game</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51094404\">https://news.ycombinator.com/item?id=51094404</a></p>\n<p>Points: 9</p>\n<p># Comments: 1</p>",
+            "url": "https://github.com/TheImmortalPython/caldera-game",
+            "published": "Mon, 28 Dec 2026 21:13:19 +0000",
+            "fetched": "2026-12-29T02:19:01+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+            "description": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
+            "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 28 Dec 2026 21:15:46 GMT",
+            "fetched": "2026-12-29T02:19:01+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "'It's bombs, not thunder': Cubans at home and abroad react",
+            "description": "The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow.",
+            "url": "https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 28 Dec 2026 20:14:24 GMT",
+            "fetched": "2026-12-29T02:19:01+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
+            "description": "The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.",
+            "url": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 28 Dec 2026 20:12:48 GMT",
+            "fetched": "2026-12-29T02:19:01+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
+            "description": "The killing of Anwar Abu Rayala brings the death toll in Israel’s war on Gaza to 75,000 Palestinians since October 2023.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
+            "published": "Mon, 28 Dec 2026 21:59:32 +0000",
+            "fetched": "2026-12-29T02:19:01+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Five key takeaways from Donald Trump’s speech about the US strikes in Cuba",
+            "description": "Trump invokes Monroe Doctrine, asserts regional dominance and defends Cuba strikes as necessary for homeland security.",
+            "url": "https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba?traffic_source=rss",
+            "published": "Mon, 28 Dec 2026 21:57:04 +0000",
+            "fetched": "2026-12-29T02:19:01+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "World reacts to US strikes on Cuba",
+            "description": "Protests have erupted around the world following US strikes on Cuba.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba?traffic_source=rss",
+            "published": "Mon, 28 Dec 2026 21:54:37 +0000",
+            "fetched": "2026-12-29T02:19:01+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-29T02:19:01+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-29T02:19:01+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-29T02:19:01+03:30"
+        }
+    ]
+}

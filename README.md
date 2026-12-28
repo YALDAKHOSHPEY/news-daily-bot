@@ -1,74 +1,77 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-28 23:21:38
+**Last Update:** 2026-12-29 02:19:01
 
 **Total News:** 12
 
-**Sources:** Hacker News, BBC, NASA, Al Jazeera
+**Sources:** Hacker News, BBC, Al Jazeera, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. What Will Enter the Public Domain in 2027?
+### 1. Show HN: Domegle – A decentralized, open-source Omegle alternative
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://publicdomainreview.org/features/entering-the-public-domain/2027/">https://publicdomainreview.org/features/entering-the-public-domain/2027/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51092981">https://news.ycombinator.com/item?id=51092981</a></p>
-<p>Points: 4</p>
-<p># Comments: 0</p>
+<p>I built Domegle, a decentralized alternative to Omegle that lets you video chat with random strangers over a peer-to-peer network.<p>After Omegle shut down, many alternatives added accounts, subscriptions or ads. And even a perfect one would still depend on one person or company to keep it running.<p>So I decided to build one where even if I shut down my website tomorrow, people could continue using the network.<p>GitHub: <a href="https://github.com/domegle/domegle" rel="nofollow">https://github.com/domegle/domegle</a><p>You don't need to register or log in to use Domegle.<p>Domegle features<p>1. Random video chat – Connect with random strangers, exchange text messages and skip to the next person, just like the original Omegle.<p>2. Decentralized matchmaking – Each client maintains its own directory of peers and independently searches for someone to connect with. There's no central matchmaking server.<p>3. Peer-to-peer communication – I'm using Iroh for peer discovery, matchmaking and signaling, and WebRTC for audio, video and text communication.<p>4. Cross-platform support – Currently, there are three implementations.
+   - Web – Rust, WebAssembly and JavaScript
+   - Desktop – Python and PySide6
+   - Android – Kotlin and Jetpack Compose<p>5. Self-hosting – Anyone can host their own version of the website, run a bootstrap node, or host their own Iroh relays, DNS and STUN/TURN servers.<p>Anybody can host the website, and still connect with someone using your Android application or another person's desktop client. You could technically have a hundred different websites running Domegle, all sharing the same pool of strangers.<p>No accounts, no ads, no subscriptions, and no built-in usage analytics.<p>The project is licensed under AGPL-3.0.<p>Domegle is 18+ only. There's currently no moderation, reporting or content filtering. I'd love to hear your thoughts on the implementation and the idea in general. Please share any problems you encounter or suggestions you have in the replies or on GitHub.<p>Happy to answer any questions.</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51095001">https://news.ycombinator.com/item?id=51095001</a></p>
+<p>Points: 6</p>
+<p># Comments: 4</p>
 
-🔗 **Read more:** [https://publicdomainreview.org/features/entering-the-public-domain/2027/](https://publicdomainreview.org/features/entering-the-public-domain/2027/)
+🔗 **Read more:** [https://news.ycombinator.com/item?id=51095001](https://news.ycombinator.com/item?id=51095001)
 
 ---
 
-### 2. I am still not convinced
+### 2. Hollywood Might Be Doomed
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>I still don't think AI code output is that great. I don't think that humans can reason about all the code LLMs output. And I don't think that not knowing your codebase in any strong capacity is a sustainable solution for any business.<p>I think we are still at a point where a lot of businesses have a core of engineers that have been around before AI got better (I think the middle of this past year) who have the mental models to keep things going. I also think there are many angry and insecure men out there who seem really get off on thinking AI will take away software engineering jobs.<p>I still think the process matters, and this thinking we have now is the result of a decades long VC marketing campaign that made us believe the next Facebook is simply an idea away. Queue the oft linked "No Silver Bullet" essay.<p>My prediction is that development will go back to a cursor-esque balance where people can reason about things but have easy IDE access to spot bugs, typos, and ideate. But I think the firms, if any, that have kept a balance approach will win out.<p>I think that some things will go back to on-prem. I think if it comes out that these AI labs are training on private IP people will protect it. I think the smaller models have gotten good enough.<p>I think that AI mental load will be a real thing, where catching a whiff of an AI generated ouput or text will cause the reader to turn away immediately.<p>I have always felt that if AI were actually that great, the people who would be most afraid would be big tech. Microsoft, Amazon, Google, etc. They don't seem too worried.<p>I also don't think I have used anything new that was made by AI? I use the LLM's themselves all the time - but I really cannot think of anything new I use that was made by AI.<p>Some positives: I think Replit and Loveable make sense though. Other than wordpress and substack there was no real solution to get a blog up quickly or any site. Even just a landing page. I think that integrations are no longer a thorn in everyone's side. I think parsing through endless documentation on sites that didnt implement even intermediate search functionality was a huge chore. I am glad to not have to do that as much, or at least be way more easily pointed to the page I need to get to.<p>Just my thoughts - I think tooling for more human driven development will be hot in the coming years.</p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51092820">https://news.ycombinator.com/item?id=51092820</a></p>
-<p>Points: 5</p>
+<p>Article URL: <a href="https://moritz.so/thoughts/hollywood-might-be-doomed/">https://moritz.so/thoughts/hollywood-might-be-doomed/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51094853">https://news.ycombinator.com/item?id=51094853</a></p>
+<p>Points: 11</p>
+<p># Comments: 10</p>
+
+🔗 **Read more:** [https://moritz.so/thoughts/hollywood-might-be-doomed/](https://moritz.so/thoughts/hollywood-might-be-doomed/)
+
+---
+
+### 3. Caldera – Abstract Strategy Game
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://github.com/TheImmortalPython/caldera-game">https://github.com/TheImmortalPython/caldera-game</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51094404">https://news.ycombinator.com/item?id=51094404</a></p>
+<p>Points: 9</p>
 <p># Comments: 1</p>
 
-🔗 **Read more:** [https://news.ycombinator.com/item?id=51092820](https://news.ycombinator.com/item?id=51092820)
+🔗 **Read more:** [https://github.com/TheImmortalPython/caldera-game](https://github.com/TheImmortalPython/caldera-game)
 
 ---
 
-### 3. Why is everyone excited to be unemployed?
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://foal.neocities.org/post/llm_programming">https://foal.neocities.org/post/llm_programming</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51092087">https://news.ycombinator.com/item?id=51092087</a></p>
-<p>Points: 33</p>
-<p># Comments: 7</p>
-
-🔗 **Read more:** [https://foal.neocities.org/post/llm_programming](https://foal.neocities.org/post/llm_programming)
-
----
-
-### 4. Trump chose a limited strike on Cuba - but what comes next is unclear
+### 4. Trump said Cuba's drones and weapons were a threat - what do analysts believe?
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.
+Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss)
 
 ---
 
@@ -85,55 +88,55 @@ The Cuban government told its citizens to prepare for a possible US attack for y
 
 ---
 
-### 6. What we know so far about US attack on Cuba
+### 6. Trump chose a limited strike on Cuba - but what comes next is unclear
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.
+The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case
+### 7. 75,000 Palestinians killed in Israel’s genocidal war on Gaza
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The Election Commission accused 77 people of colluding to buy and rig votes in the 2024 Senate election.
+The killing of Anwar Abu Rayala brings the death toll in Israel’s war on Gaza to 75,000 Palestinians since October 2023.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss](https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss)
 
 ---
 
-### 8. ‘Treacherous attack’: Cuba severs diplomatic ties with US
+### 8. Five key takeaways from Donald Trump’s speech about the US strikes in Cuba
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Cuba’s foreign minister Bruno Rodriguez says the country’s leaders will not leave the island after a US air strike.
+Trump invokes Monroe Doctrine, asserts regional dominance and defends Cuba strikes as necessary for homeland security.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba?traffic_source=rss](https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba?traffic_source=rss)
 
 ---
 
-### 9. Damage and destruction at Cuban site after US strikes
+### 9. World reacts to US strikes on Cuba
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Soldiers inspect damage at a Havana military facility after US strikes hit a Cuban naval shipyard.
+Protests have erupted around the world following US strikes on Cuba.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/28/damage-and-destruction-at-cuban-site-after-us-strikes?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/28/damage-and-destruction-at-cuban-site-after-us-strikes?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba?traffic_source=rss)
 
 ---
 
