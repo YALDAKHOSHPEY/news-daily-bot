@@ -1,0 +1,103 @@
+{
+    "update_time": "2026-12-30T00:54:59+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 10,
+    "sources_used": [
+        "Hacker News",
+        "BBC",
+        "Al Jazeera",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Trust in Claude Is Eroding",
+            "description": "<p>Article URL: <a href=\"https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding\">https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51109718\">https://news.ycombinator.com/item?id=51109718</a></p>\n<p>Points: 34</p>\n<p># Comments: 3</p>",
+            "url": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
+            "published": "Tue, 29 Dec 2026 20:46:58 +0000",
+            "fetched": "2026-12-30T00:54:59+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "3D globe showing where 12,000 movies were filmed",
+            "description": "<p>Article URL: <a href=\"https://tenthrow.com/places/\">https://tenthrow.com/places/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51109651\">https://news.ycombinator.com/item?id=51109651</a></p>\n<p>Points: 10</p>\n<p># Comments: 1</p>",
+            "url": "https://tenthrow.com/places/",
+            "published": "Tue, 29 Dec 2026 20:41:26 +0000",
+            "fetched": "2026-12-30T00:54:59+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Six polls say Americans have lost confidence in food safety",
+            "description": "<p>Article URL: <a href=\"https://www.marlerblog.com/case-news/six-polls-say-americans-have-lost-confidence-in-food-safety-project-2027-is-what-policymakers-can-do-about-it/\">https://www.marlerblog.com/case-news/six-polls-say-americans-have-lost-confidence-in-food-safety-project-2027-is-what-policymakers-can-do-about-it/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51109633\">https://news.ycombinator.com/item?id=51109633</a></p>\n<p>Points: 38</p>\n<p># Comments: 9</p>",
+            "url": "https://www.marlerblog.com/case-news/six-polls-say-americans-have-lost-confidence-in-food-safety-project-2027-is-what-policymakers-can-do-about-it/",
+            "published": "Tue, 29 Dec 2026 20:40:10 +0000",
+            "fetched": "2026-12-30T00:54:59+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+            "description": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+            "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 29 Dec 2026 20:40:58 GMT",
+            "fetched": "2026-12-30T00:54:59+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "UK 'can't support' US strikes on Cuba, says Burnham",
+            "description": "The prime minister says the UK government has not seen evidence that would justify the US's military action.",
+            "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 29 Dec 2026 15:51:58 GMT",
+            "fetched": "2026-12-30T00:54:59+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Snow and ice warnings for parts of UK as colder weather set to arrive",
+            "description": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.",
+            "url": "https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 29 Dec 2026 16:09:29 GMT",
+            "fetched": "2026-12-30T00:54:59+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Over 5,700 people died trying to reach Spain this year, aid group says",
+            "description": "The Atlantic crossing has long stood as one of the world’s most lethal migration corridors.",
+            "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss",
+            "published": "Tue, 29 Dec 2026 21:06:31 +0000",
+            "fetched": "2026-12-30T00:54:59+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Why a white man is fighting to keep a Caribbean island Black",
+            "description": "A Bitcoin billionaire wants to build a private city covering almost 12% of the Caribbean island of Nevis.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-a-white-man-is-fighting-to-keep-a-caribbean-island-black?traffic_source=rss",
+            "published": "Tue, 29 Dec 2026 20:45:22 +0000",
+            "fetched": "2026-12-30T00:54:59+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Why has Trump attacked Cuba now?",
+            "description": "Western allies say the US strike violates international law.",
+            "url": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
+            "published": "Tue, 29 Dec 2026 20:42:46 +0000",
+            "fetched": "2026-12-30T00:54:59+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-30T00:54:59+03:30"
+        }
+    ]
+}

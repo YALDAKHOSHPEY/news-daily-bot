@@ -1,64 +1,77 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-29 21:55:11
+**Last Update:** 2026-12-30 00:54:59
 
-**Total News:** 12
+**Total News:** 10
 
-**Sources:** Hacker News, NASA, BBC, Al Jazeera
+**Sources:** Hacker News, BBC, Al Jazeera, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. The First Collisions for MD5 + SHA-1 and MD5 + SHA-0
+### 1. Trust in Claude Is Eroding
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/kpdyer/dualcoll">https://github.com/kpdyer/dualcoll</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51107070">https://news.ycombinator.com/item?id=51107070</a></p>
-<p>Points: 4</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding">https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51109718">https://news.ycombinator.com/item?id=51109718</a></p>
+<p>Points: 34</p>
+<p># Comments: 3</p>
 
-🔗 **Read more:** [https://github.com/kpdyer/dualcoll](https://github.com/kpdyer/dualcoll)
+🔗 **Read more:** [https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding](https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding)
 
 ---
 
-### 2. I put a 2048 game in front of fake admin routes; bots play it
+### 2. 3D globe showing where 12,000 movies were filmed
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://imasters.com/inteligencia-artificial/the-magician-who-fools-robots-how-i-turned-my-website-into-an-ai-trap">https://imasters.com/inteligencia-artificial/the-magician-who-fools-robots-how-i-turned-my-website-into-an-ai-trap</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51106526">https://news.ycombinator.com/item?id=51106526</a></p>
-<p>Points: 23</p>
-<p># Comments: 20</p>
+<p>Article URL: <a href="https://tenthrow.com/places/">https://tenthrow.com/places/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51109651">https://news.ycombinator.com/item?id=51109651</a></p>
+<p>Points: 10</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://imasters.com/inteligencia-artificial/the-magician-who-fools-robots-how-i-turned-my-website-into-an-ai-trap](https://imasters.com/inteligencia-artificial/the-magician-who-fools-robots-how-i-turned-my-website-into-an-ai-trap)
+🔗 **Read more:** [https://tenthrow.com/places/](https://tenthrow.com/places/)
 
 ---
 
-### 3. Europe's Electricity, Live
+### 3. Six polls say Americans have lost confidence in food safety
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://380kv.eu/">https://380kv.eu/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51106419">https://news.ycombinator.com/item?id=51106419</a></p>
-<p>Points: 98</p>
-<p># Comments: 14</p>
+<p>Article URL: <a href="https://www.marlerblog.com/case-news/six-polls-say-americans-have-lost-confidence-in-food-safety-project-2027-is-what-policymakers-can-do-about-it/">https://www.marlerblog.com/case-news/six-polls-say-americans-have-lost-confidence-in-food-safety-project-2027-is-what-policymakers-can-do-about-it/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51109633">https://news.ycombinator.com/item?id=51109633</a></p>
+<p>Points: 38</p>
+<p># Comments: 9</p>
 
-🔗 **Read more:** [https://380kv.eu/](https://380kv.eu/)
+🔗 **Read more:** [https://www.marlerblog.com/case-news/six-polls-say-americans-have-lost-confidence-in-food-safety-project-2027-is-what-policymakers-can-do-about-it/](https://www.marlerblog.com/case-news/six-polls-say-americans-have-lost-confidence-in-food-safety-project-2027-is-what-policymakers-can-do-about-it/)
 
 ---
 
-### 4. UK 'can't support' US strikes on Cuba, says Burnham
+### 4. US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+UN Secretary General António Guterres accused the US of breaching international law with the strike.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 5. UK 'can't support' US strikes on Cuba, says Burnham
 
 **Source:** BBC
 
@@ -71,7 +84,7 @@ The prime minister says the UK government has not seen evidence that would justi
 
 ---
 
-### 5. Snow and ice warnings for parts of UK as colder weather set to arrive
+### 6. Snow and ice warnings for parts of UK as colder weather set to arrive
 
 **Source:** BBC
 
@@ -84,55 +97,42 @@ Cold weather returns to the UK with a risk of ice and snow over the next few day
 
 ---
 
-### 6. Finland's president tells BBC how Putin apologised for downed Russian missile
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Alexander Stubb said it is "quite rare" for Vladimir Putin to issue such an apology.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba
+### 7. Over 5,700 people died trying to reach Spain this year, aid group says
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The statement, signed by each country&#039;s top diplomat, signals deepening ties amid growing global uncertainty.
+The Atlantic crossing has long stood as one of the world’s most lethal migration corridors.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss)
 
 ---
 
-### 8. UK PM ‘can’t support’ but avoids condemning US attack on Cuba
+### 8. Why a white man is fighting to keep a Caribbean island Black
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Burnham questions evidence to justify US strike as Russia and China stand firmly with their ally in Havana.
+A Bitcoin billionaire wants to build a private city covering almost 12% of the Caribbean island of Nevis.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/29/why-a-white-man-is-fighting-to-keep-a-caribbean-island-black?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/29/why-a-white-man-is-fighting-to-keep-a-caribbean-island-black?traffic_source=rss)
 
 ---
 
-### 9. Why has Trump accused Cuba of funding Black Lives Matter?
+### 9. Why has Trump attacked Cuba now?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The allegations hark back to Cold War-era accusations linking civil rights groups to communist influence, analysts say.
+Western allies say the US strike violates international law.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/why-has-trump-accused-cuba-of-funding-black-lives-matter?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/why-has-trump-accused-cuba-of-funding-black-lives-matter?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss](https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss)
 
 ---
 
@@ -146,32 +146,6 @@ The allegations hark back to Cold War-era accusations linking civil rights group
 Natural event: Severe Storms
 
 🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376)
-
----
-
-### 11. Prescribed Fire Rx Newton 0510, Newton, Texas
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375)
-
----
-
-### 12. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297)
 
 ---
 
