@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-29 13:44:03
+**Last Update:** 2026-12-29 17:17:54
 
 **Total News:** 12
 
-**Sources:** BBC, Hacker News, Al Jazeera, NASA
+**Sources:** Al Jazeera, NASA, Hacker News, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. LinkedIn is increasingly being used as a dating site
+### 1. Langlands reciprocity for GLₙ over number fields and Grand Riemann Hypothesis
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.semafor.com/article/12/28/2026/linkedin-is-increasingly-being-used-as-a-dating-site">https://www.semafor.com/article/12/28/2026/linkedin-is-increasingly-being-used-as-a-dating-site</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51100778">https://news.ycombinator.com/item?id=51100778</a></p>
-<p>Points: 19</p>
-<p># Comments: 8</p>
+<p>Article URL: <a href="https://github.com/constantterm/gln">https://github.com/constantterm/gln</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51102377">https://news.ycombinator.com/item?id=51102377</a></p>
+<p>Points: 15</p>
+<p># Comments: 3</p>
 
-🔗 **Read more:** [https://www.semafor.com/article/12/28/2026/linkedin-is-increasingly-being-used-as-a-dating-site](https://www.semafor.com/article/12/28/2026/linkedin-is-increasingly-being-used-as-a-dating-site)
+🔗 **Read more:** [https://github.com/constantterm/gln](https://github.com/constantterm/gln)
 
 ---
 
-### 2. Building a joyful and extensive font-testing machine
+### 2. Sony updates PlayStation privacy policy with AI rules users can't opt out of
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/">https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51100388">https://news.ycombinator.com/item?id=51100388</a></p>
-<p>Points: 12</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html">https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51102198">https://news.ycombinator.com/item?id=51102198</a></p>
+<p>Points: 245</p>
+<p># Comments: 148</p>
 
-🔗 **Read more:** [https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/](https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/)
+🔗 **Read more:** [https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html)
 
 ---
 
-### 3. rm -rf /usr (2011)
+### 3. Anthropic removes Claude feature that silently scanned your devices
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123">https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51099356">https://news.ycombinator.com/item?id=51099356</a></p>
-<p>Points: 86</p>
-<p># Comments: 30</p>
+<p>Article URL: <a href="https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner">https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51101985">https://news.ycombinator.com/item?id=51101985</a></p>
+<p>Points: 190</p>
+<p># Comments: 70</p>
 
-🔗 **Read more:** [https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123](https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123)
+🔗 **Read more:** [https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner)
 
 ---
 
@@ -84,55 +84,55 @@ The BBC's Tom Bateman explains what happens next after the US hit a Cuban milita
 
 ---
 
-### 6. Small boat arrivals fell in 2026 - what might be behind the drop?
+### 6. Discount retailer Poundstretcher on brink of administration
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The government says its strategy of going after people smugglers is working - opposition parties claim it is failing to "smash the gangs".
+The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Africa’s cocoa farmers should not foot Europe’s green bill
+### 7. Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-New EU rules demand proof of where cocoa was grown but do not require farmers to be paid for providing it.
+Kyiv and Moscow plan to exchange 700 prisoners each as Ukraine warns of another major attack before New Year&#039;s truce.
 
-🔗 **Read more:** [https://www.aljazeera.com/opinions/2026/12/29/africas-cocoa-farmers-should-not-foot-europes-green-bill?traffic_source=rss](https://www.aljazeera.com/opinions/2026/12/29/africas-cocoa-farmers-should-not-foot-europes-green-bill?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap?traffic_source=rss)
 
 ---
 
-### 8. Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace
+### 8. Israeli former PM Bennett submits bill to designate Qatar as ‘enemy state’
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Top officials accuse Washington of flouting international law and declare solidarity with Cuba after Havana strikes.
+Naftali Bennet claims Qatar is running a worldwide propaganda campaign against Israel, but offers no evidence.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/israeli-former-pm-bennett-submits-bill-to-designate-qatar-as-enemy-state?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/israeli-former-pm-bennett-submits-bill-to-designate-qatar-as-enemy-state?traffic_source=rss)
 
 ---
 
-### 9. Black Sun, Crusader cross: How far-right symbols spread across borders
+### 9. Avalanche kills four soldiers in Indian-administered Kashmir
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The far right has a shared set of symbols, drawn from Italian fascist slogans, Nazi imagery and Norse mythology.
+India&#039;s army says the soldiers were killed while on operational duty in Kupwara district on Monday.
 
-🔗 **Read more:** [https://www.aljazeera.com/features/longform/2026/12/29/black-sun-crusader-cross-how-far-right-symbols-spread-across-borders?traffic_source=rss](https://www.aljazeera.com/features/longform/2026/12/29/black-sun-crusader-cross-how-far-right-symbols-spread-across-borders?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/avalanche-kills-four-soldiers-in-indian-administered-kashmir?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/avalanche-kills-four-soldiers-in-indian-administered-kashmir?traffic_source=rss)
 
 ---
 
