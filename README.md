@@ -1,77 +1,64 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-29 06:11:45
+**Last Update:** 2026-12-29 08:17:02
 
 **Total News:** 12
 
-**Sources:** BBC, Al Jazeera, Hacker News, NASA
+**Sources:** BBC, NASA, Al Jazeera, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. Removing a fraud prevention test from Claude
+### 1. A rare look inside the shuttered San Francisco Centre mall
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude">https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51097445">https://news.ycombinator.com/item?id=51097445</a></p>
-<p>Points: 61</p>
-<p># Comments: 28</p>
+<p>Article URL: <a href="https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/">https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51098444">https://news.ycombinator.com/item?id=51098444</a></p>
+<p>Points: 27</p>
+<p># Comments: 10</p>
 
-🔗 **Read more:** [https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)
+🔗 **Read more:** [https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/](https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/)
 
 ---
 
-### 2. Humane
+### 2. DeFormer: Latent-Based Music Source Separation Beyond Four Stems
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.yanirnulman.com/humane">https://www.yanirnulman.com/humane</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51097400">https://news.ycombinator.com/item?id=51097400</a></p>
-<p>Points: 19</p>
-<p># Comments: 1</p>
+<p>Article URL: <a href="https://facebookresearch.github.io/DeFormer/">https://facebookresearch.github.io/DeFormer/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51098063">https://news.ycombinator.com/item?id=51098063</a></p>
+<p>Points: 11</p>
+<p># Comments: 2</p>
 
-🔗 **Read more:** [https://www.yanirnulman.com/humane](https://www.yanirnulman.com/humane)
+🔗 **Read more:** [https://facebookresearch.github.io/DeFormer/](https://facebookresearch.github.io/DeFormer/)
 
 ---
 
-### 3. The future of electronics is European: A sovereign factory in Hamburg [video]
+### 3. OpenRouter for Uncensored Models
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg">https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51097384">https://news.ycombinator.com/item?id=51097384</a></p>
-<p>Points: 25</p>
-<p># Comments: 11</p>
+<p>Article URL: <a href="https://openuncensored.com">https://openuncensored.com</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51097527">https://news.ycombinator.com/item?id=51097527</a></p>
+<p>Points: 48</p>
+<p># Comments: 32</p>
 
-🔗 **Read more:** [https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg](https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg)
-
----
-
-### 4. Trump said Cuba's drones and weapons were a threat - what do analysts believe?
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://openuncensored.com](https://openuncensored.com)
 
 ---
 
-### 5. 'It's bombs, not thunder': Cubans at home and abroad react
+### 4. 'It's bombs, not thunder': Cubans at home and abroad react
 
 **Source:** BBC
 
@@ -84,55 +71,68 @@ The Cuban government told its citizens to prepare for a possible US attack for y
 
 ---
 
-### 6. Trump chose a limited strike on Cuba - but what comes next is unclear
+### 5. Putin admits Russian cruise missile entered Finnish airspace
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.
+The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Thousands flee Sudan border fighting as Ethiopia tensions rise
+### 6. Special educational needs reform rollout 'patchy', minister says
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+Councils say a "chronic short supply" of speech and language therapists could undermine the plans.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqn00l7z008zo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqn00l7z008zo?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 7. UK watchdog warns consumers against sharing bank logins with AI agents
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-UN chief warns of &#039;devastating consequences&#039; if Sudan, Ethiopia and regional powers fail to end hostilities.
+The Financial Conduct Authority also warned tech firms they could face action if AI agents provide financial services.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss)
 
 ---
 
-### 8. Eastern Libya’s new military commander Saddam Haftar takes oath
+### 8. At least two dead, several missing in western Germany building collapse
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Eastern Libya’s new military commander Saddam Haftar takes oath
+Leverkusen fire department believes 16 people were in the building when it collapsed early on Monday.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss)
 
 ---
 
-### 9. What does the US stand to gain from attacking Cuba?
+### 9. Asia’s stock markets climb, shrugging off US strikes on Cuba
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Experts question Trump’s security rationale, pointing instead to US political and economic interests in Cuba.
+Stocks rise in Japan, South Korea, Taiwan and Hong Kong as investors brush off fallout from the attacks.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss)
 
 ---
 

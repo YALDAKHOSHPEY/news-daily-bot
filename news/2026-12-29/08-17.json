@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-29T08:17:02+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "BBC",
+        "NASA",
+        "Al Jazeera",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "A rare look inside the shuttered San Francisco Centre mall",
+            "description": "<p>Article URL: <a href=\"https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/\">https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51098444\">https://news.ycombinator.com/item?id=51098444</a></p>\n<p>Points: 27</p>\n<p># Comments: 10</p>",
+            "url": "https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/",
+            "published": "Tue, 29 Dec 2026 03:28:32 +0000",
+            "fetched": "2026-12-29T08:17:02+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+            "description": "<p>Article URL: <a href=\"https://facebookresearch.github.io/DeFormer/\">https://facebookresearch.github.io/DeFormer/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51098063\">https://news.ycombinator.com/item?id=51098063</a></p>\n<p>Points: 11</p>\n<p># Comments: 2</p>",
+            "url": "https://facebookresearch.github.io/DeFormer/",
+            "published": "Tue, 29 Dec 2026 02:34:20 +0000",
+            "fetched": "2026-12-29T08:17:02+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "OpenRouter for Uncensored Models",
+            "description": "<p>Article URL: <a href=\"https://openuncensored.com\">https://openuncensored.com</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51097527\">https://news.ycombinator.com/item?id=51097527</a></p>\n<p>Points: 48</p>\n<p># Comments: 32</p>",
+            "url": "https://openuncensored.com",
+            "published": "Tue, 29 Dec 2026 01:30:04 +0000",
+            "fetched": "2026-12-29T08:17:02+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "'It's bombs, not thunder': Cubans at home and abroad react",
+            "description": "The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow.",
+            "url": "https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 28 Dec 2026 20:14:24 GMT",
+            "fetched": "2026-12-29T08:17:02+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Putin admits Russian cruise missile entered Finnish airspace",
+            "description": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
+            "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 28 Dec 2026 20:03:17 GMT",
+            "fetched": "2026-12-29T08:17:02+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Special educational needs reform rollout 'patchy', minister says",
+            "description": "Councils say a \"chronic short supply\" of speech and language therapists could undermine the plans.",
+            "url": "https://www.bbc.co.uk/news/articles/cqn00l7z008zo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 29 Dec 2026 03:11:34 GMT",
+            "fetched": "2026-12-29T08:17:02+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "UK watchdog warns consumers against sharing bank logins with AI agents",
+            "description": "The Financial Conduct Authority also warned tech firms they could face action if AI agents provide financial services.",
+            "url": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss",
+            "published": "Tue, 29 Dec 2026 03:57:13 +0000",
+            "fetched": "2026-12-29T08:17:02+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "At least two dead, several missing in western Germany building collapse",
+            "description": "Leverkusen fire department believes 16 people were in the building when it collapsed early on Monday.",
+            "url": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss",
+            "published": "Tue, 29 Dec 2026 03:20:50 +0000",
+            "fetched": "2026-12-29T08:17:02+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Asia’s stock markets climb, shrugging off US strikes on Cuba",
+            "description": "Stocks rise in Japan, South Korea, Taiwan and Hong Kong as investors brush off fallout from the attacks.",
+            "url": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss",
+            "published": "Tue, 29 Dec 2026 02:30:44 +0000",
+            "fetched": "2026-12-29T08:17:02+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-29T08:17:02+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-29T08:17:02+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-29T08:17:02+03:30"
+        }
+    ]
+}
