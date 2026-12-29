@@ -1,138 +1,138 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-29 17:17:54
+**Last Update:** 2026-12-29 21:55:11
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, NASA, Hacker News, BBC
+**Sources:** Hacker News, NASA, BBC, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Langlands reciprocity for GLₙ over number fields and Grand Riemann Hypothesis
+### 1. The First Collisions for MD5 + SHA-1 and MD5 + SHA-0
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/constantterm/gln">https://github.com/constantterm/gln</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51102377">https://news.ycombinator.com/item?id=51102377</a></p>
-<p>Points: 15</p>
-<p># Comments: 3</p>
+<p>Article URL: <a href="https://github.com/kpdyer/dualcoll">https://github.com/kpdyer/dualcoll</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51107070">https://news.ycombinator.com/item?id=51107070</a></p>
+<p>Points: 4</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://github.com/constantterm/gln](https://github.com/constantterm/gln)
+🔗 **Read more:** [https://github.com/kpdyer/dualcoll](https://github.com/kpdyer/dualcoll)
 
 ---
 
-### 2. Sony updates PlayStation privacy policy with AI rules users can't opt out of
+### 2. I put a 2048 game in front of fake admin routes; bots play it
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html">https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51102198">https://news.ycombinator.com/item?id=51102198</a></p>
-<p>Points: 245</p>
-<p># Comments: 148</p>
+<p>Article URL: <a href="https://imasters.com/inteligencia-artificial/the-magician-who-fools-robots-how-i-turned-my-website-into-an-ai-trap">https://imasters.com/inteligencia-artificial/the-magician-who-fools-robots-how-i-turned-my-website-into-an-ai-trap</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51106526">https://news.ycombinator.com/item?id=51106526</a></p>
+<p>Points: 23</p>
+<p># Comments: 20</p>
 
-🔗 **Read more:** [https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html)
+🔗 **Read more:** [https://imasters.com/inteligencia-artificial/the-magician-who-fools-robots-how-i-turned-my-website-into-an-ai-trap](https://imasters.com/inteligencia-artificial/the-magician-who-fools-robots-how-i-turned-my-website-into-an-ai-trap)
 
 ---
 
-### 3. Anthropic removes Claude feature that silently scanned your devices
+### 3. Europe's Electricity, Live
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner">https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51101985">https://news.ycombinator.com/item?id=51101985</a></p>
-<p>Points: 190</p>
-<p># Comments: 70</p>
+<p>Article URL: <a href="https://380kv.eu/">https://380kv.eu/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51106419">https://news.ycombinator.com/item?id=51106419</a></p>
+<p>Points: 98</p>
+<p># Comments: 14</p>
 
-🔗 **Read more:** [https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner)
+🔗 **Read more:** [https://380kv.eu/](https://380kv.eu/)
 
 ---
 
-### 4. Trump said Cuba's drones and weapons were a threat - what do analysts believe?
+### 4. UK 'can't support' US strikes on Cuba, says Burnham
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.
+The prime minister says the UK government has not seen evidence that would justify the US's military action.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Bombs and severed ties: What's next after US strikes on Cuba?
+### 5. Snow and ice warnings for parts of UK as colder weather set to arrive
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.
+Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Discount retailer Poundstretcher on brink of administration
+### 6. Finland's president tells BBC how Putin apologised for downed Russian missile
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.
+Alexander Stubb said it is "quite rare" for Vladimir Putin to issue such an apology.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap
+### 7. Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Kyiv and Moscow plan to exchange 700 prisoners each as Ukraine warns of another major attack before New Year&#039;s truce.
+The statement, signed by each country&#039;s top diplomat, signals deepening ties amid growing global uncertainty.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss)
 
 ---
 
-### 8. Israeli former PM Bennett submits bill to designate Qatar as ‘enemy state’
+### 8. UK PM ‘can’t support’ but avoids condemning US attack on Cuba
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Naftali Bennet claims Qatar is running a worldwide propaganda campaign against Israel, but offers no evidence.
+Burnham questions evidence to justify US strike as Russia and China stand firmly with their ally in Havana.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/israeli-former-pm-bennett-submits-bill-to-designate-qatar-as-enemy-state?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/israeli-former-pm-bennett-submits-bill-to-designate-qatar-as-enemy-state?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss)
 
 ---
 
-### 9. Avalanche kills four soldiers in Indian-administered Kashmir
+### 9. Why has Trump accused Cuba of funding Black Lives Matter?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-India&#039;s army says the soldiers were killed while on operational duty in Kupwara district on Monday.
+The allegations hark back to Cold War-era accusations linking civil rights groups to communist influence, analysts say.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/avalanche-kills-four-soldiers-in-indian-administered-kashmir?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/avalanche-kills-four-soldiers-in-indian-administered-kashmir?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/why-has-trump-accused-cuba-of-funding-black-lives-matter?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/why-has-trump-accused-cuba-of-funding-black-lives-matter?traffic_source=rss)
 
 ---
 
