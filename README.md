@@ -1,138 +1,138 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-29 08:17:02
+**Last Update:** 2026-12-29 13:44:03
 
 **Total News:** 12
 
-**Sources:** BBC, NASA, Al Jazeera, Hacker News
+**Sources:** BBC, Hacker News, Al Jazeera, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. A rare look inside the shuttered San Francisco Centre mall
+### 1. LinkedIn is increasingly being used as a dating site
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/">https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51098444">https://news.ycombinator.com/item?id=51098444</a></p>
-<p>Points: 27</p>
-<p># Comments: 10</p>
+<p>Article URL: <a href="https://www.semafor.com/article/12/28/2026/linkedin-is-increasingly-being-used-as-a-dating-site">https://www.semafor.com/article/12/28/2026/linkedin-is-increasingly-being-used-as-a-dating-site</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51100778">https://news.ycombinator.com/item?id=51100778</a></p>
+<p>Points: 19</p>
+<p># Comments: 8</p>
 
-🔗 **Read more:** [https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/](https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/)
+🔗 **Read more:** [https://www.semafor.com/article/12/28/2026/linkedin-is-increasingly-being-used-as-a-dating-site](https://www.semafor.com/article/12/28/2026/linkedin-is-increasingly-being-used-as-a-dating-site)
 
 ---
 
-### 2. DeFormer: Latent-Based Music Source Separation Beyond Four Stems
+### 2. Building a joyful and extensive font-testing machine
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://facebookresearch.github.io/DeFormer/">https://facebookresearch.github.io/DeFormer/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51098063">https://news.ycombinator.com/item?id=51098063</a></p>
-<p>Points: 11</p>
-<p># Comments: 2</p>
+<p>Article URL: <a href="https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/">https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51100388">https://news.ycombinator.com/item?id=51100388</a></p>
+<p>Points: 12</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://facebookresearch.github.io/DeFormer/](https://facebookresearch.github.io/DeFormer/)
+🔗 **Read more:** [https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/](https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/)
 
 ---
 
-### 3. OpenRouter for Uncensored Models
+### 3. rm -rf /usr (2011)
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://openuncensored.com">https://openuncensored.com</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51097527">https://news.ycombinator.com/item?id=51097527</a></p>
-<p>Points: 48</p>
-<p># Comments: 32</p>
+<p>Article URL: <a href="https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123">https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51099356">https://news.ycombinator.com/item?id=51099356</a></p>
+<p>Points: 86</p>
+<p># Comments: 30</p>
 
-🔗 **Read more:** [https://openuncensored.com](https://openuncensored.com)
+🔗 **Read more:** [https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123](https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123)
 
 ---
 
-### 4. 'It's bombs, not thunder': Cubans at home and abroad react
+### 4. Trump said Cuba's drones and weapons were a threat - what do analysts believe?
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow.
+Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Putin admits Russian cruise missile entered Finnish airspace
+### 5. Bombs and severed ties: What's next after US strikes on Cuba?
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.
+The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Special educational needs reform rollout 'patchy', minister says
+### 6. Small boat arrivals fell in 2026 - what might be behind the drop?
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Councils say a "chronic short supply" of speech and language therapists could undermine the plans.
+The government says its strategy of going after people smugglers is working - opposition parties claim it is failing to "smash the gangs".
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqn00l7z008zo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqn00l7z008zo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. UK watchdog warns consumers against sharing bank logins with AI agents
+### 7. Africa’s cocoa farmers should not foot Europe’s green bill
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The Financial Conduct Authority also warned tech firms they could face action if AI agents provide financial services.
+New EU rules demand proof of where cocoa was grown but do not require farmers to be paid for providing it.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/opinions/2026/12/29/africas-cocoa-farmers-should-not-foot-europes-green-bill?traffic_source=rss](https://www.aljazeera.com/opinions/2026/12/29/africas-cocoa-farmers-should-not-foot-europes-green-bill?traffic_source=rss)
 
 ---
 
-### 8. At least two dead, several missing in western Germany building collapse
+### 8. Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Leverkusen fire department believes 16 people were in the building when it collapsed early on Monday.
+Top officials accuse Washington of flouting international law and declare solidarity with Cuba after Havana strikes.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss)
 
 ---
 
-### 9. Asia’s stock markets climb, shrugging off US strikes on Cuba
+### 9. Black Sun, Crusader cross: How far-right symbols spread across borders
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Stocks rise in Japan, South Korea, Taiwan and Hong Kong as investors brush off fallout from the attacks.
+The far right has a shared set of symbols, drawn from Italian fascist slogans, Nazi imagery and Norse mythology.
 
-🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/features/longform/2026/12/29/black-sun-crusader-cross-how-far-right-symbols-spread-across-borders?traffic_source=rss](https://www.aljazeera.com/features/longform/2026/12/29/black-sun-crusader-cross-how-far-right-symbols-spread-across-borders?traffic_source=rss)
 
 ---
 
