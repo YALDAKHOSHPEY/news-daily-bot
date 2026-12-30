@@ -1,139 +1,138 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-30 23:59:24
+**Last Update:** 2026-12-31 03:21:39
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, Hacker News, BBC, NASA
+**Sources:** NASA, BBC, Hacker News, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. RSS is the best social media network/platform/protocol, here's why
+### 1. How to Install Anubis on SteamOS
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html">https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51123718">https://news.ycombinator.com/item?id=51123718</a></p>
-<p>Points: 12</p>
-<p># Comments: 1</p>
+<p>Article URL: <a href="https://xeiaso.net/blog/2026/anubis-steam-deck/">https://xeiaso.net/blog/2026/anubis-steam-deck/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51125868">https://news.ycombinator.com/item?id=51125868</a></p>
+<p>Points: 22</p>
+<p># Comments: 8</p>
 
-🔗 **Read more:** [https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html)
+🔗 **Read more:** [https://xeiaso.net/blog/2026/anubis-steam-deck/](https://xeiaso.net/blog/2026/anubis-steam-deck/)
 
 ---
 
-### 2. Terminal Graphics Kit
+### 2. A Forge for Fossil Repositories
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.tgk.dev/">https://www.tgk.dev/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51123381">https://news.ycombinator.com/item?id=51123381</a></p>
-<p>Points: 3</p>
-<p># Comments: 1</p>
+<p>Article URL: <a href="https://zeitforge.app/r/dmestas/quarry">https://zeitforge.app/r/dmestas/quarry</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51125759">https://news.ycombinator.com/item?id=51125759</a></p>
+<p>Points: 5</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://www.tgk.dev/](https://www.tgk.dev/)
+🔗 **Read more:** [https://zeitforge.app/r/dmestas/quarry](https://zeitforge.app/r/dmestas/quarry)
 
 ---
 
-### 3. AI is going to kill us all
+### 3. NIST – Cryptographic Algorithm Transitions
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>I am having trouble understanding the constant fear mongering coming out of the top companies in the segment. During the last several months it has felt almost like a concerted effort to destroy the industry. The doom-and-gloom messaging from Anthropic, Meta and others gets amplified by the media, with outfits like CNBC dedicating entire days to telling the public everything is going to go to hell in a handbasket.<p>What's going on?<p>This does not at all echoing what I am seeing in the real world. Sure, it is and will be a massive change. And yet, humanity's path is paved with the corpses of those who have said the world would come to an end...and were wrong.<p>Just a couple of weeks ago I visited a friend who owns a company that, as he put it, would have gone out of business were it not for AI. They deal with old codebases, hardware and mechanical designs. The company was going out of business. He bought it, slimmed it down and had the remaining team fully embrace AI. Today it is thriving and growing. He told me it would have been impossible to rescue without AI.<p>The world was going to end in Y2K, the pandemic, when speed limits rose from 55 to 65, a few years ago due to global warning, when Trump got elected --twice-- and more. And all of these predictions and more have turned out to be absolute bullshit.<p>So, I ask, again, what's going on?<p>Is there an agenda that isn't obvious, 'cause the constant dose of "we are going to end the world, but we are not going to stop what we are doing" narratives being put out there is exhausting.</p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51123267">https://news.ycombinator.com/item?id=51123267</a></p>
-<p>Points: 10</p>
-<p># Comments: 5</p>
+<p>Article URL: <a href="https://csrc.nist.gov/projects/crypto-transitions">https://csrc.nist.gov/projects/crypto-transitions</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51125724">https://news.ycombinator.com/item?id=51125724</a></p>
+<p>Points: 106</p>
+<p># Comments: 23</p>
 
-🔗 **Read more:** [https://news.ycombinator.com/item?id=51123267](https://news.ycombinator.com/item?id=51123267)
+🔗 **Read more:** [https://csrc.nist.gov/projects/crypto-transitions](https://csrc.nist.gov/projects/crypto-transitions)
 
 ---
 
-### 4. Cuba 'will not kneel before the empire', President Díaz-Canel says
+### 4. Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.
+Also being recognised are Winter Olympians, comedian Sarah Millican, and campaigners for social media restrictions for under-16s.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack
+### 5. Mums who pushed for online safety changes get New Year Honours
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.
+Ruth Moss, Lorin LaFave Gordon and Kim Campbell have been awarded MBEs for their services to children's online safety.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Russia and Ukraine carry out deadly strikes ahead of new year ceasefire
+### 6. Second 48-hour ceasefire between Ukraine and Russia takes effect
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.
+The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. In Lebanon’s capital, one crisis bleeds into the next
+### 7. Israeli president condemns racism after attacks on Palestinian citizens
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Ali Hashem was hoping for a quiet evening. The chaos that unfolded highlighted the country Lebanon has turned into.
+Herzog tells Palestinian citizens of Israel that there is ‘zero tolerance’ for racism in any form.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/30/in-lebanons-capital-one-crisis-bleeds-into-the-next?traffic_source=rss](https://www.aljazeera.com/news/2026/12/30/in-lebanons-capital-one-crisis-bleeds-into-the-next?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss](https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss)
 
 ---
 
-### 8. Jerusalem Daily: Israel joins UNICEF after killing children in Gaza
+### 8. Liverpool come back to rout 10-man Aston Villa 5-2 in thriller
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Israel is set to join UNICEF’s Executive Board despite its military killing more than 20,000 Palestinian children in Gaz
+Liverpool were 2-0 down at Villa Park after 26 minutes but were revitalised by Mings&#039;s dismissal late in the first half.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_music-dnrbltn-261230-takieddiner-jerusalem_daily-301226?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_music-dnrbltn-261230-takieddiner-jerusalem_daily-301226?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller?traffic_source=rss)
 
 ---
 
-### 9. Trump’s proposed Somalia remittance ban threatens a vital lifeline
+### 9. How are Cubans reacting to the US attack on Havana?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Somalia received $3.13 billion in remittances in 2025, supporting families through decades of conflict.
+Cuban leaders rally against US attacks, call for unity as uncertainty lingers over capital.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss](https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss)
 
 ---
 

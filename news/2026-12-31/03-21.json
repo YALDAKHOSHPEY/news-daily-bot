@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-31T03:21:39+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "BBC",
+        "Hacker News",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "How to Install Anubis on SteamOS",
+            "description": "<p>Article URL: <a href=\"https://xeiaso.net/blog/2026/anubis-steam-deck/\">https://xeiaso.net/blog/2026/anubis-steam-deck/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51125868\">https://news.ycombinator.com/item?id=51125868</a></p>\n<p>Points: 22</p>\n<p># Comments: 8</p>",
+            "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+            "published": "Wed, 30 Dec 2026 23:00:52 +0000",
+            "fetched": "2026-12-31T03:21:39+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "A Forge for Fossil Repositories",
+            "description": "<p>Article URL: <a href=\"https://zeitforge.app/r/dmestas/quarry\">https://zeitforge.app/r/dmestas/quarry</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51125759\">https://news.ycombinator.com/item?id=51125759</a></p>\n<p>Points: 5</p>\n<p># Comments: 0</p>",
+            "url": "https://zeitforge.app/r/dmestas/quarry",
+            "published": "Wed, 30 Dec 2026 22:50:20 +0000",
+            "fetched": "2026-12-31T03:21:39+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "NIST – Cryptographic Algorithm Transitions",
+            "description": "<p>Article URL: <a href=\"https://csrc.nist.gov/projects/crypto-transitions\">https://csrc.nist.gov/projects/crypto-transitions</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51125724\">https://news.ycombinator.com/item?id=51125724</a></p>\n<p>Points: 106</p>\n<p># Comments: 23</p>",
+            "url": "https://csrc.nist.gov/projects/crypto-transitions",
+            "published": "Wed, 30 Dec 2026 22:47:32 +0000",
+            "fetched": "2026-12-31T03:21:39+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
+            "description": "Also being recognised are Winter Olympians, comedian Sarah Millican, and campaigners for social media restrictions for under-16s.",
+            "url": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 30 Dec 2026 22:30:05 GMT",
+            "fetched": "2026-12-31T03:21:39+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Mums who pushed for online safety changes get New Year Honours",
+            "description": "Ruth Moss, Lorin LaFave Gordon and Kim Campbell have been awarded MBEs for their services to children's online safety.",
+            "url": "https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 30 Dec 2026 22:32:39 GMT",
+            "fetched": "2026-12-31T03:21:39+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+            "description": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+            "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 30 Dec 2026 21:03:27 GMT",
+            "fetched": "2026-12-31T03:21:39+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Israeli president condemns racism after attacks on Palestinian citizens",
+            "description": "Herzog tells Palestinian citizens of Israel that there is ‘zero tolerance’ for racism in any form.",
+            "url": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
+            "published": "Wed, 30 Dec 2026 23:29:19 +0000",
+            "fetched": "2026-12-31T03:21:39+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Liverpool come back to rout 10-man Aston Villa 5-2 in thriller",
+            "description": "Liverpool were 2-0 down at Villa Park after 26 minutes but were revitalised by Mings&#039;s dismissal late in the first half.",
+            "url": "https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller?traffic_source=rss",
+            "published": "Wed, 30 Dec 2026 22:46:57 +0000",
+            "fetched": "2026-12-31T03:21:39+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "How are Cubans reacting to the US attack on Havana?",
+            "description": "Cuban leaders rally against US attacks, call for unity as uncertainty lingers over capital.",
+            "url": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss",
+            "published": "Wed, 30 Dec 2026 22:42:02 +0000",
+            "fetched": "2026-12-31T03:21:39+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-31T03:21:39+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-31T03:21:39+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-31T03:21:39+03:30"
+        }
+    ]
+}
