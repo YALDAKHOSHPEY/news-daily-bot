@@ -1,10 +1,10 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-30 03:30:22
+**Last Update:** 2026-12-30 05:30:08
 
 **Total News:** 9
 
-**Sources:** NASA, Al Jazeera, BBC
+**Sources:** BBC, NASA, Al Jazeera
 
 ---
 
@@ -36,55 +36,55 @@ The prime minister says the UK government has not seen evidence that would justi
 
 ---
 
-### 3. Snow and ice warnings for parts of UK as colder weather set to arrive
+### 3. Google says cutting-edge AI code stolen in Christmas hack
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.
+The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.
 
-🔗 **Read more:** [https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 4. What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?
+### 4. US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Both officials play distinct but significant roles in shaping the strategy, diplomacy and consequences of an attack.
+The US Department of Justice has accused Walid Badih El Hage of bribery to acquire contracts during Maduro&#039;s tenure.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss](https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss)
 
 ---
 
-### 5. Iran warns Seoul over expanding naval operations near Strait of Hormuz
+### 5. Muslims in German town to lose prayer space after AfD resolution
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-South Korea&#039;s parliament voted to extend its naval unit&#039;s mandate to waters south of Oman to aid ship transits.
+Velten&#039;s Muslim and Christian leaders criticise the town council&#039;s decision to drop the group&#039;s prayer lease.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/30/muslims-in-german-town-to-lose-prayer-space-after-afd-resolution?traffic_source=rss](https://www.aljazeera.com/news/2026/12/30/muslims-in-german-town-to-lose-prayer-space-after-afd-resolution?traffic_source=rss)
 
 ---
 
-### 6. Zelenskyy warns Russia planning significant New Year’s Eve missile attack
+### 6. ‘Keeps hope alive’: A year of seeking accountability for US foreign policy
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Ukraine says Moscow has about 70 missiles ready before a New Year truce as Kyiv urges residents to stock up on water.
+As 2026 saw escalations of US military actions abroad, some groups have pursued domestic justice.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy?traffic_source=rss](https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy?traffic_source=rss)
 
 ---
 

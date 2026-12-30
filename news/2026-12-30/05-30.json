@@ -1,0 +1,93 @@
+{
+    "update_time": "2026-12-30T05:30:08+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 9,
+    "sources_used": [
+        "BBC",
+        "NASA",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+            "description": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+            "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 30 Dec 2026 01:21:28 GMT",
+            "fetched": "2026-12-30T05:30:08+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "UK 'can't support' US strikes on Cuba, says Burnham",
+            "description": "The prime minister says the UK government has not seen evidence that would justify the US's military action.",
+            "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 29 Dec 2026 15:51:58 GMT",
+            "fetched": "2026-12-30T05:30:08+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Google says cutting-edge AI code stolen in Christmas hack",
+            "description": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+            "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 30 Dec 2026 01:21:01 GMT",
+            "fetched": "2026-12-30T05:30:08+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
+            "description": "The US Department of Justice has accused Walid Badih El Hage of bribery to acquire contracts during Maduro&#039;s tenure.",
+            "url": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
+            "published": "Wed, 30 Dec 2026 01:13:25 +0000",
+            "fetched": "2026-12-30T05:30:08+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Muslims in German town to lose prayer space after AfD resolution",
+            "description": "Velten&#039;s Muslim and Christian leaders criticise the town council&#039;s decision to drop the group&#039;s prayer lease.",
+            "url": "https://www.aljazeera.com/news/2026/12/30/muslims-in-german-town-to-lose-prayer-space-after-afd-resolution?traffic_source=rss",
+            "published": "Wed, 30 Dec 2026 00:56:56 +0000",
+            "fetched": "2026-12-30T05:30:08+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "‘Keeps hope alive’: A year of seeking accountability for US foreign policy",
+            "description": "As 2026 saw escalations of US military actions abroad, some groups have pursued domestic justice.",
+            "url": "https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy?traffic_source=rss",
+            "published": "Wed, 30 Dec 2026 00:45:12 +0000",
+            "fetched": "2026-12-30T05:30:08+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-30T05:30:08+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-30T05:30:08+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-30T05:30:08+03:30"
+        }
+    ]
+}
