@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-30T13:09:31+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "Hacker News",
+        "NASA",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "A fast, formally verified, and trustworthy Wasm compiler",
+            "description": "<p>Article URL: <a href=\"https://arxiv.org/abs/2612.42643\">https://arxiv.org/abs/2612.42643</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51115843\">https://news.ycombinator.com/item?id=51115843</a></p>\n<p>Points: 29</p>\n<p># Comments: 3</p>",
+            "url": "https://arxiv.org/abs/2612.42643",
+            "published": "Wed, 30 Dec 2026 07:55:12 +0000",
+            "fetched": "2026-12-30T13:09:31+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Surging electricity investment is transforming life in the global south",
+            "description": "<p>Article URL: <a href=\"https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south\">https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51115743\">https://news.ycombinator.com/item?id=51115743</a></p>\n<p>Points: 48</p>\n<p># Comments: 30</p>",
+            "url": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
+            "published": "Wed, 30 Dec 2026 07:44:12 +0000",
+            "fetched": "2026-12-30T13:09:31+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Beating Neural Nets with Code",
+            "description": "<p>Article URL: <a href=\"https://trinkle23897.github.io/beating-neural-nets/\">https://trinkle23897.github.io/beating-neural-nets/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51115249\">https://news.ycombinator.com/item?id=51115249</a></p>\n<p>Points: 90</p>\n<p># Comments: 23</p>",
+            "url": "https://trinkle23897.github.io/beating-neural-nets/",
+            "published": "Wed, 30 Dec 2026 06:35:19 +0000",
+            "fetched": "2026-12-30T13:09:31+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+            "description": "The strikes have drawn fierce international criticism, with UN chief Guterres saying they were in \"violation of international law\".",
+            "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 30 Dec 2026 07:34:28 GMT",
+            "fetched": "2026-12-30T13:09:31+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Cuba backlash at UN meeting puts distance between US and European allies",
+            "description": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+            "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 30 Dec 2026 01:33:11 GMT",
+            "fetched": "2026-12-30T13:09:31+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Cubans tell of anxiety over what could follow US strike but voice mixed views of regime",
+            "description": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+            "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 29 Dec 2026 21:34:32 GMT",
+            "fetched": "2026-12-30T13:09:31+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "UN warns heavy rain worsening Gaza crisis as tents flood for second day",
+            "description": "Flooding at 16 displacement sites affects more than 3,100 people as crews struggle with shortages of pumps and fuel.",
+            "url": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss",
+            "published": "Wed, 30 Dec 2026 09:16:55 +0000",
+            "fetched": "2026-12-30T13:09:31+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Russian attacks on Ukraine kill at least one, trap miners underground",
+            "description": "Russian attacks cause power cuts in Kyiv, nine other regions, hours before a New Year ceasefire is set to take effect.",
+            "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
+            "published": "Wed, 30 Dec 2026 09:10:03 +0000",
+            "fetched": "2026-12-30T13:09:31+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Mongolia names 11-year-old boy as its highest Buddhist leader",
+            "description": "An 11-year-old boy has been enthroned as Mongolia’s most senior Buddhist leader.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/mongolia-names-11-year-old-boy-as-its-highest-buddhist-leader?traffic_source=rss",
+            "published": "Wed, 30 Dec 2026 09:00:49 +0000",
+            "fetched": "2026-12-30T13:09:31+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-30T13:09:31+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-30T13:09:31+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-30T13:09:31+03:30"
+        }
+    ]
+}

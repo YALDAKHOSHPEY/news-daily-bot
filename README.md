@@ -1,71 +1,71 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-30 09:04:30
+**Last Update:** 2026-12-30 13:09:31
 
 **Total News:** 12
 
-**Sources:** NASA, BBC, Hacker News, Al Jazeera
+**Sources:** Al Jazeera, Hacker News, NASA, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Claude Opus 5.6 silently sabotaged project over its own ethical judgments
+### 1. A fast, formally verified, and trustworthy Wasm compiler
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://twitter.com/GeorgeLubaretsi/status/2138044288638337072">https://twitter.com/GeorgeLubaretsi/status/2138044288638337072</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51114459">https://news.ycombinator.com/item?id=51114459</a></p>
-<p>Points: 24</p>
-<p># Comments: 7</p>
+<p>Article URL: <a href="https://arxiv.org/abs/2612.42643">https://arxiv.org/abs/2612.42643</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51115843">https://news.ycombinator.com/item?id=51115843</a></p>
+<p>Points: 29</p>
+<p># Comments: 3</p>
 
-🔗 **Read more:** [https://twitter.com/GeorgeLubaretsi/status/2138044288638337072](https://twitter.com/GeorgeLubaretsi/status/2138044288638337072)
+🔗 **Read more:** [https://arxiv.org/abs/2612.42643](https://arxiv.org/abs/2612.42643)
 
 ---
 
-### 2. I Can't Afford to Quit Facebook
+### 2. Surging electricity investment is transforming life in the global south
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/">https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51114340">https://news.ycombinator.com/item?id=51114340</a></p>
-<p>Points: 49</p>
-<p># Comments: 42</p>
+<p>Article URL: <a href="https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south">https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51115743">https://news.ycombinator.com/item?id=51115743</a></p>
+<p>Points: 48</p>
+<p># Comments: 30</p>
 
-🔗 **Read more:** [https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/](https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/)
+🔗 **Read more:** [https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south](https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south)
 
 ---
 
-### 3. France's National Assembly website defaced
+### 3. Beating Neural Nets with Code
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.assemblee-nationale.fr/">https://www.assemblee-nationale.fr/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51114179">https://news.ycombinator.com/item?id=51114179</a></p>
-<p>Points: 34</p>
-<p># Comments: 7</p>
+<p>Article URL: <a href="https://trinkle23897.github.io/beating-neural-nets/">https://trinkle23897.github.io/beating-neural-nets/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51115249">https://news.ycombinator.com/item?id=51115249</a></p>
+<p>Points: 90</p>
+<p># Comments: 23</p>
 
-🔗 **Read more:** [https://www.assemblee-nationale.fr/](https://www.assemblee-nationale.fr/)
+🔗 **Read more:** [https://trinkle23897.github.io/beating-neural-nets/](https://trinkle23897.github.io/beating-neural-nets/)
 
 ---
 
-### 4. Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN
+### 4. Trump says US talking to Cuba 'on daily basis' after strikes
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.
+The strikes have drawn fierce international criticism, with UN chief Guterres saying they were in "violation of international law".
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss)
 
@@ -84,7 +84,7 @@ The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distan
 
 ---
 
-### 6. Cubans tell of anxiety and fears over what could follow US strikes
+### 6. Cubans tell of anxiety over what could follow US strike but voice mixed views of regime
 
 **Source:** BBC
 
@@ -97,42 +97,42 @@ The US strike on a Havana shipyard has left Cubans feeling uncertain about what 
 
 ---
 
-### 7. North Korea stole record $7bn in crypto in 2026, Seoul spy agency says
+### 7. UN warns heavy rain worsening Gaza crisis as tents flood for second day
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The record haul includes October’s Binance heist, as South Korea&#039;s spy agency warns of AI-driven attacks next year.
+Flooding at 16 displacement sites affects more than 3,100 people as crews struggle with shortages of pumps and fuel.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss](https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss](https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss)
 
 ---
 
-### 8. At least 41 killed in truck crash in central Nigeria
+### 8. Russian attacks on Ukraine kill at least one, trap miners underground
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-At least 41 people have been killed after a truck carrying livestock, goods and more than 100 people crashed.
+Russian attacks cause power cuts in Kyiv, nine other regions, hours before a New Year ceasefire is set to take effect.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/30/at-least-41-killed-in-truck-crash-in-central-nigeria?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/30/at-least-41-killed-in-truck-crash-in-central-nigeria?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss](https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss)
 
 ---
 
-### 9. Two F-16 fighter jets collide on tarmac at US airport in Arizona
+### 9. Mongolia names 11-year-old boy as its highest Buddhist leader
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-US Air Force says both pilots escaped with no apparent injuries after one F-16 rear-ended another on the ground.
+An 11-year-old boy has been enthroned as Mongolia’s most senior Buddhist leader.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/30/two-f-16-fighter-jets-collide-on-tarmac-at-us-airport-in-arizona?traffic_source=rss](https://www.aljazeera.com/news/2026/12/30/two-f-16-fighter-jets-collide-on-tarmac-at-us-airport-in-arizona?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/30/mongolia-names-11-year-old-boy-as-its-highest-buddhist-leader?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/30/mongolia-names-11-year-old-boy-as-its-highest-buddhist-leader?traffic_source=rss)
 
 ---
 
