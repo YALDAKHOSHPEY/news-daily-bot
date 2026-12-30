@@ -1,60 +1,61 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-30 21:21:44
+**Last Update:** 2026-12-30 23:59:24
 
 **Total News:** 12
 
-**Sources:** Hacker News, Al Jazeera, BBC, NASA
+**Sources:** Al Jazeera, Hacker News, BBC, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. 'Artificial' Is the True, Terrifying Sequel to 'The Social Network'
+### 1. RSS is the best social media network/platform/protocol, here's why
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.gq.com/story/artificial-movie-the-social-network">https://www.gq.com/story/artificial-movie-the-social-network</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51121539">https://news.ycombinator.com/item?id=51121539</a></p>
-<p>Points: 7</p>
-<p># Comments: 0</p>
-
-🔗 **Read more:** [https://www.gq.com/story/artificial-movie-the-social-network](https://www.gq.com/story/artificial-movie-the-social-network)
-
----
-
-### 2. Embracing USB-C
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://chuck.is/usb-c/">https://chuck.is/usb-c/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51121362">https://news.ycombinator.com/item?id=51121362</a></p>
-<p>Points: 22</p>
+<p>Article URL: <a href="https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html">https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51123718">https://news.ycombinator.com/item?id=51123718</a></p>
+<p>Points: 12</p>
 <p># Comments: 1</p>
 
-🔗 **Read more:** [https://chuck.is/usb-c/](https://chuck.is/usb-c/)
+🔗 **Read more:** [https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html)
 
 ---
 
-### 3. Ladybird is now available for Windows
+### 2. Terminal Graphics Kit
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://ladybird.org/posts/windows-alpha/">https://ladybird.org/posts/windows-alpha/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51120999">https://news.ycombinator.com/item?id=51120999</a></p>
-<p>Points: 267</p>
-<p># Comments: 98</p>
+<p>Article URL: <a href="https://www.tgk.dev/">https://www.tgk.dev/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51123381">https://news.ycombinator.com/item?id=51123381</a></p>
+<p>Points: 3</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://ladybird.org/posts/windows-alpha/](https://ladybird.org/posts/windows-alpha/)
+🔗 **Read more:** [https://www.tgk.dev/](https://www.tgk.dev/)
+
+---
+
+### 3. AI is going to kill us all
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>I am having trouble understanding the constant fear mongering coming out of the top companies in the segment. During the last several months it has felt almost like a concerted effort to destroy the industry. The doom-and-gloom messaging from Anthropic, Meta and others gets amplified by the media, with outfits like CNBC dedicating entire days to telling the public everything is going to go to hell in a handbasket.<p>What's going on?<p>This does not at all echoing what I am seeing in the real world. Sure, it is and will be a massive change. And yet, humanity's path is paved with the corpses of those who have said the world would come to an end...and were wrong.<p>Just a couple of weeks ago I visited a friend who owns a company that, as he put it, would have gone out of business were it not for AI. They deal with old codebases, hardware and mechanical designs. The company was going out of business. He bought it, slimmed it down and had the remaining team fully embrace AI. Today it is thriving and growing. He told me it would have been impossible to rescue without AI.<p>The world was going to end in Y2K, the pandemic, when speed limits rose from 55 to 65, a few years ago due to global warning, when Trump got elected --twice-- and more. And all of these predictions and more have turned out to be absolute bullshit.<p>So, I ask, again, what's going on?<p>Is there an agenda that isn't obvious, 'cause the constant dose of "we are going to end the world, but we are not going to stop what we are doing" narratives being put out there is exhausting.</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51123267">https://news.ycombinator.com/item?id=51123267</a></p>
+<p>Points: 10</p>
+<p># Comments: 5</p>
+
+🔗 **Read more:** [https://news.ycombinator.com/item?id=51123267](https://news.ycombinator.com/item?id=51123267)
 
 ---
 
@@ -71,7 +72,7 @@ The Cuban president strikes a defiant note two days after the US military launch
 
 ---
 
-### 5. Analysis: Vance and Rubio navigate 2028 tightrope after Cuba attack
+### 5. Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack
 
 **Source:** BBC
 
@@ -97,42 +98,42 @@ The attacks took place as a large prisoner exchange between Moscow and Kyiv was 
 
 ---
 
-### 7. Spain’s king nominates right-wing leader to face parliamentary PM vote
+### 7. In Lebanon’s capital, one crisis bleeds into the next
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The leader of the far-right Vox party has pledged its full support for the right-wing People’s Party&#039;s candidate.
+Ali Hashem was hoping for a quiet evening. The chaos that unfolded highlighted the country Lebanon has turned into.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote?traffic_source=rss](https://www.aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/30/in-lebanons-capital-one-crisis-bleeds-into-the-next?traffic_source=rss](https://www.aljazeera.com/news/2026/12/30/in-lebanons-capital-one-crisis-bleeds-into-the-next?traffic_source=rss)
 
 ---
 
-### 8. Aston Villa vs Liverpool LIVE: Premier League
+### 8. Jerusalem Daily: Israel joins UNICEF after killing children in Gaza
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Follow updates from the Premier League clash, including the build-up, analysis, and live text commentary of the game.
+Israel is set to join UNICEF’s Executive Board despite its military killing more than 20,000 Palestinian children in Gaz
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/liveblog/2026/12/30/aston-villa-vs-liverpool-live-premier-league?traffic_source=rss](https://www.aljazeera.com/sports/liveblog/2026/12/30/aston-villa-vs-liverpool-live-premier-league?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_music-dnrbltn-261230-takieddiner-jerusalem_daily-301226?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_music-dnrbltn-261230-takieddiner-jerusalem_daily-301226?traffic_source=rss)
 
 ---
 
-### 9. Record crises, eroding rules: Is the world becoming more unstable?
+### 9. Trump’s proposed Somalia remittance ban threatens a vital lifeline
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-After a year of record-breaking humanitarian crises, experts talk peace, politics and the laws of war.
+Somalia received $3.13 billion in remittances in 2025, supporting families through decades of conflict.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/30/record-crises-eroding-rules-is-the-world-becoming-more-unstable?traffic_source=rss](https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/30/record-crises-eroding-rules-is-the-world-becoming-more-unstable?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss)
 
 ---
 

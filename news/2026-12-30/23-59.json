@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-30T23:59:24+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "Hacker News",
+        "BBC",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "RSS is the best social media network/platform/protocol, here's why",
+            "description": "<p>Article URL: <a href=\"https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html\">https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51123718\">https://news.ycombinator.com/item?id=51123718</a></p>\n<p>Points: 12</p>\n<p># Comments: 1</p>",
+            "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+            "published": "Wed, 30 Dec 2026 20:12:23 +0000",
+            "fetched": "2026-12-30T23:59:24+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Terminal Graphics Kit",
+            "description": "<p>Article URL: <a href=\"https://www.tgk.dev/\">https://www.tgk.dev/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51123381\">https://news.ycombinator.com/item?id=51123381</a></p>\n<p>Points: 3</p>\n<p># Comments: 1</p>",
+            "url": "https://www.tgk.dev/",
+            "published": "Wed, 30 Dec 2026 19:51:05 +0000",
+            "fetched": "2026-12-30T23:59:24+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "AI is going to kill us all",
+            "description": "<p>I am having trouble understanding the constant fear mongering coming out of the top companies in the segment. During the last several months it has felt almost like a concerted effort to destroy the industry. The doom-and-gloom messaging from Anthropic, Meta and others gets amplified by the media, with outfits like CNBC dedicating entire days to telling the public everything is going to go to hell in a handbasket.<p>What's going on?<p>This does not at all echoing what I am seeing in the real world. Sure, it is and will be a massive change. And yet, humanity's path is paved with the corpses of those who have said the world would come to an end...and were wrong.<p>Just a couple of weeks ago I visited a friend who owns a company that, as he put it, would have gone out of business were it not for AI. They deal with old codebases, hardware and mechanical designs. The company was going out of business. He bought it, slimmed it down and had the remaining team fully embrace AI. Today it is thriving and growing. He told me it would have been impossible to rescue without AI.<p>The world was going to end in Y2K, the pandemic, when speed limits rose from 55 to 65, a few years ago due to global warning, when Trump got elected --twice-- and more. And all of these predictions and more have turned out to be absolute bullshit.<p>So, I ask, again, what's going on?<p>Is there an agenda that isn't obvious, 'cause the constant dose of \"we are going to end the world, but we are not going to stop what we are doing\" narratives being put out there is exhausting.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51123267\">https://news.ycombinator.com/item?id=51123267</a></p>\n<p>Points: 10</p>\n<p># Comments: 5</p>",
+            "url": "https://news.ycombinator.com/item?id=51123267",
+            "published": "Wed, 30 Dec 2026 19:44:03 +0000",
+            "fetched": "2026-12-30T23:59:24+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+            "description": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+            "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 30 Dec 2026 16:12:12 GMT",
+            "fetched": "2026-12-30T23:59:24+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+            "description": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+            "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 30 Dec 2026 18:49:24 GMT",
+            "fetched": "2026-12-30T23:59:24+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+            "description": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
+            "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 30 Dec 2026 17:46:28 GMT",
+            "fetched": "2026-12-30T23:59:24+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "In Lebanon’s capital, one crisis bleeds into the next",
+            "description": "Ali Hashem was hoping for a quiet evening. The chaos that unfolded highlighted the country Lebanon has turned into.",
+            "url": "https://www.aljazeera.com/news/2026/12/30/in-lebanons-capital-one-crisis-bleeds-into-the-next?traffic_source=rss",
+            "published": "Wed, 30 Dec 2026 19:59:29 +0000",
+            "fetched": "2026-12-30T23:59:24+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Jerusalem Daily: Israel joins UNICEF after killing children in Gaza",
+            "description": "Israel is set to join UNICEF’s Executive Board despite its military killing more than 20,000 Palestinian children in Gaz",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_music-dnrbltn-261230-takieddiner-jerusalem_daily-301226?traffic_source=rss",
+            "published": "Wed, 30 Dec 2026 19:32:35 +0000",
+            "fetched": "2026-12-30T23:59:24+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Trump’s proposed Somalia remittance ban threatens a vital lifeline",
+            "description": "Somalia received $3.13 billion in remittances in 2025, supporting families through decades of conflict.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss",
+            "published": "Wed, 30 Dec 2026 19:21:54 +0000",
+            "fetched": "2026-12-30T23:59:24+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-30T23:59:24+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-30T23:59:24+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-30T23:59:24+03:30"
+        }
+    ]
+}
