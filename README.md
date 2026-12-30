@@ -1,86 +1,86 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-30 16:53:04
+**Last Update:** 2026-12-30 21:21:44
 
 **Total News:** 12
 
-**Sources:** NASA, Hacker News, BBC, Al Jazeera
+**Sources:** Hacker News, Al Jazeera, BBC, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. The end of coding, and the beginning of doing
+### 1. 'Artificial' Is the True, Terrifying Sequel to 'The Social Network'
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/">https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51118354">https://news.ycombinator.com/item?id=51118354</a></p>
-<p>Points: 6</p>
-<p># Comments: 2</p>
+<p>Article URL: <a href="https://www.gq.com/story/artificial-movie-the-social-network">https://www.gq.com/story/artificial-movie-the-social-network</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51121539">https://news.ycombinator.com/item?id=51121539</a></p>
+<p>Points: 7</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/](https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/)
+🔗 **Read more:** [https://www.gq.com/story/artificial-movie-the-social-network](https://www.gq.com/story/artificial-movie-the-social-network)
 
 ---
 
-### 2. Show HN: Websites that closed for the holidays for security reasons
+### 2. Embracing USB-C
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.adriankrebs.ch/blog/holiday-shutdowns/">https://www.adriankrebs.ch/blog/holiday-shutdowns/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51117176">https://news.ycombinator.com/item?id=51117176</a></p>
-<p>Points: 96</p>
-<p># Comments: 61</p>
+<p>Article URL: <a href="https://chuck.is/usb-c/">https://chuck.is/usb-c/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51121362">https://news.ycombinator.com/item?id=51121362</a></p>
+<p>Points: 22</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://www.adriankrebs.ch/blog/holiday-shutdowns/](https://www.adriankrebs.ch/blog/holiday-shutdowns/)
+🔗 **Read more:** [https://chuck.is/usb-c/](https://chuck.is/usb-c/)
 
 ---
 
-### 3. A fast, formally verified, and trustworthy Wasm compiler
+### 3. Ladybird is now available for Windows
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://arxiv.org/abs/2612.42643">https://arxiv.org/abs/2612.42643</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51115843">https://news.ycombinator.com/item?id=51115843</a></p>
-<p>Points: 101</p>
-<p># Comments: 37</p>
+<p>Article URL: <a href="https://ladybird.org/posts/windows-alpha/">https://ladybird.org/posts/windows-alpha/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51120999">https://news.ycombinator.com/item?id=51120999</a></p>
+<p>Points: 267</p>
+<p># Comments: 98</p>
 
-🔗 **Read more:** [https://arxiv.org/abs/2612.42643](https://arxiv.org/abs/2612.42643)
+🔗 **Read more:** [https://ladybird.org/posts/windows-alpha/](https://ladybird.org/posts/windows-alpha/)
 
 ---
 
-### 4. Trump says US talking to Cuba 'on daily basis' after strikes
+### 4. Cuba 'will not kneel before the empire', President Díaz-Canel says
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The attack has drawn international criticism, with UN chief Guterres saying it was in "violation of international law".
+The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Watch: How people in Cuba feel after US attack
+### 5. Analysis: Vance and Rubio navigate 2028 tightrope after Cuba attack
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Trump announced on Monday that US forces had launched "a precision strike" on a shipyard in Havana.
+The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c3qjjd9y514eo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c3qjjd9y514eo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss)
 
 ---
 
@@ -97,42 +97,42 @@ The attacks took place as a large prisoner exchange between Moscow and Kyiv was 
 
 ---
 
-### 7. How 2027 will be ‘year of the machines’ with fewer jobs for Brits: Report
+### 7. Spain’s king nominates right-wing leader to face parliamentary PM vote
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Rising costs, inflation and the advance of AI mark 2027 as a challenging year for UK households and workers.
+The leader of the far-right Vox party has pledged its full support for the right-wing People’s Party&#039;s candidate.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/30/how-2027-will-be-year-of-the-machines-with-fewer-jobs-for-brits-report?traffic_source=rss](https://www.aljazeera.com/news/2026/12/30/how-2027-will-be-year-of-the-machines-with-fewer-jobs-for-brits-report?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote?traffic_source=rss](https://www.aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote?traffic_source=rss)
 
 ---
 
-### 8. German police suspect Leverkusen explosion that killed eight was deliberate
+### 8. Aston Villa vs Liverpool LIVE: Premier League
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A 56-year-old suspect was seriously injured during the incident and remains in a critical condition.
+Follow updates from the Premier League clash, including the build-up, analysis, and live text commentary of the game.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/30/german-police-suspect-leverkusen-explosion-that-killed-eight-was-deliberate?traffic_source=rss](https://www.aljazeera.com/news/2026/12/30/german-police-suspect-leverkusen-explosion-that-killed-eight-was-deliberate?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/liveblog/2026/12/30/aston-villa-vs-liverpool-live-premier-league?traffic_source=rss](https://www.aljazeera.com/sports/liveblog/2026/12/30/aston-villa-vs-liverpool-live-premier-league?traffic_source=rss)
 
 ---
 
-### 9. Santos goalkeeper Diogenes missing after speedboat accident in Brazil
+### 9. Record crises, eroding rules: Is the world becoming more unstable?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Diogenes, 25, is unaccounted for, while authorities confirmed three deaths from the speedboat accident on Tuesday.
+After a year of record-breaking humanitarian crises, experts talk peace, politics and the laws of war.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/30/santos-goalkeeper-diogenes-missing-speedboat-accident-rio?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/30/santos-goalkeeper-diogenes-missing-speedboat-accident-rio?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/30/record-crises-eroding-rules-is-the-world-becoming-more-unstable?traffic_source=rss](https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/30/record-crises-eroding-rules-is-the-world-becoming-more-unstable?traffic_source=rss)
 
 ---
 

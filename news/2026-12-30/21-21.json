@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-30T21:21:44+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Hacker News",
+        "Al Jazeera",
+        "BBC",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "'Artificial' Is the True, Terrifying Sequel to 'The Social Network'",
+            "description": "<p>Article URL: <a href=\"https://www.gq.com/story/artificial-movie-the-social-network\">https://www.gq.com/story/artificial-movie-the-social-network</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51121539\">https://news.ycombinator.com/item?id=51121539</a></p>\n<p>Points: 7</p>\n<p># Comments: 0</p>",
+            "url": "https://www.gq.com/story/artificial-movie-the-social-network",
+            "published": "Wed, 30 Dec 2026 17:35:24 +0000",
+            "fetched": "2026-12-30T21:21:44+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Embracing USB-C",
+            "description": "<p>Article URL: <a href=\"https://chuck.is/usb-c/\">https://chuck.is/usb-c/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51121362\">https://news.ycombinator.com/item?id=51121362</a></p>\n<p>Points: 22</p>\n<p># Comments: 1</p>",
+            "url": "https://chuck.is/usb-c/",
+            "published": "Wed, 30 Dec 2026 17:21:28 +0000",
+            "fetched": "2026-12-30T21:21:44+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Ladybird is now available for Windows",
+            "description": "<p>Article URL: <a href=\"https://ladybird.org/posts/windows-alpha/\">https://ladybird.org/posts/windows-alpha/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51120999\">https://news.ycombinator.com/item?id=51120999</a></p>\n<p>Points: 267</p>\n<p># Comments: 98</p>",
+            "url": "https://ladybird.org/posts/windows-alpha/",
+            "published": "Wed, 30 Dec 2026 16:50:14 +0000",
+            "fetched": "2026-12-30T21:21:44+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+            "description": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+            "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 30 Dec 2026 16:12:12 GMT",
+            "fetched": "2026-12-30T21:21:44+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Analysis: Vance and Rubio navigate 2028 tightrope after Cuba attack",
+            "description": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+            "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 30 Dec 2026 17:35:51 GMT",
+            "fetched": "2026-12-30T21:21:44+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+            "description": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
+            "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 30 Dec 2026 17:46:28 GMT",
+            "fetched": "2026-12-30T21:21:44+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Spain’s king nominates right-wing leader to face parliamentary PM vote",
+            "description": "The leader of the far-right Vox party has pledged its full support for the right-wing People’s Party&#039;s candidate.",
+            "url": "https://www.aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote?traffic_source=rss",
+            "published": "Wed, 30 Dec 2026 17:42:11 +0000",
+            "fetched": "2026-12-30T21:21:44+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Aston Villa vs Liverpool LIVE: Premier League",
+            "description": "Follow updates from the Premier League clash, including the build-up, analysis, and live text commentary of the game.",
+            "url": "https://www.aljazeera.com/sports/liveblog/2026/12/30/aston-villa-vs-liverpool-live-premier-league?traffic_source=rss",
+            "published": "Wed, 30 Dec 2026 17:15:00 +0000",
+            "fetched": "2026-12-30T21:21:44+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Record crises, eroding rules: Is the world becoming more unstable?",
+            "description": "After a year of record-breaking humanitarian crises, experts talk peace, politics and the laws of war.",
+            "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/30/record-crises-eroding-rules-is-the-world-becoming-more-unstable?traffic_source=rss",
+            "published": "Wed, 30 Dec 2026 17:00:00 +0000",
+            "fetched": "2026-12-30T21:21:44+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-30T21:21:44+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-30T21:21:44+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-30T21:21:44+03:30"
+        }
+    ]
+}
