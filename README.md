@@ -1,16 +1,48 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-30 13:09:31
+**Last Update:** 2026-12-30 16:53:04
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, Hacker News, NASA, BBC
+**Sources:** NASA, Hacker News, BBC, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. A fast, formally verified, and trustworthy Wasm compiler
+### 1. The end of coding, and the beginning of doing
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/">https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51118354">https://news.ycombinator.com/item?id=51118354</a></p>
+<p>Points: 6</p>
+<p># Comments: 2</p>
+
+🔗 **Read more:** [https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/](https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/)
+
+---
+
+### 2. Show HN: Websites that closed for the holidays for security reasons
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.adriankrebs.ch/blog/holiday-shutdowns/">https://www.adriankrebs.ch/blog/holiday-shutdowns/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51117176">https://news.ycombinator.com/item?id=51117176</a></p>
+<p>Points: 96</p>
+<p># Comments: 61</p>
+
+🔗 **Read more:** [https://www.adriankrebs.ch/blog/holiday-shutdowns/](https://www.adriankrebs.ch/blog/holiday-shutdowns/)
+
+---
+
+### 3. A fast, formally verified, and trustworthy Wasm compiler
 
 **Source:** Hacker News
 
@@ -19,42 +51,10 @@
 **Description:**
 <p>Article URL: <a href="https://arxiv.org/abs/2612.42643">https://arxiv.org/abs/2612.42643</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51115843">https://news.ycombinator.com/item?id=51115843</a></p>
-<p>Points: 29</p>
-<p># Comments: 3</p>
+<p>Points: 101</p>
+<p># Comments: 37</p>
 
 🔗 **Read more:** [https://arxiv.org/abs/2612.42643](https://arxiv.org/abs/2612.42643)
-
----
-
-### 2. Surging electricity investment is transforming life in the global south
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south">https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51115743">https://news.ycombinator.com/item?id=51115743</a></p>
-<p>Points: 48</p>
-<p># Comments: 30</p>
-
-🔗 **Read more:** [https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south](https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south)
-
----
-
-### 3. Beating Neural Nets with Code
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://trinkle23897.github.io/beating-neural-nets/">https://trinkle23897.github.io/beating-neural-nets/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51115249">https://news.ycombinator.com/item?id=51115249</a></p>
-<p>Points: 90</p>
-<p># Comments: 23</p>
-
-🔗 **Read more:** [https://trinkle23897.github.io/beating-neural-nets/](https://trinkle23897.github.io/beating-neural-nets/)
 
 ---
 
@@ -65,91 +65,78 @@
 **Category:** world
 
 **Description:**
-The strikes have drawn fierce international criticism, with UN chief Guterres saying they were in "violation of international law".
+The attack has drawn international criticism, with UN chief Guterres saying it was in "violation of international law".
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Cuba backlash at UN meeting puts distance between US and European allies
+### 5. Watch: How people in Cuba feel after US attack
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.
+Trump announced on Monday that US forces had launched "a precision strike" on a shipyard in Havana.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c3qjjd9y514eo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c3qjjd9y514eo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Cubans tell of anxiety over what could follow US strike but voice mixed views of regime
+### 6. Russia and Ukraine carry out deadly strikes ahead of new year ceasefire
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.
+The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. UN warns heavy rain worsening Gaza crisis as tents flood for second day
+### 7. How 2027 will be ‘year of the machines’ with fewer jobs for Brits: Report
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Flooding at 16 displacement sites affects more than 3,100 people as crews struggle with shortages of pumps and fuel.
+Rising costs, inflation and the advance of AI mark 2027 as a challenging year for UK households and workers.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss](https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/30/how-2027-will-be-year-of-the-machines-with-fewer-jobs-for-brits-report?traffic_source=rss](https://www.aljazeera.com/news/2026/12/30/how-2027-will-be-year-of-the-machines-with-fewer-jobs-for-brits-report?traffic_source=rss)
 
 ---
 
-### 8. Russian attacks on Ukraine kill at least one, trap miners underground
+### 8. German police suspect Leverkusen explosion that killed eight was deliberate
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Russian attacks cause power cuts in Kyiv, nine other regions, hours before a New Year ceasefire is set to take effect.
+A 56-year-old suspect was seriously injured during the incident and remains in a critical condition.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss](https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/30/german-police-suspect-leverkusen-explosion-that-killed-eight-was-deliberate?traffic_source=rss](https://www.aljazeera.com/news/2026/12/30/german-police-suspect-leverkusen-explosion-that-killed-eight-was-deliberate?traffic_source=rss)
 
 ---
 
-### 9. Mongolia names 11-year-old boy as its highest Buddhist leader
+### 9. Santos goalkeeper Diogenes missing after speedboat accident in Brazil
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-An 11-year-old boy has been enthroned as Mongolia’s most senior Buddhist leader.
+Diogenes, 25, is unaccounted for, while authorities confirmed three deaths from the speedboat accident on Tuesday.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/30/mongolia-names-11-year-old-boy-as-its-highest-buddhist-leader?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/30/mongolia-names-11-year-old-boy-as-its-highest-buddhist-leader?traffic_source=rss)
-
----
-
-### 10. Tropical Cyclone 08P
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Severe Storms
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/30/santos-goalkeeper-diogenes-missing-speedboat-accident-rio?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/30/santos-goalkeeper-diogenes-missing-speedboat-accident-rio?traffic_source=rss)
 
 ---
 
-### 11. Prescribed Fire Rx Newton 0510, Newton, Texas
+### 10. Prescribed Fire Rx Newton 0510, Newton, Texas
 
 **Source:** NASA
 
@@ -162,7 +149,7 @@ Natural event: Wildfires
 
 ---
 
-### 12. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
+### 11. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
 
 **Source:** NASA
 
@@ -172,6 +159,19 @@ Natural event: Wildfires
 Natural event: Wildfires
 
 🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297)
+
+---
+
+### 12. Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298)
 
 ---
 
