@@ -1,64 +1,16 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-30 00:54:59
+**Last Update:** 2026-12-30 03:30:22
 
-**Total News:** 10
+**Total News:** 9
 
-**Sources:** Hacker News, BBC, Al Jazeera, NASA
+**Sources:** NASA, Al Jazeera, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Trust in Claude Is Eroding
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding">https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51109718">https://news.ycombinator.com/item?id=51109718</a></p>
-<p>Points: 34</p>
-<p># Comments: 3</p>
-
-🔗 **Read more:** [https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding](https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding)
-
----
-
-### 2. 3D globe showing where 12,000 movies were filmed
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://tenthrow.com/places/">https://tenthrow.com/places/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51109651">https://news.ycombinator.com/item?id=51109651</a></p>
-<p>Points: 10</p>
-<p># Comments: 1</p>
-
-🔗 **Read more:** [https://tenthrow.com/places/](https://tenthrow.com/places/)
-
----
-
-### 3. Six polls say Americans have lost confidence in food safety
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.marlerblog.com/case-news/six-polls-say-americans-have-lost-confidence-in-food-safety-project-2027-is-what-policymakers-can-do-about-it/">https://www.marlerblog.com/case-news/six-polls-say-americans-have-lost-confidence-in-food-safety-project-2027-is-what-policymakers-can-do-about-it/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51109633">https://news.ycombinator.com/item?id=51109633</a></p>
-<p>Points: 38</p>
-<p># Comments: 9</p>
-
-🔗 **Read more:** [https://www.marlerblog.com/case-news/six-polls-say-americans-have-lost-confidence-in-food-safety-project-2027-is-what-policymakers-can-do-about-it/](https://www.marlerblog.com/case-news/six-polls-say-americans-have-lost-confidence-in-food-safety-project-2027-is-what-policymakers-can-do-about-it/)
-
----
-
-### 4. US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting
+### 1. US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting
 
 **Source:** BBC
 
@@ -71,7 +23,7 @@ UN Secretary General António Guterres accused the US of breaching international
 
 ---
 
-### 5. UK 'can't support' US strikes on Cuba, says Burnham
+### 2. UK 'can't support' US strikes on Cuba, says Burnham
 
 **Source:** BBC
 
@@ -84,7 +36,7 @@ The prime minister says the UK government has not seen evidence that would justi
 
 ---
 
-### 6. Snow and ice warnings for parts of UK as colder weather set to arrive
+### 3. Snow and ice warnings for parts of UK as colder weather set to arrive
 
 **Source:** BBC
 
@@ -97,46 +49,46 @@ Cold weather returns to the UK with a risk of ice and snow over the next few day
 
 ---
 
-### 7. Over 5,700 people died trying to reach Spain this year, aid group says
+### 4. What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The Atlantic crossing has long stood as one of the world’s most lethal migration corridors.
+Both officials play distinct but significant roles in shaping the strategy, diplomacy and consequences of an attack.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss)
 
 ---
 
-### 8. Why a white man is fighting to keep a Caribbean island Black
+### 5. Iran warns Seoul over expanding naval operations near Strait of Hormuz
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A Bitcoin billionaire wants to build a private city covering almost 12% of the Caribbean island of Nevis.
+South Korea&#039;s parliament voted to extend its naval unit&#039;s mandate to waters south of Oman to aid ship transits.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/29/why-a-white-man-is-fighting-to-keep-a-caribbean-island-black?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/29/why-a-white-man-is-fighting-to-keep-a-caribbean-island-black?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss)
 
 ---
 
-### 9. Why has Trump attacked Cuba now?
+### 6. Zelenskyy warns Russia planning significant New Year’s Eve missile attack
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Western allies say the US strike violates international law.
+Ukraine says Moscow has about 70 missiles ready before a New Year truce as Kyiv urges residents to stock up on water.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss](https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss)
 
 ---
 
-### 10. Tropical Cyclone 08P
+### 7. Tropical Cyclone 08P
 
 **Source:** NASA
 
@@ -146,6 +98,32 @@ Western allies say the US strike violates international law.
 Natural event: Severe Storms
 
 🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376)
+
+---
+
+### 8. Prescribed Fire Rx Newton 0510, Newton, Texas
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375)
+
+---
+
+### 9. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297)
 
 ---
 
