@@ -1,16 +1,32 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-31 19:02:37
+**Last Update:** 2026-12-31 20:22:57
 
-**Total News:** 9
+**Total News:** 12
 
-**Sources:** Hacker News, Al Jazeera, BBC
+**Sources:** BBC, NASA, Al Jazeera, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. ChatGPT Desktop uploads local code with training and analytics off
+### 1. OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/">https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51133791">https://news.ycombinator.com/item?id=51133791</a></p>
+<p>Points: 78</p>
+<p># Comments: 65</p>
+
+🔗 **Read more:** [https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/](https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/)
+
+---
+
+### 2. ChatGPT Desktop uploads local code with training and analytics off
 
 **Source:** Hacker News
 
@@ -19,14 +35,14 @@
 **Description:**
 <p>Article URL: <a href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass">https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51133672">https://news.ycombinator.com/item?id=51133672</a></p>
-<p>Points: 32</p>
-<p># Comments: 11</p>
+<p>Points: 479</p>
+<p># Comments: 191</p>
 
 🔗 **Read more:** [https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)
 
 ---
 
-### 2. Niri 26.12 Released
+### 3. Niri 26.12 Released
 
 **Source:** Hacker News
 
@@ -35,26 +51,10 @@
 **Description:**
 <p>Article URL: <a href="https://lwn.net/Articles/1117144/">https://lwn.net/Articles/1117144/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51133629">https://news.ycombinator.com/item?id=51133629</a></p>
-<p>Points: 5</p>
-<p># Comments: 0</p>
+<p>Points: 69</p>
+<p># Comments: 24</p>
 
 🔗 **Read more:** [https://lwn.net/Articles/1117144/](https://lwn.net/Articles/1117144/)
-
----
-
-### 3. Home Assistant, beyond the light switch
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://dr-knz.net/ha/">https://dr-knz.net/ha/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51133521">https://news.ycombinator.com/item?id=51133521</a></p>
-<p>Points: 5</p>
-<p># Comments: 1</p>
-
-🔗 **Read more:** [https://dr-knz.net/ha/](https://dr-knz.net/ha/)
 
 ---
 
@@ -97,42 +97,81 @@ Following the US airstrikes on Cuba, people on the island worry about what may l
 
 ---
 
-### 7. New report on Epstein abuses at his Zorro Ranch: Key takeaways
+### 7. Al Jazeera staff honour colleague killed in Sudan drone strike
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Revelations include that Epstein exploited sex offender registry loopholes.
+Al Jazeera staff have paid tribute to cameraman Eltayib Hassan, who was killed in a drone strike on a hotel in Gedaref,
 
-🔗 **Read more:** [https://www.aljazeera.com/features/2026/12/31/new-report-on-epstein-abuses-at-his-zorro-ranch-key-takeaways?traffic_source=rss](https://www.aljazeera.com/features/2026/12/31/new-report-on-epstein-abuses-at-his-zorro-ranch-key-takeaways?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss)
 
 ---
 
-### 8. Iraq to Sudan: 27 Al Jazeera journalists killed since 1996
+### 8. Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Iraq to Sudan: 27 Al Jazeera journalists killed since 1996
+Russia reports a reduction in fighting along the front line, but efforts to end the war remain stalled.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/31/iraq-to-sudan-27-al-jazeera-journalists-killed-since-1996?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/31/iraq-to-sudan-27-al-jazeera-journalists-killed-since-1996?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss](https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss)
 
 ---
 
-### 9. Why was JD Vance missing when Trump announced the Cuba strikes?
+### 9. 700 prisoners freed in final Russia-Ukraine exchange of 2026
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Trump, Rubio and Hegseth have all defended Monday&#039;s attack, but the vice president has stayed out of public view.
+Russia and Ukraine have completed a major prisoner-of-war exchange, with 700 servicemen released over two days
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/31/why-was-jd-vance-missing-when-trump-announced-the-cuba-strikes?traffic_source=rss](https://www.aljazeera.com/news/2026/12/31/why-was-jd-vance-missing-when-trump-announced-the-cuba-strikes?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/31/700-prisoners-freed-in-final-russia-ukraine-exchange-of-2026?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/31/700-prisoners-freed-in-final-russia-ukraine-exchange-of-2026?traffic_source=rss)
+
+---
+
+### 10. Prescribed Fire Rx Newton 0510, Newton, Texas
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375)
+
+---
+
+### 11. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297)
+
+---
+
+### 12. Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298)
 
 ---
 
