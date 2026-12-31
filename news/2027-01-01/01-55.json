@@ -1,0 +1,121 @@
+{
+    "update_time": "2027-01-01T01:55:20+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "BBC",
+        "NASA",
+        "Al Jazeera",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+            "description": "<p>Article URL: <a href=\"https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions\">https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51139415\">https://news.ycombinator.com/item?id=51139415</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
+            "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+            "published": "Thu, 31 Dec 2026 22:05:10 +0000",
+            "fetched": "2027-01-01T01:55:20+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+            "description": "<p>Article URL: <a href=\"https://twitter.com/thdxr/status/2138493207973376212\">https://twitter.com/thdxr/status/2138493207973376212</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51138850\">https://news.ycombinator.com/item?id=51138850</a></p>\n<p>Points: 120</p>\n<p># Comments: 48</p>",
+            "url": "https://twitter.com/thdxr/status/2138493207973376212",
+            "published": "Thu, 31 Dec 2026 21:12:35 +0000",
+            "fetched": "2027-01-01T01:55:20+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Grok 5",
+            "description": "<p>Article URL: <a href=\"https://spacexsi.com/news/grok-5\">https://spacexsi.com/news/grok-5</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51138528\">https://news.ycombinator.com/item?id=51138528</a></p>\n<p>Points: 369</p>\n<p># Comments: 281</p>",
+            "url": "https://spacexsi.com/news/grok-5",
+            "published": "Thu, 31 Dec 2026 20:43:39 +0000",
+            "fetched": "2027-01-01T01:55:20+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Watch: Fireworks, drones and bell tolling at new year celebrations across the world",
+            "description": "Large parts of Asia and the Middle East, including the United Arab Emirates, have welcomed 2027.",
+            "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 31 Dec 2026 22:01:34 GMT",
+            "fetched": "2027-01-01T01:55:20+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+            "description": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+            "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 31 Dec 2026 17:53:40 GMT",
+            "fetched": "2027-01-01T01:55:20+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "'This is no way to live': Cubans call for change after US strikes",
+            "description": "Cubans in Havana tell the BBC about what change they wish to see in their country.",
+            "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 31 Dec 2026 17:51:20 GMT",
+            "fetched": "2027-01-01T01:55:20+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+            "description": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+            "published": "Thu, 31 Dec 2026 21:17:56 +0000",
+            "fetched": "2027-01-01T01:55:20+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Lula excludes former environment minister from new cabinet",
+            "description": "The Brazilian president said environmentalist Marina Silva was &#039;tired&#039;, an assessment she disputes.",
+            "url": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
+            "published": "Thu, 31 Dec 2026 20:56:00 +0000",
+            "fetched": "2027-01-01T01:55:20+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+            "description": "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.",
+            "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
+            "published": "Thu, 31 Dec 2026 20:46:16 +0000",
+            "fetched": "2027-01-01T01:55:20+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2027-01-01T01:55:20+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2027-01-01T01:55:20+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2027-01-01T01:55:20+03:30"
+        }
+    ]
+}
