@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-31T10:28:28+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "Hacker News",
+        "NASA",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Request Your Claude Data",
+            "description": "<p>Article URL: <a href=\"https://declauding.org/\">https://declauding.org/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51128612\">https://news.ycombinator.com/item?id=51128612</a></p>\n<p>Points: 216</p>\n<p># Comments: 23</p>",
+            "url": "https://declauding.org/",
+            "published": "Thu, 31 Dec 2026 04:22:03 +0000",
+            "fetched": "2026-12-31T10:28:28+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "We live in a poorly written sci-fi movie",
+            "description": "<p>Article URL: <a href=\"https://galshaya.com/sci-fi\">https://galshaya.com/sci-fi</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51128534\">https://news.ycombinator.com/item?id=51128534</a></p>\n<p>Points: 96</p>\n<p># Comments: 37</p>",
+            "url": "https://galshaya.com/sci-fi",
+            "published": "Thu, 31 Dec 2026 04:10:11 +0000",
+            "fetched": "2026-12-31T10:28:28+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Computer, Please",
+            "description": "<p>Article URL: <a href=\"https://computerplease.dev/\">https://computerplease.dev/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51127216\">https://news.ycombinator.com/item?id=51127216</a></p>\n<p>Points: 134</p>\n<p># Comments: 43</p>",
+            "url": "https://computerplease.dev/",
+            "published": "Thu, 31 Dec 2026 01:19:32 +0000",
+            "fetched": "2026-12-31T10:28:28+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
+            "description": "Also being recognised are Winter Olympians, comedian Sarah Millican, musician Goldie and footballer Fara Williams.",
+            "url": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 30 Dec 2026 23:56:58 GMT",
+            "fetched": "2026-12-31T10:28:28+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Mums who pushed for online safety changes get honours",
+            "description": "Ruth Moss, Lorin LaFave Gordon and Kim Campbell have been awarded MBEs for their services to children's online safety.",
+            "url": "https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 30 Dec 2026 22:32:39 GMT",
+            "fetched": "2026-12-31T10:28:28+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Trump signs legislation to ban Chinese cars from US market",
+            "description": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+            "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 31 Dec 2026 05:26:06 GMT",
+            "fetched": "2026-12-31T10:28:28+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Israel killed one Palestinian every six hours in 2026, B’Tselem says",
+            "description": "Israeli rights group documents 1,535 Palestinian deaths as demolitions in the occupied West Bank hit a 20-year high.",
+            "url": "https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says?traffic_source=rss",
+            "published": "Thu, 31 Dec 2026 06:48:30 +0000",
+            "fetched": "2026-12-31T10:28:28+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Why is Palestine uniting football’s fiercest rivals?",
+            "description": "From Istanbul to Santiago, Palestine is uniting football’s fiercest rivals.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/why-is-palestine-uniting-footballs-fiercest-rivals?traffic_source=rss",
+            "published": "Thu, 31 Dec 2026 06:44:51 +0000",
+            "fetched": "2026-12-31T10:28:28+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "I study war for a living. Here’s why I’m hopeful about 2027",
+            "description": "The world is at war. But that’s not the whole story.",
+            "url": "https://www.aljazeera.com/opinions/2026/12/31/i-study-war-for-a-living-heres-why-im-hopeful-about-2027?traffic_source=rss",
+            "published": "Thu, 31 Dec 2026 06:35:08 +0000",
+            "fetched": "2026-12-31T10:28:28+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-31T10:28:28+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-31T10:28:28+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-31T10:28:28+03:30"
+        }
+    ]
+}
