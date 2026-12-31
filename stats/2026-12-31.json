@@ -40,7 +40,16 @@
                 "Hacker News",
                 "BBC"
             ]
+        },
+        {
+            "time": "19-02",
+            "news_count": 9,
+            "sources": [
+                "Hacker News",
+                "Al Jazeera",
+                "BBC"
+            ]
         }
     ],
-    "total_news": 48
+    "total_news": 57
 }

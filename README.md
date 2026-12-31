@@ -1,90 +1,77 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-31 12:16:31
+**Last Update:** 2026-12-31 19:02:37
 
-**Total News:** 12
+**Total News:** 9
 
-**Sources:** NASA, Al Jazeera, Hacker News, BBC
+**Sources:** Hacker News, Al Jazeera, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. California Outlaws Free AI Tools That Won't Tag Your Pictures
+### 1. ChatGPT Desktop uploads local code with training and analytics off
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging">https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51129875">https://news.ycombinator.com/item?id=51129875</a></p>
-<p>Points: 36</p>
-<p># Comments: 4</p>
+<p>Article URL: <a href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass">https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51133672">https://news.ycombinator.com/item?id=51133672</a></p>
+<p>Points: 32</p>
+<p># Comments: 11</p>
 
-🔗 **Read more:** [https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging](https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging)
+🔗 **Read more:** [https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)
 
 ---
 
-### 2. The Global Impact of El Niño, as Shown in NASA Imagery
+### 2. Niri 26.12 Released
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://e360.yale.edu/digest/nasa-satellite-images-2026">https://e360.yale.edu/digest/nasa-satellite-images-2026</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51129748">https://news.ycombinator.com/item?id=51129748</a></p>
-<p>Points: 26</p>
-<p># Comments: 3</p>
+<p>Article URL: <a href="https://lwn.net/Articles/1117144/">https://lwn.net/Articles/1117144/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51133629">https://news.ycombinator.com/item?id=51133629</a></p>
+<p>Points: 5</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://e360.yale.edu/digest/nasa-satellite-images-2026](https://e360.yale.edu/digest/nasa-satellite-images-2026)
+🔗 **Read more:** [https://lwn.net/Articles/1117144/](https://lwn.net/Articles/1117144/)
 
 ---
 
-### 3. WhatsApp's Metadata Collection Undermines End-to-End Encryption
+### 3. Home Assistant, beyond the light switch
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://symbolic.software/blog/2026-12-30-whatsapp/">https://symbolic.software/blog/2026-12-30-whatsapp/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51129195">https://news.ycombinator.com/item?id=51129195</a></p>
-<p>Points: 98</p>
-<p># Comments: 23</p>
+<p>Article URL: <a href="https://dr-knz.net/ha/">https://dr-knz.net/ha/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51133521">https://news.ycombinator.com/item?id=51133521</a></p>
+<p>Points: 5</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://symbolic.software/blog/2026-12-30-whatsapp/](https://symbolic.software/blog/2026-12-30-whatsapp/)
+🔗 **Read more:** [https://dr-knz.net/ha/](https://dr-knz.net/ha/)
 
 ---
 
-### 4. Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list
+### 4. At least 31 dead and dozens missing after avalanche buries Kashmir village
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Also being recognised are Winter Olympians, comedian Sarah Millican, musician Goldie and footballer Fara Williams.
+Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss)
-
----
-
-### 5. 'I started a petition as a worried mum' - honours for social media campaigners
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Ruth Moss, Lorin LaFave Gordon and Kim Campbell have been awarded MBEs for their services to children's online safety.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Trump signs legislation to ban Chinese cars from US market
+### 5. Trump signs legislation to ban Chinese cars from US market
 
 **Source:** BBC
 
@@ -97,81 +84,55 @@ The measure, one of the biggest motor industry actions by Washington in decades,
 
 ---
 
-### 7. Oil prices spike after reports Trump considering new strikes on Iran
+### 6. Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+Following the US airstrikes on Cuba, people on the island worry about what may lie in store.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 7. New report on Epstein abuses at his Zorro Ranch: Key takeaways
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Brent crude rises more than 4 percent following reports the Trump administration could resume major combat operations.
+Revelations include that Epstein exploited sex offender registry loopholes.
 
-🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/features/2026/12/31/new-report-on-epstein-abuses-at-his-zorro-ranch-key-takeaways?traffic_source=rss](https://www.aljazeera.com/features/2026/12/31/new-report-on-epstein-abuses-at-his-zorro-ranch-key-takeaways?traffic_source=rss)
 
 ---
 
-### 8. Hezbollah protesters block roads near Lebanon’s central bank
+### 8. Iraq to Sudan: 27 Al Jazeera journalists killed since 1996
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The Central Bank of Lebanon has been at the heart of the ongoing dispute between Hezbollah and government.
+Iraq to Sudan: 27 Al Jazeera journalists killed since 1996
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss](https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/31/iraq-to-sudan-27-al-jazeera-journalists-killed-since-1996?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/31/iraq-to-sudan-27-al-jazeera-journalists-killed-since-1996?traffic_source=rss)
 
 ---
 
-### 9. Dozens killed after tour bus plunges down slope in Turkiye
+### 9. Why was JD Vance missing when Trump announced the Cuba strikes?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-23 people were killed and 25 more injured after a tour bus veered off an icy mountain road and plunged down a slope.
+Trump, Rubio and Hegseth have all defended Monday&#039;s attack, but the vice president has stayed out of public view.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-tour-bus-plunges-down-slope-in-turkiye?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-tour-bus-plunges-down-slope-in-turkiye?traffic_source=rss)
-
----
-
-### 10. Prescribed Fire Rx Newton 0510, Newton, Texas
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375)
-
----
-
-### 11. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297)
-
----
-
-### 12. Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/31/why-was-jd-vance-missing-when-trump-announced-the-cuba-strikes?traffic_source=rss](https://www.aljazeera.com/news/2026/12/31/why-was-jd-vance-missing-when-trump-announced-the-cuba-strikes?traffic_source=rss)
 
 ---
 

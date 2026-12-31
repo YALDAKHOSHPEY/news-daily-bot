@@ -1,0 +1,93 @@
+{
+    "update_time": "2026-12-31T19:02:37+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 9,
+    "sources_used": [
+        "Hacker News",
+        "Al Jazeera",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "ChatGPT Desktop uploads local code with training and analytics off",
+            "description": "<p>Article URL: <a href=\"https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass\">https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51133672\">https://news.ycombinator.com/item?id=51133672</a></p>\n<p>Points: 32</p>\n<p># Comments: 11</p>",
+            "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+            "published": "Thu, 31 Dec 2026 15:01:25 +0000",
+            "fetched": "2026-12-31T19:02:37+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Niri 26.12 Released",
+            "description": "<p>Article URL: <a href=\"https://lwn.net/Articles/1117144/\">https://lwn.net/Articles/1117144/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51133629\">https://news.ycombinator.com/item?id=51133629</a></p>\n<p>Points: 5</p>\n<p># Comments: 0</p>",
+            "url": "https://lwn.net/Articles/1117144/",
+            "published": "Thu, 31 Dec 2026 14:58:42 +0000",
+            "fetched": "2026-12-31T19:02:37+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Home Assistant, beyond the light switch",
+            "description": "<p>Article URL: <a href=\"https://dr-knz.net/ha/\">https://dr-knz.net/ha/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51133521\">https://news.ycombinator.com/item?id=51133521</a></p>\n<p>Points: 5</p>\n<p># Comments: 1</p>",
+            "url": "https://dr-knz.net/ha/",
+            "published": "Thu, 31 Dec 2026 14:51:14 +0000",
+            "fetched": "2026-12-31T19:02:37+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+            "description": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+            "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 31 Dec 2026 13:29:33 GMT",
+            "fetched": "2026-12-31T19:02:37+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Trump signs legislation to ban Chinese cars from US market",
+            "description": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+            "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 31 Dec 2026 07:20:23 GMT",
+            "fetched": "2026-12-31T19:02:37+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+            "description": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+            "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 31 Dec 2026 08:35:33 GMT",
+            "fetched": "2026-12-31T19:02:37+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "New report on Epstein abuses at his Zorro Ranch: Key takeaways",
+            "description": "Revelations include that Epstein exploited sex offender registry loopholes.",
+            "url": "https://www.aljazeera.com/features/2026/12/31/new-report-on-epstein-abuses-at-his-zorro-ranch-key-takeaways?traffic_source=rss",
+            "published": "Thu, 31 Dec 2026 13:55:28 +0000",
+            "fetched": "2026-12-31T19:02:37+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
+            "description": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/iraq-to-sudan-27-al-jazeera-journalists-killed-since-1996?traffic_source=rss",
+            "published": "Thu, 31 Dec 2026 13:48:53 +0000",
+            "fetched": "2026-12-31T19:02:37+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Why was JD Vance missing when Trump announced the Cuba strikes?",
+            "description": "Trump, Rubio and Hegseth have all defended Monday&#039;s attack, but the vice president has stayed out of public view.",
+            "url": "https://www.aljazeera.com/news/2026/12/31/why-was-jd-vance-missing-when-trump-announced-the-cuba-strikes?traffic_source=rss",
+            "published": "Thu, 31 Dec 2026 13:42:20 +0000",
+            "fetched": "2026-12-31T19:02:37+03:30"
+        }
+    ]
+}
