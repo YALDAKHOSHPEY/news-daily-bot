@@ -1,0 +1,16 @@
+{
+    "date": "2027-01-01",
+    "commits": [
+        {
+            "time": "01-30",
+            "news_count": 12,
+            "sources": [
+                "Hacker News",
+                "Al Jazeera",
+                "NASA",
+                "BBC"
+            ]
+        }
+    ],
+    "total_news": 12
+}

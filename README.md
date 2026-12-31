@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-31 20:22:57
+**Last Update:** 2027-01-01 01:30:17
 
 **Total News:** 12
 
-**Sources:** BBC, NASA, Al Jazeera, Hacker News
+**Sources:** Hacker News, Al Jazeera, NASA, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History
+### 1. Opus 5.6 refuses to engage in jokes about Anthropic or Dario
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/">https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51133791">https://news.ycombinator.com/item?id=51133791</a></p>
-<p>Points: 78</p>
-<p># Comments: 65</p>
+<p>Article URL: <a href="https://twitter.com/thdxr/status/2138493207973376212">https://twitter.com/thdxr/status/2138493207973376212</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51138850">https://news.ycombinator.com/item?id=51138850</a></p>
+<p>Points: 48</p>
+<p># Comments: 21</p>
 
-🔗 **Read more:** [https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/](https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/)
+🔗 **Read more:** [https://twitter.com/thdxr/status/2138493207973376212](https://twitter.com/thdxr/status/2138493207973376212)
 
 ---
 
-### 2. ChatGPT Desktop uploads local code with training and analytics off
+### 2. Grok 5
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass">https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51133672">https://news.ycombinator.com/item?id=51133672</a></p>
-<p>Points: 479</p>
-<p># Comments: 191</p>
+<p>Article URL: <a href="https://spacexsi.com/news/grok-5">https://spacexsi.com/news/grok-5</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51138528">https://news.ycombinator.com/item?id=51138528</a></p>
+<p>Points: 302</p>
+<p># Comments: 221</p>
 
-🔗 **Read more:** [https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)
+🔗 **Read more:** [https://spacexsi.com/news/grok-5](https://spacexsi.com/news/grok-5)
 
 ---
 
-### 3. Niri 26.12 Released
+### 3. Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://lwn.net/Articles/1117144/">https://lwn.net/Articles/1117144/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51133629">https://news.ycombinator.com/item?id=51133629</a></p>
-<p>Points: 69</p>
-<p># Comments: 24</p>
+<p>Article URL: <a href="https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf">https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51138194">https://news.ycombinator.com/item?id=51138194</a></p>
+<p>Points: 27</p>
+<p># Comments: 4</p>
 
-🔗 **Read more:** [https://lwn.net/Articles/1117144/](https://lwn.net/Articles/1117144/)
+🔗 **Read more:** [https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf](https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf)
 
 ---
 
@@ -71,68 +71,68 @@ Search and rescue operations are continuing after a massive avalanche struck a r
 
 ---
 
-### 5. Trump signs legislation to ban Chinese cars from US market
+### 5. 'This is no way to live': Cubans call for change after US strikes
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.
+Cubans in Havana tell the BBC about what change they wish to see in their country.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help
+### 6. Child killer Mary Bell has died
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Following the US airstrikes on Cuba, people on the island worry about what may lie in store.
+Bell killed Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Al Jazeera staff honour colleague killed in Sudan drone strike
+### 7. UN Condemns drone strike that killed Al Jazeera cameraman in Sudan
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Al Jazeera staff have paid tribute to cameraman Eltayib Hassan, who was killed in a drone strike on a hotel in Gedaref,
+UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss)
 
 ---
 
-### 8. Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners
+### 8. Lula excludes former environment minister from new cabinet
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Russia reports a reduction in fighting along the front line, but efforts to end the war remain stalled.
+The Brazilian president said environmentalist Marina Silva was &#039;tired&#039;, an assessment she disputes.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss](https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss](https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss)
 
 ---
 
-### 9. 700 prisoners freed in final Russia-Ukraine exchange of 2026
+### 9. Pakistan says 23 soldiers, 45 fighters killed in two provinces
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Russia and Ukraine have completed a major prisoner-of-war exchange, with 700 servicemen released over two days
+Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/31/700-prisoners-freed-in-final-russia-ukraine-exchange-of-2026?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/31/700-prisoners-freed-in-final-russia-ukraine-exchange-of-2026?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss](https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss)
 
 ---
 
