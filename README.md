@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-31 10:28:28
+**Last Update:** 2026-12-31 12:16:31
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, Hacker News, NASA, BBC
+**Sources:** NASA, Al Jazeera, Hacker News, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Request Your Claude Data
+### 1. California Outlaws Free AI Tools That Won't Tag Your Pictures
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://declauding.org/">https://declauding.org/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51128612">https://news.ycombinator.com/item?id=51128612</a></p>
-<p>Points: 216</p>
+<p>Article URL: <a href="https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging">https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51129875">https://news.ycombinator.com/item?id=51129875</a></p>
+<p>Points: 36</p>
+<p># Comments: 4</p>
+
+🔗 **Read more:** [https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging](https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging)
+
+---
+
+### 2. The Global Impact of El Niño, as Shown in NASA Imagery
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://e360.yale.edu/digest/nasa-satellite-images-2026">https://e360.yale.edu/digest/nasa-satellite-images-2026</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51129748">https://news.ycombinator.com/item?id=51129748</a></p>
+<p>Points: 26</p>
+<p># Comments: 3</p>
+
+🔗 **Read more:** [https://e360.yale.edu/digest/nasa-satellite-images-2026](https://e360.yale.edu/digest/nasa-satellite-images-2026)
+
+---
+
+### 3. WhatsApp's Metadata Collection Undermines End-to-End Encryption
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://symbolic.software/blog/2026-12-30-whatsapp/">https://symbolic.software/blog/2026-12-30-whatsapp/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51129195">https://news.ycombinator.com/item?id=51129195</a></p>
+<p>Points: 98</p>
 <p># Comments: 23</p>
 
-🔗 **Read more:** [https://declauding.org/](https://declauding.org/)
-
----
-
-### 2. We live in a poorly written sci-fi movie
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://galshaya.com/sci-fi">https://galshaya.com/sci-fi</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51128534">https://news.ycombinator.com/item?id=51128534</a></p>
-<p>Points: 96</p>
-<p># Comments: 37</p>
-
-🔗 **Read more:** [https://galshaya.com/sci-fi](https://galshaya.com/sci-fi)
-
----
-
-### 3. Computer, Please
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://computerplease.dev/">https://computerplease.dev/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51127216">https://news.ycombinator.com/item?id=51127216</a></p>
-<p>Points: 134</p>
-<p># Comments: 43</p>
-
-🔗 **Read more:** [https://computerplease.dev/](https://computerplease.dev/)
+🔗 **Read more:** [https://symbolic.software/blog/2026-12-30-whatsapp/](https://symbolic.software/blog/2026-12-30-whatsapp/)
 
 ---
 
@@ -71,7 +71,7 @@ Also being recognised are Winter Olympians, comedian Sarah Millican, musician Go
 
 ---
 
-### 5. Mums who pushed for online safety changes get honours
+### 5. 'I started a petition as a worried mum' - honours for social media campaigners
 
 **Source:** BBC
 
@@ -97,42 +97,42 @@ The measure, one of the biggest motor industry actions by Washington in decades,
 
 ---
 
-### 7. Israel killed one Palestinian every six hours in 2026, B’Tselem says
+### 7. Oil prices spike after reports Trump considering new strikes on Iran
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Israeli rights group documents 1,535 Palestinian deaths as demolitions in the occupied West Bank hit a 20-year high.
+Brent crude rises more than 4 percent following reports the Trump administration could resume major combat operations.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says?traffic_source=rss](https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss)
 
 ---
 
-### 8. Why is Palestine uniting football’s fiercest rivals?
+### 8. Hezbollah protesters block roads near Lebanon’s central bank
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-From Istanbul to Santiago, Palestine is uniting football’s fiercest rivals.
+The Central Bank of Lebanon has been at the heart of the ongoing dispute between Hezbollah and government.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/31/why-is-palestine-uniting-footballs-fiercest-rivals?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/31/why-is-palestine-uniting-footballs-fiercest-rivals?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss](https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss)
 
 ---
 
-### 9. I study war for a living. Here’s why I’m hopeful about 2027
+### 9. Dozens killed after tour bus plunges down slope in Turkiye
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The world is at war. But that’s not the whole story.
+23 people were killed and 25 more injured after a tour bus veered off an icy mountain road and plunged down a slope.
 
-🔗 **Read more:** [https://www.aljazeera.com/opinions/2026/12/31/i-study-war-for-a-living-heres-why-im-hopeful-about-2027?traffic_source=rss](https://www.aljazeera.com/opinions/2026/12/31/i-study-war-for-a-living-heres-why-im-hopeful-about-2027?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-tour-bus-plunges-down-slope-in-turkiye?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-tour-bus-plunges-down-slope-in-turkiye?traffic_source=rss)
 
 ---
 
