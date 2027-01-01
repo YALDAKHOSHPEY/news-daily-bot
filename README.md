@@ -1,60 +1,62 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2027-01-01 15:28:10
+**Last Update:** 2027-01-01 22:57:15
 
 **Total News:** 12
 
-**Sources:** BBC, Hacker News, NASA, Al Jazeera
+**Sources:** Al Jazeera, BBC, Hacker News, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling
+### 1. Travis CI shutting down by July 2027
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/ianchitdas/Cadence">https://github.com/ianchitdas/Cadence</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51145206">https://news.ycombinator.com/item?id=51145206</a></p>
-<p>Points: 4</p>
-<p># Comments: 0</p>
+<p>I've been using Travis CI for a while now. Yesterday I got this notification:<p>Dear Customer,<p>First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI/CD solutions.<p>The competitive landscape has changed significantly, and we have made the difficult decision to discontinue the Travis CI online CI/CD platform.<p>The Travis CI online platform will no longer be available after June 30, 2027. Your service continues as normal until then.</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51150413">https://news.ycombinator.com/item?id=51150413</a></p>
+<p>Points: 29</p>
+<p># Comments: 4</p>
 
-🔗 **Read more:** [https://github.com/ianchitdas/Cadence](https://github.com/ianchitdas/Cadence)
+🔗 **Read more:** [https://news.ycombinator.com/item?id=51150413](https://news.ycombinator.com/item?id=51150413)
 
 ---
 
-### 2. A toy phone sold on Amazon had a hidden program in it to check in and send texts
+### 2. OoOpsie: A new project from Matt Godbolt
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home">https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51144190">https://news.ycombinator.com/item?id=51144190</a></p>
-<p>Points: 82</p>
-<p># Comments: 22</p>
+<p>Article URL: <a href="https://ooopsie.dev/#program=sum-array">https://ooopsie.dev/#program=sum-array</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51150192">https://news.ycombinator.com/item?id=51150192</a></p>
+<p>Points: 42</p>
+<p># Comments: 2</p>
 
-🔗 **Read more:** [https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home](https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home)
+🔗 **Read more:** [https://ooopsie.dev/#program=sum-array](https://ooopsie.dev/#program=sum-array)
 
 ---
 
-### 3. Codex Desktop sends raw Git diffs to analytics with analytics disabled
+### 3. Ask HN: Print Magazines Worth Supporting?
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/openai/codex/issues/71902">https://github.com/openai/codex/issues/71902</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51143884">https://news.ycombinator.com/item?id=51143884</a></p>
-<p>Points: 444</p>
-<p># Comments: 113</p>
+<p>In an effort to reduce screen time, I’d like to subscribe to some print magazines. It seems print magazines these days are mostly advertising. Would love any recommendations for monthly or quarterly subscriptions you all find interesting.</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51149801">https://news.ycombinator.com/item?id=51149801</a></p>
+<p>Points: 10</p>
+<p># Comments: 23</p>
 
-🔗 **Read more:** [https://github.com/openai/codex/issues/71902](https://github.com/openai/codex/issues/71902)
+🔗 **Read more:** [https://news.ycombinator.com/item?id=51149801](https://news.ycombinator.com/item?id=51149801)
 
 ---
 
@@ -71,68 +73,68 @@ Regulator Ofgem's new price cap has now taken effect, pushing up the cost of dom
 
 ---
 
-### 5. Storm Eric brings snow and strong wind warnings for parts of UK
+### 5. Inside the Havana shipyard targeted by US strikes
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The start of 2027 has seen snowfall for some in the UK, including the west of England, the Midlands and south Wales.
+BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Watch: Fireworks, drones and bell tolling at new year celebrations across the world
+### 6. Cuba says drones targeted in US strikes were for 'defensive' use
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027.
+The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Stolen cars, lost livelihoods: Sudanese pledge to recover losses from war
+### 7. What might happen if the global cost of living crisis continues?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-War-displaced owners face fraud and extortion while trying to recover stolen vehicles in Sudan.
+Governments grapple with domestic impact of international crises.
 
-🔗 **Read more:** [https://www.aljazeera.com/features/2027/1/1/stolen-cars-lost-livelihoods-sudanese-pledge-to-recover-losses-from-war?traffic_source=rss](https://www.aljazeera.com/features/2027/1/1/stolen-cars-lost-livelihoods-sudanese-pledge-to-recover-losses-from-war?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/inside-story/2027/1/1/what-might-happen-if-the-global-cost-of-living-crisis-continues?traffic_source=rss](https://www.aljazeera.com/video/inside-story/2027/1/1/what-might-happen-if-the-global-cost-of-living-crisis-continues?traffic_source=rss)
 
 ---
 
-### 8. Ukraine reports six civilians killed during new year truce with Russia
+### 8. Government accuses Houthis of shelling mosque in Yemen’s Taiz
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Fighting continued on parts of the front line, but the truce largely held for civilians in Ukrainian and Russian cities.
+Yemen’s army says it has launched a counterattack in Mashraa and Hadnan, in the mountains overlooking Taiz.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss](https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss](https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss)
 
 ---
 
-### 9. Cuba ready for ‘serious’ US talks after attack: What do Havana, Trump want?
+### 9. Cuba relying on China to develop drones, US intel assessment claims
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Cuba has stressed that the US should respect Havana&#039;s sovereignty and international law.
+The new report reveals Havana&#039;s growing military ties with Beijing amid growing questions over the US attack.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss](https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss](https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss)
 
 ---
 

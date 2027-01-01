@@ -1,0 +1,121 @@
+{
+    "update_time": "2027-01-01T22:57:15+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "BBC",
+        "Hacker News",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Travis CI shutting down by July 2027",
+            "description": "<p>I've been using Travis CI for a while now. Yesterday I got this notification:<p>Dear Customer,<p>First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI/CD solutions.<p>The competitive landscape has changed significantly, and we have made the difficult decision to discontinue the Travis CI online CI/CD platform.<p>The Travis CI online platform will no longer be available after June 30, 2027. Your service continues as normal until then.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51150413\">https://news.ycombinator.com/item?id=51150413</a></p>\n<p>Points: 29</p>\n<p># Comments: 4</p>",
+            "url": "https://news.ycombinator.com/item?id=51150413",
+            "published": "Fri, 01 Jan 2027 18:48:35 +0000",
+            "fetched": "2027-01-01T22:57:15+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "OoOpsie: A new project from Matt Godbolt",
+            "description": "<p>Article URL: <a href=\"https://ooopsie.dev/#program=sum-array\">https://ooopsie.dev/#program=sum-array</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51150192\">https://news.ycombinator.com/item?id=51150192</a></p>\n<p>Points: 42</p>\n<p># Comments: 2</p>",
+            "url": "https://ooopsie.dev/#program=sum-array",
+            "published": "Fri, 01 Jan 2027 18:32:25 +0000",
+            "fetched": "2027-01-01T22:57:15+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Ask HN: Print Magazines Worth Supporting?",
+            "description": "<p>In an effort to reduce screen time, I’d like to subscribe to some print magazines. It seems print magazines these days are mostly advertising. Would love any recommendations for monthly or quarterly subscriptions you all find interesting.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51149801\">https://news.ycombinator.com/item?id=51149801</a></p>\n<p>Points: 10</p>\n<p># Comments: 23</p>",
+            "url": "https://news.ycombinator.com/item?id=51149801",
+            "published": "Fri, 01 Jan 2027 18:06:48 +0000",
+            "fetched": "2027-01-01T22:57:15+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Energy bills rise for millions as price cap jumps by 26%",
+            "description": "Regulator Ofgem's new price cap has now taken effect, pushing up the cost of domestic energy by 26% for those on variable tariffs in England, Scotland and Wales.",
+            "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 01 Jan 2027 10:43:50 GMT",
+            "fetched": "2027-01-01T22:57:15+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Inside the Havana shipyard targeted by US strikes",
+            "description": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+            "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 01 Jan 2027 17:12:38 GMT",
+            "fetched": "2027-01-01T22:57:15+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+            "description": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+            "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 01 Jan 2027 18:18:02 GMT",
+            "fetched": "2027-01-01T22:57:15+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "What might happen if the global cost of living crisis continues?",
+            "description": "Governments grapple with domestic impact of international crises.",
+            "url": "https://www.aljazeera.com/video/inside-story/2027/1/1/what-might-happen-if-the-global-cost-of-living-crisis-continues?traffic_source=rss",
+            "published": "Fri, 01 Jan 2027 18:37:02 +0000",
+            "fetched": "2027-01-01T22:57:15+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
+            "description": "Yemen’s army says it has launched a counterattack in Mashraa and Hadnan, in the mountains overlooking Taiz.",
+            "url": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
+            "published": "Fri, 01 Jan 2027 18:19:04 +0000",
+            "fetched": "2027-01-01T22:57:15+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Cuba relying on China to develop drones, US intel assessment claims",
+            "description": "The new report reveals Havana&#039;s growing military ties with Beijing amid growing questions over the US attack.",
+            "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
+            "published": "Fri, 01 Jan 2027 17:42:13 +0000",
+            "fetched": "2027-01-01T22:57:15+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2027-01-01T22:57:15+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2027-01-01T22:57:15+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2027-01-01T22:57:15+03:30"
+        }
+    ]
+}
