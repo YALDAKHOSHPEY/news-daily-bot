@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2027-01-01 01:55:20
+**Last Update:** 2027-01-01 06:28:33
 
 **Total News:** 12
 
-**Sources:** BBC, NASA, Al Jazeera, Hacker News
+**Sources:** Hacker News, BBC, NASA, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Honest errors or fraud? AI audits of scientific papers raise host of questions
+### 1. Interesting Research from 1926
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions">https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51139415">https://news.ycombinator.com/item?id=51139415</a></p>
-<p>Points: 3</p>
+<p>Article URL: <a href="https://bcmullins.github.io/research-from-1926/">https://bcmullins.github.io/research-from-1926/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51141396">https://news.ycombinator.com/item?id=51141396</a></p>
+<p>Points: 12</p>
+<p># Comments: 1</p>
+
+🔗 **Read more:** [https://bcmullins.github.io/research-from-1926/](https://bcmullins.github.io/research-from-1926/)
+
+---
+
+### 2. From Requests to Programs: Agent-Aware Scheduling in vLLM-Router
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling">https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51141363">https://news.ycombinator.com/item?id=51141363</a></p>
+<p>Points: 8</p>
 <p># Comments: 0</p>
 
-🔗 **Read more:** [https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions](https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions)
+🔗 **Read more:** [https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling](https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling)
 
 ---
 
-### 2. Opus 5.6 refuses to engage in jokes about Anthropic or Dario
+### 3. Open Game Master – Self Hosted D&D Server with AI DM
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://twitter.com/thdxr/status/2138493207973376212">https://twitter.com/thdxr/status/2138493207973376212</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51138850">https://news.ycombinator.com/item?id=51138850</a></p>
-<p>Points: 120</p>
-<p># Comments: 48</p>
+<p>Article URL: <a href="https://opengamemaster.com/">https://opengamemaster.com/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51141341">https://news.ycombinator.com/item?id=51141341</a></p>
+<p>Points: 17</p>
+<p># Comments: 6</p>
 
-🔗 **Read more:** [https://twitter.com/thdxr/status/2138493207973376212](https://twitter.com/thdxr/status/2138493207973376212)
-
----
-
-### 3. Grok 5
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://spacexsi.com/news/grok-5">https://spacexsi.com/news/grok-5</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51138528">https://news.ycombinator.com/item?id=51138528</a></p>
-<p>Points: 369</p>
-<p># Comments: 281</p>
-
-🔗 **Read more:** [https://spacexsi.com/news/grok-5](https://spacexsi.com/news/grok-5)
+🔗 **Read more:** [https://opengamemaster.com/](https://opengamemaster.com/)
 
 ---
 
@@ -65,74 +65,74 @@
 **Category:** world
 
 **Description:**
-Large parts of Asia and the Middle East, including the United Arab Emirates, have welcomed 2027.
+Asia, Middle East, Africa and large parts of Europe have welcomed 2027.
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. At least 31 dead and dozens missing after avalanche buries Kashmir village
+### 5. Energy bills rise for millions as new price cap kicks in
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.
+Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. 'This is no way to live': Cubans call for change after US strikes
+### 6. At least 60 dead after avalanche buries Kashmir village
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Cubans in Havana tell the BBC about what change they wish to see in their country.
+The recovery of bodies "is proving difficult" because of extreme weather conditions, a minister has said.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. UN Condemns drone strike that killed Al Jazeera cameraman in Sudan
+### 7. Trump triggers Cold War-era anti-communist law to target ties to Cuba
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman
+Presidential memo says US attorney general will determine how to apply the 1954 Communist Control Act.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss](https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss)
 
 ---
 
-### 8. Lula excludes former environment minister from new cabinet
+### 8. Trump announces 15 percent tariff on copper imports to US
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The Brazilian president said environmentalist Marina Silva was &#039;tired&#039;, an assessment she disputes.
+White House says tariff will take effect from Friday and double to 30 percent in January 2028.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss](https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss](https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss)
 
 ---
 
-### 9. Pakistan says 23 soldiers, 45 fighters killed in two provinces
+### 9. Nigeria recalls UN ambassador over Cuba remarks
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.
+Abuja distances itself from comments attributed to Jimoh Ibrahim condemning US attacks on Cuba.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss](https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss](https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss)
 
 ---
 

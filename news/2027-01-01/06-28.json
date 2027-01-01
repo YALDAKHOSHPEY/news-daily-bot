@@ -1,0 +1,121 @@
+{
+    "update_time": "2027-01-01T06:28:33+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Hacker News",
+        "BBC",
+        "NASA",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Interesting Research from 1926",
+            "description": "<p>Article URL: <a href=\"https://bcmullins.github.io/research-from-1926/\">https://bcmullins.github.io/research-from-1926/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51141396\">https://news.ycombinator.com/item?id=51141396</a></p>\n<p>Points: 12</p>\n<p># Comments: 1</p>",
+            "url": "https://bcmullins.github.io/research-from-1926/",
+            "published": "Fri, 01 Jan 2027 01:27:11 +0000",
+            "fetched": "2027-01-01T06:28:33+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
+            "description": "<p>Article URL: <a href=\"https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling\">https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51141363\">https://news.ycombinator.com/item?id=51141363</a></p>\n<p>Points: 8</p>\n<p># Comments: 0</p>",
+            "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
+            "published": "Fri, 01 Jan 2027 01:24:45 +0000",
+            "fetched": "2027-01-01T06:28:33+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Open Game Master – Self Hosted D&D Server with AI DM",
+            "description": "<p>Article URL: <a href=\"https://opengamemaster.com/\">https://opengamemaster.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51141341\">https://news.ycombinator.com/item?id=51141341</a></p>\n<p>Points: 17</p>\n<p># Comments: 6</p>",
+            "url": "https://opengamemaster.com/",
+            "published": "Fri, 01 Jan 2027 01:22:38 +0000",
+            "fetched": "2027-01-01T06:28:33+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Watch: Fireworks, drones and bell tolling at new year celebrations across the world",
+            "description": "Asia, Middle East, Africa and large parts of Europe have welcomed 2027.",
+            "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 31 Dec 2026 22:01:34 GMT",
+            "fetched": "2027-01-01T06:28:33+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Energy bills rise for millions as new price cap kicks in",
+            "description": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
+            "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 01 Jan 2027 00:03:35 GMT",
+            "fetched": "2027-01-01T06:28:33+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "At least 60 dead after avalanche buries Kashmir village",
+            "description": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+            "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 01 Jan 2027 01:43:18 GMT",
+            "fetched": "2027-01-01T06:28:33+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+            "description": "Presidential memo says US attorney general will determine how to apply the 1954 Communist Control Act.",
+            "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+            "published": "Fri, 01 Jan 2027 02:18:25 +0000",
+            "fetched": "2027-01-01T06:28:33+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Trump announces 15 percent tariff on copper imports to US",
+            "description": "White House says tariff will take effect from Friday and double to 30 percent in January 2028.",
+            "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
+            "published": "Fri, 01 Jan 2027 01:41:26 +0000",
+            "fetched": "2027-01-01T06:28:33+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Nigeria recalls UN ambassador over Cuba remarks",
+            "description": "Abuja distances itself from comments attributed to Jimoh Ibrahim condemning US attacks on Cuba.",
+            "url": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
+            "published": "Fri, 01 Jan 2027 01:34:18 +0000",
+            "fetched": "2027-01-01T06:28:33+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2027-01-01T06:28:33+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2027-01-01T06:28:33+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2027-01-01T06:28:33+03:30"
+        }
+    ]
+}
