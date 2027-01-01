@@ -1,0 +1,121 @@
+{
+    "update_time": "2027-01-01T15:28:10+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "BBC",
+        "Hacker News",
+        "NASA",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+            "description": "<p>Article URL: <a href=\"https://github.com/ianchitdas/Cadence\">https://github.com/ianchitdas/Cadence</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51145206\">https://news.ycombinator.com/item?id=51145206</a></p>\n<p>Points: 4</p>\n<p># Comments: 0</p>",
+            "url": "https://github.com/ianchitdas/Cadence",
+            "published": "Fri, 01 Jan 2027 10:46:35 +0000",
+            "fetched": "2027-01-01T15:28:10+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+            "description": "<p>Article URL: <a href=\"https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home\">https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51144190\">https://news.ycombinator.com/item?id=51144190</a></p>\n<p>Points: 82</p>\n<p># Comments: 22</p>",
+            "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+            "published": "Fri, 01 Jan 2027 08:13:18 +0000",
+            "fetched": "2027-01-01T15:28:10+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+            "description": "<p>Article URL: <a href=\"https://github.com/openai/codex/issues/71902\">https://github.com/openai/codex/issues/71902</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51143884\">https://news.ycombinator.com/item?id=51143884</a></p>\n<p>Points: 444</p>\n<p># Comments: 113</p>",
+            "url": "https://github.com/openai/codex/issues/71902",
+            "published": "Fri, 01 Jan 2027 07:21:10 +0000",
+            "fetched": "2027-01-01T15:28:10+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Energy bills rise for millions as price cap jumps by 26%",
+            "description": "Regulator Ofgem's new price cap has now taken effect, pushing up the cost of domestic energy by 26% for those on variable tariffs in England, Scotland and Wales.",
+            "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 01 Jan 2027 10:43:50 GMT",
+            "fetched": "2027-01-01T15:28:10+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Storm Eric brings snow and strong wind warnings for parts of UK",
+            "description": "The start of 2027 has seen snowfall for some in the UK, including the west of England, the Midlands and south Wales.",
+            "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 01 Jan 2027 10:15:18 GMT",
+            "fetched": "2027-01-01T15:28:10+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Watch: Fireworks, drones and bell tolling at new year celebrations across the world",
+            "description": "Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027.",
+            "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 31 Dec 2026 22:01:34 GMT",
+            "fetched": "2027-01-01T15:28:10+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Stolen cars, lost livelihoods: Sudanese pledge to recover losses from war",
+            "description": "War-displaced owners face fraud and extortion while trying to recover stolen vehicles in Sudan.",
+            "url": "https://www.aljazeera.com/features/2027/1/1/stolen-cars-lost-livelihoods-sudanese-pledge-to-recover-losses-from-war?traffic_source=rss",
+            "published": "Fri, 01 Jan 2027 11:15:34 +0000",
+            "fetched": "2027-01-01T15:28:10+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Ukraine reports six civilians killed during new year truce with Russia",
+            "description": "Fighting continued on parts of the front line, but the truce largely held for civilians in Ukrainian and Russian cities.",
+            "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
+            "published": "Fri, 01 Jan 2027 10:43:59 +0000",
+            "fetched": "2027-01-01T15:28:10+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Cuba ready for ‘serious’ US talks after attack: What do Havana, Trump want?",
+            "description": "Cuba has stressed that the US should respect Havana&#039;s sovereignty and international law.",
+            "url": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss",
+            "published": "Fri, 01 Jan 2027 10:37:01 +0000",
+            "fetched": "2027-01-01T15:28:10+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2027-01-01T15:28:10+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2027-01-01T15:28:10+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2027-01-01T15:28:10+03:30"
+        }
+    ]
+}
