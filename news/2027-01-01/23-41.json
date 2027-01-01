@@ -1,0 +1,121 @@
+{
+    "update_time": "2027-01-01T23:41:48+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "BBC",
+        "Hacker News",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Tell HN: Cloudflare took our platform offline over one customer's phishing",
+            "description": "<p>I run Checkout Page, a small checkout platform. Businesses use it to sell tickets, memberships and products. Every store on our platform has their own subdomain.<p>On January 1 at 16:58 UTC, Cloudflare, our registrar, put our domain on clientHold, removing it from DNS. This caused every store, every embedded checkout, our dashboard and our API to go offline.<p>Trying to figure out what happened, I found an abuse report in our Cloudflare account. A single user created a store that impersonates a health ministry login page.<p>Cloudflare emailed us on December 23, but I missed that email over Christmas. There was no other correspondence since.<p>Once I found the reports on January 1 17:25 UTC, we disabled the account immediately.<p>However I can't find a way to reach anyone who can lift the hold:<p>- Enterprise phone support said Trust & Safety is ran as a completely separate department and couldn't help\n- I've emailed the abuse team and have no reply yet.\n- I can't transfer the domain away, because the hold blocks transfers.\n- I can't redirect anyone, because the domain doesn't resolve.<p>I'm not arguing that they should have ignored phishing, but taking down our entire platform over a single page is unbelievable.<p>If anyone here works at Cloudflare, the abuse reports are 57f6b12bf0b56615 and 9051b0c86db8764b. I'd be grateful if someone could take a look.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51150910\">https://news.ycombinator.com/item?id=51150910</a></p>\n<p>Points: 24</p>\n<p># Comments: 2</p>",
+            "url": "https://news.ycombinator.com/item?id=51150910",
+            "published": "Fri, 01 Jan 2027 19:22:16 +0000",
+            "fetched": "2027-01-01T23:41:48+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Tell HN: Travis CI shutting down by July 2027",
+            "description": "<p>I've been using Travis CI for a while now. Yesterday I got this notification:<p>Dear Customer,<p>First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI/CD solutions.<p>The competitive landscape has changed significantly, and we have made the difficult decision to discontinue the Travis CI online CI/CD platform.<p>The Travis CI online platform will no longer be available after June 30, 2027. Your service continues as normal until then.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51150413\">https://news.ycombinator.com/item?id=51150413</a></p>\n<p>Points: 92</p>\n<p># Comments: 22</p>",
+            "url": "https://news.ycombinator.com/item?id=51150413",
+            "published": "Fri, 01 Jan 2027 18:48:35 +0000",
+            "fetched": "2027-01-01T23:41:48+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "OoOpsie: A new project from Matt Godbolt",
+            "description": "<p>Article URL: <a href=\"https://ooopsie.dev/#program=sum-array\">https://ooopsie.dev/#program=sum-array</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51150192\">https://news.ycombinator.com/item?id=51150192</a></p>\n<p>Points: 144</p>\n<p># Comments: 27</p>",
+            "url": "https://ooopsie.dev/#program=sum-array",
+            "published": "Fri, 01 Jan 2027 18:32:25 +0000",
+            "fetched": "2027-01-01T23:41:48+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Storm Eric brings snow and ice for parts of the UK",
+            "description": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
+            "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 01 Jan 2027 19:31:21 GMT",
+            "fetched": "2027-01-01T23:41:48+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Energy bills rise for millions as price cap jumps by 26%",
+            "description": "Regulator Ofgem's new price cap has now taken effect, pushing up the cost of domestic energy by 26% for those on variable tariffs in England, Scotland and Wales.",
+            "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 01 Jan 2027 10:43:50 GMT",
+            "fetched": "2027-01-01T23:41:48+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Inside the Havana shipyard targeted by US strikes",
+            "description": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+            "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 01 Jan 2027 17:12:38 GMT",
+            "fetched": "2027-01-01T23:41:48+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+            "description": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+            "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
+            "published": "Fri, 01 Jan 2027 19:23:44 +0000",
+            "fetched": "2027-01-01T23:41:48+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Venezuelan opposition leader Machado calls for protests demanding elections",
+            "description": "Maria Corina Machado is seeking to pressure the country&#039;s interim government to commit to a presidential vote.",
+            "url": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss",
+            "published": "Fri, 01 Jan 2027 19:15:02 +0000",
+            "fetched": "2027-01-01T23:41:48+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "What might happen if the global cost of living crisis continues?",
+            "description": "Governments grapple with domestic impact of international crises.",
+            "url": "https://www.aljazeera.com/video/inside-story/2027/1/1/what-might-happen-if-the-global-cost-of-living-crisis-continues?traffic_source=rss",
+            "published": "Fri, 01 Jan 2027 18:37:02 +0000",
+            "fetched": "2027-01-01T23:41:48+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2027-01-01T23:41:48+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2027-01-01T23:41:48+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2027-01-01T23:41:48+03:30"
+        }
+    ]
+}
