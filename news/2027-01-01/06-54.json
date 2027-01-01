@@ -1,0 +1,121 @@
+{
+    "update_time": "2027-01-01T06:54:36+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "Al Jazeera",
+        "BBC",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Bingo 2027",
+            "description": "<p>Article URL: <a href=\"https://fi-le.net/bingo/\">https://fi-le.net/bingo/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51142316\">https://news.ycombinator.com/item?id=51142316</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
+            "url": "https://fi-le.net/bingo/",
+            "published": "Fri, 01 Jan 2027 03:05:17 +0000",
+            "fetched": "2027-01-01T06:54:36+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Tell HN: Today I have some hope about programming",
+            "description": "<p>today i got rid of chatgpt after having gotten rid of claude a while back. i can't deal with the creeping lies and sneakiness. it wasn't a hard decision.<p>i went into some of my code to see for myself a bunch of complicated mechanisms that haven't been working well. it's so bad in there and written in a way that makes me retch. the astras and the fables and stuff can like get really impressive things sooort of working, but the writing is vomitous.<p>and i started cleaning up a bit of it myself with my human fingers and it felt really good.\nso i have some hope about it. i think not coding for so long has really numbed me out, and i don't want to feel that way anymore. i guess it was always an option not to.<p>i think next year is going to be a good one.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51142125\">https://news.ycombinator.com/item?id=51142125</a></p>\n<p>Points: 9</p>\n<p># Comments: 2</p>",
+            "url": "https://news.ycombinator.com/item?id=51142125",
+            "published": "Fri, 01 Jan 2027 02:45:08 +0000",
+            "fetched": "2027-01-01T06:54:36+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+            "description": "<p>Article URL: <a href=\"https://pathguided.com/reports/workhorses\">https://pathguided.com/reports/workhorses</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51141956\">https://news.ycombinator.com/item?id=51141956</a></p>\n<p>Points: 18</p>\n<p># Comments: 0</p>",
+            "url": "https://pathguided.com/reports/workhorses",
+            "published": "Fri, 01 Jan 2027 02:27:19 +0000",
+            "fetched": "2027-01-01T06:54:36+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Watch: Fireworks, drones and bell tolling at new year celebrations across the world",
+            "description": "Asia, Middle East, Africa and large parts of Europe have welcomed 2027.",
+            "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 31 Dec 2026 22:01:34 GMT",
+            "fetched": "2027-01-01T06:54:36+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Energy bills rise for millions as new price cap kicks in",
+            "description": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
+            "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 01 Jan 2027 00:03:35 GMT",
+            "fetched": "2027-01-01T06:54:36+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "At least 60 dead after avalanche buries Kashmir village",
+            "description": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+            "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 01 Jan 2027 01:43:18 GMT",
+            "fetched": "2027-01-01T06:54:36+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
+            "description": "North Korean leader backs Havana after US attack and praises advances in Pyongyang’s missile defence capabilities.",
+            "url": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
+            "published": "Fri, 01 Jan 2027 02:47:11 +0000",
+            "fetched": "2027-01-01T06:54:36+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Gaza families live in dire conditions as world ushers in New Year",
+            "description": "Thousands of displaced Palestinian families in Gaza continue living in extremely desperate conditions.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss",
+            "published": "Fri, 01 Jan 2027 02:45:44 +0000",
+            "fetched": "2027-01-01T06:54:36+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+            "description": "Presidential memo says US attorney general will determine how to apply the 1954 Communist Control Act.",
+            "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+            "published": "Fri, 01 Jan 2027 02:18:25 +0000",
+            "fetched": "2027-01-01T06:54:36+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2027-01-01T06:54:36+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2027-01-01T06:54:36+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2027-01-01T06:54:36+03:30"
+        }
+    ]
+}
