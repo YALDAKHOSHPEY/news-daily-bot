@@ -1,64 +1,90 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2027-01-02 04:53:34
+**Last Update:** 2027-01-02 11:02:21
 
 **Total News:** 12
 
-**Sources:** Hacker News, NASA, BBC, Al Jazeera
+**Sources:** Hacker News, NASA, Al Jazeera, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. OpenAudible Has Been Discontinued
+### 1. Blood language: More sweat and tears than proper benchmarking
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://openaudible.org/">https://openaudible.org/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51154626">https://news.ycombinator.com/item?id=51154626</a></p>
-<p>Points: 8</p>
-<p># Comments: 3</p>
+<p>Article URL: <a href="https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1">https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51156787">https://news.ycombinator.com/item?id=51156787</a></p>
+<p>Points: 19</p>
+<p># Comments: 7</p>
 
-🔗 **Read more:** [https://openaudible.org/](https://openaudible.org/)
+🔗 **Read more:** [https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1](https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1)
 
 ---
 
-### 2. Outperforming Rust's HashMap with 300 Lines of C
+### 2. Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/">https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51153896">https://news.ycombinator.com/item?id=51153896</a></p>
-<p>Points: 25</p>
-<p># Comments: 20</p>
+<p>Article URL: <a href="https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf">https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51156396">https://news.ycombinator.com/item?id=51156396</a></p>
+<p>Points: 30</p>
+<p># Comments: 18</p>
 
-🔗 **Read more:** [https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/](https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/)
+🔗 **Read more:** [https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf](https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf)
 
 ---
 
-### 3. Is there anything left in the dream of cold fusion?
+### 3. StarCraft Ghost Full Game Restored (Mostly)
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/">https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51153027">https://news.ycombinator.com/item?id=51153027</a></p>
-<p>Points: 56</p>
-<p># Comments: 82</p>
+<p>Article URL: <a href="https://ghost.hack.build">https://ghost.hack.build</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51156201">https://news.ycombinator.com/item?id=51156201</a></p>
+<p>Points: 110</p>
+<p># Comments: 31</p>
 
-🔗 **Read more:** [https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/](https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/)
+🔗 **Read more:** [https://ghost.hack.build](https://ghost.hack.build)
 
 ---
 
-### 4. Burnham urged alternative to Iran strikes in Trump call, No 10 says
+### 4. Analysis: Trump reignites Iran war and readies for fight with Congress
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 5. What we know about US and Israel's latest strikes on Iran
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 6. Burnham urged alternative to Iran strikes in Trump call, No 10 says
 
 **Source:** BBC
 
@@ -71,68 +97,42 @@ BBC News has been told British bases were not used in the US strikes on Friday e
 
 ---
 
-### 5. 'We're hearing sirens sound' - BBC reporter in Jerusalem
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-The BBC's Shaimaa Khalil says alerts have been sent to people in Israel, warning of the possibility of incoming missiles.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cw8dd17gjn0jo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cw8dd17gjn0jo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 6. Storm Eric brings snow and ice for parts of the UK
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-New ice warnings are issued and the Cheltenham New Year's Day meet was cancelled as snow, wind and rain cause disruption.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. Uganda’s Mount Elgon families fight to keep their land
+### 7. Condemn loudly, act never: Why the US gets away with striking Cuba
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Residents facing eviction over landslide risks say government payouts are too little to start anew.
+China and Russia&#039;s reluctance to challenge Washington is giving Trump a free hand in Latin America.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss](https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/opinions/2027/1/2/condemn-loudly-act-never-why-the-us-gets-away-with-striking-cuba?traffic_source=rss](https://www.aljazeera.com/opinions/2027/1/2/condemn-loudly-act-never-why-the-us-gets-away-with-striking-cuba?traffic_source=rss)
 
 ---
 
-### 8. Explosions reported in Tel Aviv and Jerusalem
+### 8. Trump wants all of Latin America to do as he says
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran.
+The bombing of Cuba is the latest attempt to enforce a 200-year-old vision of US dominance over the Americas.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/opinions/2027/1/2/trump-wants-all-of-latin-america-to-do-as-he-says?traffic_source=rss](https://www.aljazeera.com/opinions/2027/1/2/trump-wants-all-of-latin-america-to-do-as-he-says?traffic_source=rss)
 
 ---
 
-### 9. Iran war live: US, Israel launch fresh air strikes as blasts rock Iran
+### 9. Democrats pledge congressional push against new US-Israeli attacks on Iran
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The US and Israel launch fresh air strikes on Iran as explosions rock cities across the country, including Tehran.
+Representatives Khanna and Gonzales-Torres to introduce impeachment articles as Congress eyes blocking war funding.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss](https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss](https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss)
 
 ---
 
