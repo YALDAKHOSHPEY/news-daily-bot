@@ -1,10 +1,10 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2027-01-02 11:02:21
+**Last Update:** 2027-01-02 11:28:34
 
 **Total News:** 12
 
-**Sources:** Hacker News, NASA, Al Jazeera, BBC
+**Sources:** NASA, Hacker News, Al Jazeera, BBC
 
 ---
 
@@ -19,8 +19,8 @@
 **Description:**
 <p>Article URL: <a href="https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1">https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51156787">https://news.ycombinator.com/item?id=51156787</a></p>
-<p>Points: 19</p>
-<p># Comments: 7</p>
+<p>Points: 39</p>
+<p># Comments: 15</p>
 
 🔗 **Read more:** [https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1](https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1)
 
@@ -35,8 +35,8 @@
 **Description:**
 <p>Article URL: <a href="https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf">https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51156396">https://news.ycombinator.com/item?id=51156396</a></p>
-<p>Points: 30</p>
-<p># Comments: 18</p>
+<p>Points: 36</p>
+<p># Comments: 19</p>
 
 🔗 **Read more:** [https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf](https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf)
 
@@ -51,8 +51,8 @@
 **Description:**
 <p>Article URL: <a href="https://ghost.hack.build">https://ghost.hack.build</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51156201">https://news.ycombinator.com/item?id=51156201</a></p>
-<p>Points: 110</p>
-<p># Comments: 31</p>
+<p>Points: 121</p>
+<p># Comments: 39</p>
 
 🔗 **Read more:** [https://ghost.hack.build](https://ghost.hack.build)
 
@@ -97,42 +97,42 @@ BBC News has been told British bases were not used in the US strikes on Friday e
 
 ---
 
-### 7. Condemn loudly, act never: Why the US gets away with striking Cuba
+### 7. US-Israeli ‘brutal aggression’ won’t force Iran into surrender: Pezeshkian
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-China and Russia&#039;s reluctance to challenge Washington is giving Trump a free hand in Latin America.
+President Masoud Pezeshkian condemns renewed US-Israeli attacks across Iran as he vows a &#039;crushing&#039; response.
 
-🔗 **Read more:** [https://www.aljazeera.com/opinions/2027/1/2/condemn-loudly-act-never-why-the-us-gets-away-with-striking-cuba?traffic_source=rss](https://www.aljazeera.com/opinions/2027/1/2/condemn-loudly-act-never-why-the-us-gets-away-with-striking-cuba?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2027/1/2/us-israeli-brutal-aggression-wont-force-iran-into-surrender-pezeshkian?traffic_source=rss](https://www.aljazeera.com/news/2027/1/2/us-israeli-brutal-aggression-wont-force-iran-into-surrender-pezeshkian?traffic_source=rss)
 
 ---
 
-### 8. Trump wants all of Latin America to do as he says
+### 8. Wembanyama shines as Spurs win eight straight, LeBron makes NBA history
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The bombing of Cuba is the latest attempt to enforce a 200-year-old vision of US dominance over the Americas.
+Wembanyama scores 24 points as Spurs thrash Wizards; LeBron breaks his own league record in 76ers&#039; win over Bucks.
 
-🔗 **Read more:** [https://www.aljazeera.com/opinions/2027/1/2/trump-wants-all-of-latin-america-to-do-as-he-says?traffic_source=rss](https://www.aljazeera.com/opinions/2027/1/2/trump-wants-all-of-latin-america-to-do-as-he-says?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2027/1/2/victor-wembanyama-san-antonio-spurs-lebron-james-philadelphia-76ers-nba?traffic_source=rss](https://www.aljazeera.com/sports/2027/1/2/victor-wembanyama-san-antonio-spurs-lebron-james-philadelphia-76ers-nba?traffic_source=rss)
 
 ---
 
-### 9. Democrats pledge congressional push against new US-Israeli attacks on Iran
+### 9. Who is Mojtaba Khamenei, Iran’s supreme leader amid US-Israeli war?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Representatives Khanna and Gonzales-Torres to introduce impeachment articles as Congress eyes blocking war funding.
+Mojtaba Khamenei succeeded his father, Ayatollah Ali Khamenei, who was assassinated in joint US-Israeli attacks.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss](https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/features/2027/1/2/who-is-mojtaba-khamenei-a-contender-for-irans-leadership-amid-war?traffic_source=rss](https://www.aljazeera.com/features/2027/1/2/who-is-mojtaba-khamenei-a-contender-for-irans-leadership-amid-war?traffic_source=rss)
 
 ---
 

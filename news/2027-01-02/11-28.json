@@ -1,0 +1,121 @@
+{
+    "update_time": "2027-01-02T11:28:34+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "Hacker News",
+        "Al Jazeera",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Blood language: More sweat and tears than proper benchmarking",
+            "description": "<p>Article URL: <a href=\"https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1\">https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51156787\">https://news.ycombinator.com/item?id=51156787</a></p>\n<p>Points: 39</p>\n<p># Comments: 15</p>",
+            "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+            "published": "Sat, 02 Jan 2027 05:49:21 +0000",
+            "fetched": "2027-01-02T11:28:34+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+            "description": "<p>Article URL: <a href=\"https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf\">https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51156396\">https://news.ycombinator.com/item?id=51156396</a></p>\n<p>Points: 36</p>\n<p># Comments: 19</p>",
+            "url": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
+            "published": "Sat, 02 Jan 2027 04:43:15 +0000",
+            "fetched": "2027-01-02T11:28:34+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "StarCraft Ghost Full Game Restored (Mostly)",
+            "description": "<p>Article URL: <a href=\"https://ghost.hack.build\">https://ghost.hack.build</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51156201\">https://news.ycombinator.com/item?id=51156201</a></p>\n<p>Points: 121</p>\n<p># Comments: 39</p>",
+            "url": "https://ghost.hack.build",
+            "published": "Sat, 02 Jan 2027 04:13:42 +0000",
+            "fetched": "2027-01-02T11:28:34+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+            "description": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+            "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 02 Jan 2027 03:28:53 GMT",
+            "fetched": "2027-01-02T11:28:34+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "What we know about US and Israel's latest strikes on Iran",
+            "description": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+            "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 02 Jan 2027 07:48:16 GMT",
+            "fetched": "2027-01-02T11:28:34+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+            "description": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+            "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 02 Jan 2027 07:31:51 GMT",
+            "fetched": "2027-01-02T11:28:34+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "US-Israeli ‘brutal aggression’ won’t force Iran into surrender: Pezeshkian",
+            "description": "President Masoud Pezeshkian condemns renewed US-Israeli attacks across Iran as he vows a &#039;crushing&#039; response.",
+            "url": "https://www.aljazeera.com/news/2027/1/2/us-israeli-brutal-aggression-wont-force-iran-into-surrender-pezeshkian?traffic_source=rss",
+            "published": "Sat, 02 Jan 2027 07:40:24 +0000",
+            "fetched": "2027-01-02T11:28:34+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Wembanyama shines as Spurs win eight straight, LeBron makes NBA history",
+            "description": "Wembanyama scores 24 points as Spurs thrash Wizards; LeBron breaks his own league record in 76ers&#039; win over Bucks.",
+            "url": "https://www.aljazeera.com/sports/2027/1/2/victor-wembanyama-san-antonio-spurs-lebron-james-philadelphia-76ers-nba?traffic_source=rss",
+            "published": "Sat, 02 Jan 2027 07:13:47 +0000",
+            "fetched": "2027-01-02T11:28:34+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Who is Mojtaba Khamenei, Iran’s supreme leader amid US-Israeli war?",
+            "description": "Mojtaba Khamenei succeeded his father, Ayatollah Ali Khamenei, who was assassinated in joint US-Israeli attacks.",
+            "url": "https://www.aljazeera.com/features/2027/1/2/who-is-mojtaba-khamenei-a-contender-for-irans-leadership-amid-war?traffic_source=rss",
+            "published": "Sat, 02 Jan 2027 07:00:26 +0000",
+            "fetched": "2027-01-02T11:28:34+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2027-01-02T11:28:34+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2027-01-02T11:28:34+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2027-01-02T11:28:34+03:30"
+        }
+    ]
+}
