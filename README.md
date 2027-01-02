@@ -1,16 +1,32 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2027-01-02 04:28:56
+**Last Update:** 2027-01-02 04:53:34
 
 **Total News:** 12
 
-**Sources:** BBC, Hacker News, NASA, Al Jazeera
+**Sources:** Hacker News, NASA, BBC, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Outperforming Rust's HashMap with 300 Lines of C
+### 1. OpenAudible Has Been Discontinued
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://openaudible.org/">https://openaudible.org/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51154626">https://news.ycombinator.com/item?id=51154626</a></p>
+<p>Points: 8</p>
+<p># Comments: 3</p>
+
+🔗 **Read more:** [https://openaudible.org/](https://openaudible.org/)
+
+---
+
+### 2. Outperforming Rust's HashMap with 300 Lines of C
 
 **Source:** Hacker News
 
@@ -19,14 +35,14 @@
 **Description:**
 <p>Article URL: <a href="https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/">https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51153896">https://news.ycombinator.com/item?id=51153896</a></p>
-<p>Points: 17</p>
-<p># Comments: 15</p>
+<p>Points: 25</p>
+<p># Comments: 20</p>
 
 🔗 **Read more:** [https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/](https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/)
 
 ---
 
-### 2. Is there anything left in the dream of cold fusion?
+### 3. Is there anything left in the dream of cold fusion?
 
 **Source:** Hacker News
 
@@ -35,26 +51,10 @@
 **Description:**
 <p>Article URL: <a href="https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/">https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51153027">https://news.ycombinator.com/item?id=51153027</a></p>
-<p>Points: 47</p>
-<p># Comments: 71</p>
+<p>Points: 56</p>
+<p># Comments: 82</p>
 
 🔗 **Read more:** [https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/](https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/)
-
----
-
-### 3. Weirdstuff Warehouse Reopens
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://weirdstuff.com/">https://weirdstuff.com/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51152947">https://news.ycombinator.com/item?id=51152947</a></p>
-<p>Points: 40</p>
-<p># Comments: 8</p>
-
-🔗 **Read more:** [https://weirdstuff.com/](https://weirdstuff.com/)
 
 ---
 
@@ -97,7 +97,20 @@ New ice warnings are issued and the Cheltenham New Year's Day meet was cancelled
 
 ---
 
-### 7. Explosions reported in Tel Aviv and Jerusalem
+### 7. Uganda’s Mount Elgon families fight to keep their land
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Residents facing eviction over landslide risks say government payouts are too little to start anew.
+
+🔗 **Read more:** [https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss](https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss)
+
+---
+
+### 8. Explosions reported in Tel Aviv and Jerusalem
 
 **Source:** Al Jazeera
 
@@ -110,7 +123,7 @@ Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel r
 
 ---
 
-### 8. Iran war live: US, Israel launch fresh air strikes as blasts rock Iran
+### 9. Iran war live: US, Israel launch fresh air strikes as blasts rock Iran
 
 **Source:** Al Jazeera
 
@@ -120,19 +133,6 @@ Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel r
 The US and Israel launch fresh air strikes on Iran as explosions rock cities across the country, including Tehran.
 
 🔗 **Read more:** [https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss](https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss)
-
----
-
-### 9. Trump says US and Israel have resumed strikes on Iran
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-US President Donald Trump says the US and Israel have resumed strikes on Iran.
-
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss)
 
 ---
 
